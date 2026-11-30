@@ -5,13 +5,14 @@
   "cover": "/images/covers/controllo-genitori-smartphone-proteggere-senza-spiare.png",
   "coverAlt": "Illustrazione editoriale a linee: coppia al tavolo che guarda insieme uno smartphone, lampada a sospensione, tazza e pianta, accenti corallo su fondo off-white — senza testo leggibile.",
   "publishedAt": "2026-10-28T09:00:00.000+01:00",
+  "updatedAt": "2026-11-30T09:00:00.000+01:00",
   "authorSlugs": ["matteo-foroni"],
   "categorySlugs": ["genitori-e-scuola", "sicurezza-online"],
-  "readingTime": 11,
+  "readingTime": 10,
   "status": "published",
   "seo": {
     "metaTitle": "Controllo genitori sullo smartphone, senza spiare",
-    "metaDescription": "Controllo genitori sullo smartphone: filtri e orari visibili, non chat lette di nascosto. Come proteggere senza trasformare la fiducia in un software.",
+    "metaDescription": "Controllo genitori sullo smartphone: parental control visibile, filtri e orari, non chat lette di nascosto. Proteggere senza spiare.",
     "noIndex": false
   },
   "sources": [
@@ -21,19 +22,19 @@
       "note": "Child Development, 71(4), 1072–1085. DOI 10.1111/1467-8624.00210. La scheda aperta è l’abstract d’autore su PubMed, non il PDF dell’editore. 703 quattordicenni del centro della Svezia e i loro genitori. Ciò che i genitori sanno arriva soprattutto dalla disclosure dei figli. La disclosure è la voce più vicina alle condotte di rottura delle norme e ai contatti con la polizia: vale per entrambi i resoconti, per entrambi i sessi, con o senza condotte problematiche. Conclusione degli autori: tracking e sorveglianza non sono la prescrizione migliore. Non misura la lettura segreta delle chat e non fissa un’età per lo smartphone."
     },
     {
-      "title": "Kiesner, Dishion, Poulin e Pastore — A cross-national comparison of the temporal dynamics of parent monitoring (2009)",
+      "title": "Kiesner, Dishion, Poulin e Pastore — Temporal Dynamics Linking Aspects of Parent Monitoring with Early Adolescent Antisocial Behavior (2009)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2788335/",
-      "note": "Social Development, 18(4), 765–784. Pubblicato il 14 settembre 2009. DOI 10.1111/j.1467-9507.2008.00525.x. PMID 19966920. Testo aperto su PMC. Campione italiano N = 152 e franco-canadese N = 151, 13–14 anni. Separa controllo genitoriale, sollecitazione e disclosure, come Stattin e Kerr. Nel lavoro originale, considerate insieme, solo la disclosure dei ragazzi restava legata in modo affidabile alle condotte di rottura delle norme. Qui le correlazioni bivariate ci sono, nello stesso momento e a un anno. Nel modello a equazioni strutturali, controllate stabilità e associazioni contemporanee, gli effetti incrociati da un anno all’altro quasi spariscono. Non è la prova che «quando lo scopre smette di raccontare». Non è una licenza a non chiedere. Non è uno studio sulle app."
+      "note": "Social Development, 2009, 18(4), 765–784. DOI 10.1111/j.1467-9507.2008.00525.x. PMID 19966920. Testo aperto su PMC. Campione italiano N = 152, età media 14 anni, ottava; franco-canadese N = 151, età media 14,55. L’abstract inquadra il passaggio fra i 13 e i 14 anni. Separa controllo genitoriale, sollecitazione e disclosure, come Stattin e Kerr. Nel lavoro originale, considerate insieme, solo la disclosure dei ragazzi restava legata in modo affidabile alle condotte di rottura delle norme: è il riassunto che Kiesner fa di Stattin e Kerr. Qui le correlazioni bivariate ci sono, nello stesso momento e a un anno. Nel modello a equazioni strutturali, controllate stabilità e associazioni contemporanee, gli effetti incrociati da un anno all’altro sono pressoché assenti. Non è la prova che «quando lo scopre smette di raccontare». Non è una licenza a non chiedere. Non è uno studio sulle app."
     },
     {
       "title": "Munzer, Parga-Belinkie, Milkovich e colleghi — Digital Ecosystems, Children, and Adolescents (2026)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122503/",
-      "note": "Pediatrics, 157(2), e2025075320. DOI 10.1542/peds.2025-075320. Policy statement dell’American Academy of Pediatrics, Council on Communications and Media, testo aperto su PMC. La ricerca non indica un’età unica per il primo telefono: varia da ragazzo a ragazzo. Ai caregiver chiede di impostare e tenere d’occhio privacy, download, contenuti, acquisti e tempi, e di usare controlli genitoriali su router, telefoni, tablet, console, account social e dispositivi scolastici, dentro un Family Media Plan per tutta la famiglia. Non è uno studio sulla lettura segreta delle chat. L’associazione citata nello statement su un telefono più presto per le ragazze, e la fascia di 1–2 ore, non sono riprese qui. Scade dopo 5 anni se non viene riconfermato."
+      "note": "Pediatrics, 157(2), e2025075320. DOI 10.1542/peds.2025-075320. Policy statement dell’American Academy of Pediatrics, Council on Communications and Media, testo aperto su PMC (forma finale, febbraio 2026). Sul primo telefono: la ricerca non indica un’età specifica, varia da ragazzo a ragazzo; ai caregiver chiede di impostare e tenere d’occhio privacy, download, contenuti, acquisti e tempi. In un punto distinto chiede controlli genitoriali (tempi, download, contatti, acquisti) su router, telefoni, tablet, console, account social e dispositivi scolastici. Il Family Media Plan, sempre a parte, è lo strumento per parlare di confini per tutta la famiglia. Non è uno studio sulla lettura segreta delle chat. Nello statement c’è anche un’associazione possibile fra un dispositivo avuto più presto e un adattamento comportamentale peggiore nelle ragazze, e una fascia di 1–2 ore o più di media di intrattenimento se la famiglia chiede un numero: non sono riprese nel testo. Gli statement AAP scadono dopo 5 anni se non vengono riconfermati, rivisti o ritirati."
     },
     {
       "title": "Bozzola e colleghi — Digital media exposure and pediatric health (2026)",
       "url": "https://ijponline.biomedcentral.com/articles/10.1186/s13052-026-02198-6",
-      "note": "Italian Journal of Pediatrics. Pubblicato il 23 gennaio 2026. DOI 10.1186/s13052-026-02198-6. Revisione aperta della Commissione Dipendenze Digitali della Società Italiana di Pediatria. Raccomandazioni usate qui: rinviare lo smartphone personale almeno fino ai 13 anni; evitare l’accesso a Internet senza supervisione prima dei 13 e abilitare i controlli genitoriali dopo. Sono raccomandazioni di commissione su una letteratura in gran parte associativa, non un trial di un accordo di cucina. Obesità, miopia e neuroimaging non sono ripresi."
+      "note": "Italian Journal of Pediatrics. Pubblicato il 23 gennaio 2026. DOI 10.1186/s13052-026-02198-6. Revisione della Digital Dependency Commission della Società Italiana di Pediatria. Raccomandazioni usate qui, dall’abstract: rinviare lo smartphone personale almeno fino ai 13 anni; evitare l’accesso a Internet senza supervisione prima dei 13 e abilitare i controlli genitoriali dopo. Sono raccomandazioni di commissione su una letteratura in gran parte associativa, non un trial di un accordo di cucina. Obesità, miopia e modifiche strutturali del cervello, citate nell’abstract, non sono riprese nel testo."
     },
     {
       "title": "Garante privacy — Minori e nuove tecnologie (febbraio 2021)",
@@ -48,7 +49,7 @@
     {
       "title": "AGCOM — Tutela dei minori: parental control",
       "url": "https://www.agcom.it/agcom-per-te/i-miei-diritti/tutela-dei-minori-parental-control",
-      "note": "Pagina istituzionale sulla delibera 9/23/CONS del 25 gennaio 2023, linee guida per l’art. 7-bis del decreto-legge 30 aprile 2020, n. 28. Gli operatori di accesso a Internet devono offrire gratis sistemi di parental control, cioè filtri di contenuti inappropriati per i minori e blocco dei contenuti riservati ai maggiori di 18 anni. Disattivazione, riattivazione e configurazione spettano ai maggiorenni titolari del contratto o a chi esercita la responsabilità genitoriale. È un filtro di rete e di contenuti, non la lettura della chat del telefono."
+      "note": "Pagina istituzionale sulla delibera 9/23/CONS del 25 gennaio 2023, linee guida per l’art. 7-bis del decreto-legge 30 aprile 2020, n. 28. Gli operatori di accesso a Internet devono offrire gratis sistemi di parental control: filtro di contenuti inappropriati per i minori e blocco dei contenuti riservati a un pubblico sopra i 18 anni. Disattivazione, riattivazione e configurazione spettano ai maggiorenni titolari del contratto e a chi esercita la potestà genitoriale, come scrive la pagina. La pagina lo descrive come un filtro di rete e di contenuti. Non descrive la lettura della chat del telefono."
     }
   ],
   "faq": [
@@ -62,11 +63,19 @@
     },
     {
       "question": "I controlli di sistema bastano?",
-      "answer": "Servono per i bordi che il Dipartimento e l’AAP descrivono: tempi, download o acquisti, una parte dei contenuti, e — se è detta — la posizione. Non dicono se sta bene. Il filtro che gli operatori devono offrire, delibera AGCOM 9/23/CONS, è un altro strato: è gratuito, lo configura un adulto e non legge la chat. Se un venditore ti dice che un’app basta a sapere come sta, sta parlando del suo prodotto, non di tuo figlio."
+      "answer": "Servono per i bordi che queste fonti descrivono, non per sapere se sta bene. Il Dipartimento parla di filtrare contenuti, bloccare alcune attività e limitare il tempo. L’AAP, sul telefono, chiede privacy, download, contenuti, acquisti e tempi; i controlli che elenca a parte sono tempi, download, contatti e acquisti. La posizione, se è detta, sta nel vademecum del Garante. Il filtro che gli operatori devono offrire, delibera AGCOM 9/23/CONS, è un altro strato: è gratuito, lo configurano i maggiorenni titolari del contratto o chi esercita la potestà genitoriale, e non legge la chat. Se un venditore ti dice che un’app basta a sapere come sta, sta parlando del suo prodotto, non di tuo figlio."
     },
     {
       "question": "E se lo aggira?",
       "answer": "Può succedere. Queste fonti non misurano quanto spesso, né in quanto tempo. Nominalo senza umiliarlo: «La regola era questa, l’hai spostata, la rivediamo». Poi decidi se il bordo era troppo stretto o se la conseguenza che avevate scritto vale ancora. Umiliare non è un esito misurato qui. Rivedere la regola tiene il patto visibile."
+    },
+    {
+      "question": "Devo dirgli che il filtro è acceso?",
+      "answer": "Sì, se vuoi che resti un controllo e non una sorpresa. L’AAP chiede di impostare i controlli e di fare un piano familiare, non un lucchetto scoperto per caso. Il Garante elenca che cosa può fare un programma, geolocalizzazione compresa, e chiede di leggere l’informativa se installi un’app. Dirlo fa parte di quel passaggio. Queste fonti non misurano se il segreto «a fin di bene» migliori il rapporto."
+    },
+    {
+      "question": "La posizione sempre accesa è protezione?",
+      "answer": "Il Garante la elenca fra le funzioni possibili, anche per un’emergenza. Nel testo la differenza è se è detta: un rientro, un tragitto, un accordo, oppure un pedinamento che il ragazzo non sa di avere addosso. Stattin e Kerr non raccomandano tracking e sorveglianza come prescrizione. La posizione detta non è una chat letta. La posizione nascosta, tenuta per mesi, è un’altra cosa."
     }
   ],
   "content": {
@@ -124,7 +133,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se l’unico canale è la lettura segreta, resti con dati e senza contesto. Kiesner e colleghi, su ragazzi di 13–14 anni in un campione italiano e in uno franco-canadese, trovano correlazioni fra monitoraggio e condotte, anche a un anno di distanza. Nel modello che tiene conto della stabilità e delle associazioni dello stesso momento, gli effetti da un anno all’altro quasi spariscono. Non è la prova che «quando lo scopre smette di raccontare». Non è nemmeno una licenza a non chiedere. Lo studio separa controllo, sollecitazione e disclosure, come Stattin e Kerr, e non è uno studio sulle app. Il controllo che non si dichiara compra un’occhiata e non apre il canale.",
+              "text": "Se l’unico canale è la lettura segreta, resti con dati e senza contesto. Kiesner e colleghi, su adolescenti di ottava in un campione italiano e in uno franco-canadese, trovano correlazioni fra monitoraggio e condotte, nello stesso momento e a un anno. L’abstract inquadra quel passaggio fra i 13 e i 14 anni; nel metodo l’età media è circa 14 anni in Italia e circa 14,5 nell’altro campione. Nel modello che tiene conto della stabilità e delle associazioni dello stesso momento, gli effetti da un anno all’altro sono pressoché assenti. Non è la prova che «quando lo scopre smette di raccontare». Non è nemmeno una licenza a non chiedere. Lo studio separa controllo, sollecitazione e disclosure, come Stattin e Kerr, e non è uno studio sulle app. Il controllo che non si dichiara compra un’occhiata e non apre il canale.",
               "version": 1
             }
           ]
@@ -181,7 +190,24 @@
                 },
                 {
                   "type": "text",
-                  "text": " Un tetto alla sera, un downtime, non un cronometro morale da sbandierare a cena. Serve a proteggere il sonno, non a vincere una gara di minuti.",
+                  "text": " Un tetto alla sera, un downtime, non un cronometro morale da sbandierare a cena. La sera il tema è il ",
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "telefono in camera",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": ", non una gara di minuti.",
                   "version": 1
                 }
               ]
@@ -245,7 +271,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Nessuno di questi ti dice se è triste, se subisce pressioni, se una chat lo sta schiacciando. Quello, se arriva, arriva da una frase. Il Dipartimento per le politiche della famiglia, nel set informativo del 2025, definisce il parental control come uno strumento per evitare contenuti inappropriati: filtrare, bloccare alcune attività, limitare il tempo sul dispositivo. Non legge WhatsApp e non dice se un ragazzo sta bene. Si affianca ai sistemi che gli operatori devono offrire secondo la delibera AGCOM 9/23/CONS: un filtro di contenuti, gratuito, che configurano i maggiorenni titolari del contratto o chi esercita la responsabilità genitoriale. Non è la lettura della chat. L’American Academy of Pediatrics, nel policy del 2026, chiede di impostare e tenere d’occhio privacy, download, contenuti, acquisti e tempi, dentro un piano familiare. Lo strumento tiene il bordo. Il rapporto tiene il centro.",
+              "text": "Nessuno di questi ti dice se è triste, se subisce pressioni, se una chat lo sta schiacciando. Quello, se arriva, arriva da una frase. Il Dipartimento per le politiche della famiglia, nel set informativo del 2025, definisce il parental control come uno strumento per evitare contenuti inappropriati: filtrare, bloccare alcune attività, limitare il tempo sul dispositivo. Non legge WhatsApp e non dice se un ragazzo sta bene. Si affianca ai sistemi che gli operatori devono offrire secondo la delibera AGCOM 9/23/CONS: un filtro di contenuti, gratuito, che configurano i maggiorenni titolari del contratto o chi esercita la potestà genitoriale. Non è la lettura della chat. L’American Academy of Pediatrics, nel policy del 2026, sul primo telefono chiede di impostare e tenere d’occhio privacy, download, contenuti, acquisti e tempi. A parte chiede controlli genitoriali — tempi, download, contatti, acquisti — su router, telefoni, tablet, console, account social e dispositivi scolastici. Il piano familiare è un altro strumento, per tutta la casa. Lo strumento tiene il bordo. Il rapporto tiene il centro.",
               "version": 1
             }
           ]
@@ -256,7 +282,29 @@
           "children": [
             {
               "type": "text",
-              "text": "Il Garante per la protezione dei dati personali, nel vademecum del febbraio 2021, elenca che cosa può fare un programma di parental control: blocchi e filtri, liste di parole, informazioni sull’uso (siti, chiamate, messaggi), limiti di tempo, geolocalizzazione del dispositivo, anche per un’emergenza. Se installi un’app, chiede di leggere l’informativa: quali dati, per quali fini, eventuali destinatari. Non dice che ogni app accende il microfono e non vieta di leggere i messaggi. Le app vendute come controllo invisibile — messaggi, microfono, foto senza che il figlio lo sappia — restano un altro prodotto rispetto a un filtro detto ad alta voce. Il giorno in cui la cosa viene fuori, il dialogo parte da un incidente. Non è una guida tecnica. È una ragione per non costruirci sopra la genitorialità.",
+              "text": "Il Garante per la protezione dei dati personali, nel vademecum del febbraio 2021, elenca che cosa può fare un programma di parental control: blocchi e filtri, liste di parole, informazioni sull’uso (siti, chiamate, messaggi), limiti di tempo, geolocalizzazione del dispositivo, anche per un’emergenza. Se installi un’app, chiede di leggere l’informativa: quali dati, per quali fini, eventuali destinatari. Non dice che ogni app accende il microfono e non vieta di leggere i messaggi. ",
+              "version": 1
+            },
+            {
+              "type": "text",
+              "text": "Le app vendute come controllo invisibile — messaggi, microfono, foto senza che il figlio lo sappia — restano un altro prodotto rispetto a un filtro detto ad alta voce. Fotocamera, microfono e posizione, quando un’app li chiede, sono ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/permessi-app-fotocamera-microfono-posizione",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "permessi delle app",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " da rivedere, non una prova che ti spia. Il giorno in cui la cosa viene fuori, il dialogo parte da un incidente. Non è una guida tecnica. È una ragione per non costruirci sopra la genitorialità.",
               "version": 1
             }
           ]
@@ -267,7 +315,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Se temi un pericolo immediato — una persona che lo minaccia, un contenuto che lo espone, un male che non aspetta la cena — la priorità è lui, non il software. Un adulto di fiducia, la scuola, i servizi di emergenza se serve. Non è il caso d’uso di un’app spia lasciata accesa «tanto per» per un anno. Questo articolo non è un protocollo clinico e non sostituisce chi se ne occupa di professione.",
+              "text": "Se temi un pericolo immediato — una persona che lo minaccia, una ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/sextortion-foto-intime-primi-minuti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "richiesta di foto intime",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ", qualcosa che non aspetta la cena — la priorità è lui, non il software. Un adulto di fiducia, la scuola, i servizi di emergenza se serve. Non è il caso d’uso di un’app spia lasciata accesa «tanto per» per un anno. Questo pezzo non è una guida per quel momento e non sostituisce chi sa come gestirlo.",
               "version": 1
             }
           ]
@@ -404,7 +469,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Non esiste un’età scientifica universale in cui «si può avere lo smartphone». L’AAP, nel policy del 2026, scrive che la ricerca non indica un’età unica per il primo telefono: varia da ragazzo a ragazzo. La Società Italiana di Pediatria, nella revisione pubblicata nel 2026, raccomanda invece di rinviare lo smartphone personale almeno fino ai 13 anni, di evitare Internet senza supervisione prima dei 13 e di abilitare i controlli genitoriali dopo. Sono due indicazioni diverse. La revisione della SIP è una raccomandazione di commissione su una letteratura in gran parte associativa, non un trial di un accordo firmato in cucina. Trattale come ipotesi da spiegare, non come una tabella morale.",
+              "text": "Non esiste un’età scientifica universale in cui «si può avere lo smartphone». Età e regole del ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/primo-smartphone-eta-e-regole",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "primo smartphone",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " stanno in un pezzo a parte. L’AAP, nel policy del 2026, scrive che la ricerca non indica un’età unica per il primo telefono: varia da ragazzo a ragazzo. La Società Italiana di Pediatria, nella revisione pubblicata nel 2026, raccomanda invece di rinviare lo smartphone personale almeno fino ai 13 anni, di evitare Internet senza supervisione prima dei 13 e di abilitare i controlli genitoriali dopo. Sono due indicazioni diverse. La revisione della SIP è una raccomandazione di commissione su una letteratura in gran parte associativa, non un trial di un accordo firmato in cucina. Trattale come ipotesi da spiegare, non come una tabella morale.",
               "version": 1
             }
           ]
@@ -576,110 +658,6 @@
             {
               "type": "text",
               "text": "Controllare il tempo dello schermo la sera è una rete sul sonno. Leggere con chi parla è un’indagine. La prima si può mostrare. La seconda, salvo un rischio serio e detto, non è protezione: è il bisogno di non tollerare un angolo che non vedi. Il software non chiude quegli angoli. Sposta solo il momento in cui lo scopri.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Leggere WhatsApp è proteggerlo?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se è di nascosto e per abitudine, non è il controllo che queste fonti descrivono. Stattin e Kerr non raccomandano tracking e sorveglianza come prescrizione. Un’eccezione stretta — un rischio serio, detto, temporaneo — non è uno stile educativo. Il Garante elenca, fra le funzioni possibili, anche informazioni su chiamate e messaggi, e chiede di leggere l’informativa se installi un’app: non è un via libera a mesi di lettura silenziosa. Se ti serve leggere tutto per stare tranquillo, il testo non è la fonte di quella tranquillità.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Qual è l’età giusta per il primo smartphone?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non c’è un’età unica che la ricerca firmi al posto tuo. L’AAP, nel 2026, scrive che non c’è un’età specifica per il primo telefono: dipende dal ragazzo. La Società Italiana di Pediatria raccomanda di rinviare lo smartphone personale almeno fino ai 13 anni e di evitare Internet senza supervisione prima di quell’età, con i controlli genitoriali dopo. Un telefono prima, anche con regole visibili, non risulta «più sano» in queste fonti. Il pezzo da non saltare è il patto, insieme all’età che hai scelto di spiegare.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "I controlli di sistema bastano?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Servono per i bordi che il Dipartimento e l’AAP descrivono: tempi, download o acquisti, una parte dei contenuti, e — se è detta — la posizione. Non dicono se sta bene. Il filtro che gli operatori devono offrire, delibera AGCOM 9/23/CONS, è un altro strato: è gratuito, lo configura un adulto e non legge la chat. Se un venditore ti dice che un’app basta a sapere come sta, sta parlando del suo prodotto, non di tuo figlio.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "E se lo aggira?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Può succedere. Queste fonti non misurano quanto spesso, né in quanto tempo. Nominalo senza umiliarlo: «La regola era questa, l’hai spostata, la rivediamo». Poi decidi se il bordo era troppo stretto o se la conseguenza che avevate scritto vale ancora. Umiliare non è un esito misurato qui. Rivedere la regola tiene il patto visibile.",
               "version": 1
             }
           ]
