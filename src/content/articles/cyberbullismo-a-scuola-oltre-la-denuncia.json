@@ -5,46 +5,57 @@
   "cover": "/images/covers/cyberbullismo-a-scuola-oltre-la-denuncia.png",
   "coverAlt": "Illustrazione editoriale a linee: gruppo di studenti in discussione calma attorno a un quaderno — cyberbullismo a scuola.",
   "publishedAt": "2026-11-04T09:00:00.000+01:00",
+  "updatedAt": "2026-12-01T09:00:00.000+01:00",
   "authorSlugs": ["matteo-foroni"],
   "categorySlugs": ["genitori-e-scuola", "sicurezza-online"],
-  "readingTime": 12,
+  "readingTime": 11,
   "status": "published",
   "seo": {
-    "metaTitle": "Cyberbullismo a scuola: oltre la denuncia",
-    "metaDescription": "Cyberbullismo a scuola: che cosa fare oltre la denuncia. Una guida calma per docenti, dentro il regolamento, senza panico e senza norme improvvisate.",
+    "metaTitle": "Cyberbullismo a scuola: cosa fare oltre la denuncia",
+    "metaDescription": "Cyberbullismo a scuola: che cosa fare oltre la denuncia. Referente e famiglie, senza nomi in circolare e senza un termine in ore.",
     "noIndex": false
   },
   "sources": [
     {
       "title": "Normattiva — Legge 29 maggio 2017, n. 71, testo vigente",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-05-29;71",
-      "note": "Disposizioni a tutela dei minori per la prevenzione e il contrasto dei fenomeni del bullismo e del cyberbullismo. Testo vigente, che include le modifiche della legge 17 maggio 2024, n. 70, in vigore dal 14 giugno 2024. Non si citano insieme il PDF della Gazzetta e la scheda dello stesso atto: sono la stessa legge. Art. 1: prevenzione e contrasto privilegiando azioni formative ed educative; obbligo di chi ha la responsabilità genitoriale di orientare i figli all’uso corretto delle tecnologie e di vigilarne l’uso. Il bullismo (comma 1-bis) è aggressione o molestia reiterate. Il cyberbullismo (comma 2) è più largo e non ripete i tre criteri intenzione-ripetizione-squilibrio. Art. 4: codice interno, tavolo permanente di monitoraggio, recepimento delle linee nel regolamento, docente referente. Art. 5, comma 1, salvo che il fatto costituisca reato: il dirigente applica le procedure delle linee, informa tempestivamente i genitori, promuove iniziative educative. Nei casi più gravi, se le condotte sono reiterate e comunque quando l’educazione non ha esito, riferisce alle autorità. «Tempestivamente» è sull’informazione ai genitori, non un termine in ore."
+      "note": "Disposizioni a tutela dei minori per la prevenzione e il contrasto dei fenomeni del bullismo e del cyberbullismo. Testo vigente, che include le modifiche della legge 17 maggio 2024, n. 70, in vigore dal 14 giugno 2024: Normattiva segna il 14-6-2024 per gli artt. 1, 4 e 5, e la legge 70 entra in vigore il 14/06/2024 (GU n. 125 del 30-05-2024). Non si citano insieme il PDF della Gazzetta e la scheda dello stesso atto: sono la stessa legge. Art. 1: prevenzione e contrasto privilegiando azioni formative ed educative; obbligo di chi ha la responsabilità genitoriale di orientare i figli al corretto utilizzo delle tecnologie e di presidiarne l’uso. Il testo dice «presidiarne», non «vigilarne», e non descrive la lettura delle chat. Il bullismo (comma 1-bis) è l’aggressione o la molestia reiterate, idonee a provocare sentimenti di ansia, di timore, di isolamento o di emarginazione; il comma prosegue con un elenco di atti che il testo non ripete. Il cyberbullismo (comma 2) è più largo e non ripete i tre criteri intenzione-ripetizione-squilibrio: include la diffusione di contenuti online aventi a oggetto anche un familiare, se lo scopo intenzionale e predominante è isolare un minore o un gruppo. Art. 4: codice interno, tavolo permanente di monitoraggio, recepimento delle linee nel regolamento, anche per le procedure, e un docente referente che coordina le iniziative. Art. 5, comma 1, salvo che il fatto costituisca reato: il dirigente applica le procedure delle linee, informa tempestivamente i genitori o chi esercita la responsabilità genitoriale, promuove iniziative educative, anche con il coinvolgimento della classe in percorsi di mediazione. Nei casi più gravi, ovvero se le condotte sono reiterate, e comunque quando le iniziative educative non hanno prodotto esito positivo, riferisce alle autorità competenti. «Tempestivamente» è sull’informazione ai genitori, non un termine in ore."
     },
     {
       "title": "MIM — Linee di orientamento, decreto prot. 18 del 13 gennaio 2021",
       "url": "https://www.mim.gov.it/-/decreto-ministeriale-n-18-del-13-gennaio-2021",
-      "note": "Linee di orientamento per la prevenzione e il contrasto del bullismo e del cyberbullismo. Il testo è nel PDF allegato a questa pagina. Docente referente. È utile costituire, in ogni scuola o plesso, un Team Antibullismo e un Team per l’Emergenza. I docenti segnalano gli episodi al referente o al team. Negli episodi acuti la prima azione è orientata a proteggere chi ha subito. Schema suggerito: colloquio individuale con la vittima, colloquio individuale con chi ha agito, possibile colloquio congiunto solo se le condizioni di consapevolezza lo consentono. Incontro fra le parti solo se sono pronte e il team rileva un pentimento reale. Se il comportamento ha rilevanza penale, la scuola segnala all’autorità giudiziaria. Per le segnalazioni di cyberbullismo il dirigente informa tempestivamente la famiglia, come indica la legge 71/2017, sentiti i team. Le linee non prescrivono il sequestro del telefono."
+      "note": "Linee di orientamento per la prevenzione e il contrasto del bullismo e del cyberbullismo. Il testo è nel PDF allegato a questa pagina. Docente referente. In ogni scuola o plesso è utile un Team Antibullismo e un Team per l’Emergenza, o un gruppo di lavoro integrato. I docenti segnalano gli episodi al referente scolastico o al Team Antibullismo. Negli episodi acuti di bullismo la prima azione è orientata alla tutela di chi ha subito. Lo schema suggerito: colloquio individuale con chi ha subito, colloquio individuale con chi ha agito, colloquio insieme solo se le condizioni di consapevolezza lo consentono; l’ordine si valuta volta per volta. L’incontro fra le parti solo se sono pronte e il team rileva un genuino senso di pentimento e di riparazione. Se il comportamento ha rilevanza penale, è obbligo della scuola segnalare all’autorità giudiziaria. Per le segnalazioni di cyberbullismo il dirigente ha l’obbligo di informare tempestivamente la famiglia, come indica la legge 71/2017. Una consultazione preventiva con i team è consigliata («si consiglia»), non è un presupposto scritto nella legge. Le linee non prescrivono il sequestro del telefono: nel PDF non c’è una regola sui telefoni degli studenti (l’unica occorrenza vicina è un «recapito telefonico» in una scheda di contatti)."
     },
     {
       "title": "MIM — Nota prot. 121 del 20 gennaio 2025",
       "url": "https://www.mim.gov.it/web/miur-usr-campania/-/protocollo-nr-121-del-20-01-2025-aoodgsip-d-g-per-lo-studente-l-integrazione-e-la-partecipazione-disposizioni-a-tutela-dei-minori-per-la-prevenzione-e",
-      "note": "Nota nazionale AOODGSIP prot. 121 del 20 gennaio 2025, adempimenti delle scuole dopo la legge 17 maggio 2024, n. 70. Questa pagina dell’USR Campania la ripubblica con il PDF allegato. Le scuole applicano le procedure delle linee di orientamento del decreto prot. 18 del 13 gennaio 2021. L’art. 4, come modificato, chiede il codice interno, il tavolo permanente di monitoraggio, il recepimento nel regolamento e il docente referente. Le linee prevedono anche Team Antibullismo e Team per l’Emergenza. La nota dà notizia del tavolo tecnico nazionale istituito con decreto 18 novembre 2024, n. 232: non è ripreso nel testo. Non aggiunge un termine in ore per la denuncia."
+      "note": "Nota nazionale AOODGSIP prot. 121 del 20 gennaio 2025, adempimenti delle scuole dopo la legge 17 maggio 2024, n. 70. Questa pagina dell’USR Campania la ripubblica; il testo letto è il PDF degli adempimenti allegato. Le scuole applicano le procedure delle linee di orientamento del decreto prot. 18 del 13 gennaio 2021. L’art. 4, come modificato, chiede il codice interno, il tavolo permanente di monitoraggio, il recepimento nel regolamento e il docente referente. La nota chiama questi adempimenti urgenti e indifferibili. Non aggiunge un termine in ore per la denuncia. Sulle linee, la nota scrive che prevedono il docente referente e, in ogni scuola o plesso, il Team Antibullismo e il Team per l’Emergenza, ovvero un gruppo di lavoro integrato: nelle linee la formula è «è utile». La nota dà notizia del tavolo tecnico nazionale istituito con decreto 18 novembre 2024, n. 232: non è ripreso nel testo."
     },
     {
       "title": "Vaillancourt, Faris e Mishna — Cyberbullying in children and youth (2017)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5455867/",
-      "note": "Canadian Journal of Psychiatry, 62(6), 368–373. Online il 19 dicembre 2016, fascicolo di giugno 2017. DOI 10.1177/0706743716684791. Testo aperto su PMC. Applicare online intenzione, ripetizione e squilibrio di potere è difficile: l’intenzione si legge male senza il tono; un atto solo può persistere perché si condivide e si rivede; la tecnologia può creare lo squilibrio (anonimato, pubblico, marginalizzazione). Non è uno studio di prevalenza italiano e non è un protocollo per i docenti."
+      "note": "Canadian Journal of Psychiatry, 62(6), 368–373. Online il 19 dicembre 2016, fascicolo di giugno 2017. DOI 10.1177/0706743716684791. PMID 28562091. Testo aperto su PMC. Applicare online intenzione, ripetizione e squilibrio di potere è difficile: l’intenzione si legge male senza il tono (prosodia e tono della voce); un atto solo può restare perché si può condividere e rivedere; la tecnologia può creare lo squilibrio, a differenza del bullismo in presenza che di solito parte da uno squilibrio già esistente. Altri fattori citati: anonimato percepito, lo status di chi agisce legato al numero di chi lo sostiene online, l’appartenenza di chi subisce a un gruppo marginalizzato. Il paper discute anche implicazioni per la salute: non entrano in questo pezzo. Non è uno studio di prevalenza italiano e non dice al docente che cosa fare in classe."
     },
     {
       "title": "Corcoran, Mc Guckin e Prentice — Cyberbullying or cyber aggression? (2015)",
       "url": "https://www.mdpi.com/2075-4698/5/2/245",
-      "note": "Societies, 5(2), 245–255. DOI 10.3390/soc5020245. Articolo aperto. Le definizioni importano spesso intenzione, ripetizione e squilibrio di potere, ma quegli elementi sono difficili da identificare online. Gli autori sostengono che l’etichetta «cyberbullismo» può essere troppo stretta rispetto all’aggressione online. Non c’è una definizione condivisa. Non è la legge italiana e non misura che cosa dire in classe."
+      "note": "Societies, 5(2), 245–255. Pubblicazione giugno 2015. DOI 10.3390/soc5020245. Articolo aperto. Lucie Corcoran, Conor Mc Guckin, Garry Prentice. Le definizioni importano spesso intenzione, ripetizione e squilibrio di potere, ma quegli elementi sono difficili da identificare online. Gli autori scrivono che manca una concettualizzazione condivisa, che «cyberbullismo» può non essere il termine più adatto e che l’etichetta è un fuoco stretto rispetto all’aggressione online, a cui dicono di rivolgere l’attenzione. Non è la legge italiana e non misura che cosa dire in classe."
+    },
+    {
+      "title": "Garante privacy — Scuola, domande frequenti",
+      "url": "https://www.garanteprivacy.it/temi/scuola",
+      "note": "Domanda 7, comunicazioni scuola-famiglia: in circolari, delibere o altre comunicazioni non rivolte a destinatari specifici non possono essere inseriti dati personali che rendano identificabili gli alunni, per esempio quelli coinvolti in casi di bullismo o quelli con sanzioni disciplinari o altre vicende delicate. Non fissa un termine per la denuncia e non parla della copia conservata in un canale scolastico. La domanda 9 lascia alle scuole la disciplina dell’uso dello smartphone in aula: non è usata nel testo, che rimanda al pezzo sullo smartphone a scuola."
+    },
+    {
+      "title": "Telefono Azzurro — 19696, pagina 13-18 anni",
+      "url": "https://azzurro.it/ragazzi-13-18/",
+      "note": "Pagina «Ragazzi 13-18». Il 19696, o la chat, è gratuito, attivo 24 ore su 24, tutti i giorni dell’anno, da rete fissa e mobile: una persona che ascolta e dà un aiuto. Non è la procedura della scuola e non è il pronto intervento. Il materiale dannoso o pedopornografico, sulla stessa pagina, va segnalato con Clicca e Segnala, non su questa linea. La pagina è scritta per i 13-18 anni: non la estendiamo alle età che non nomina."
     }
   ],
   "faq": [
     {
       "question": "Devo sporgere denuncia io, subito?",
-      "answer": "Non ogni episodio parte dalla questura, e non spetta a un articolo dirti se questo è un reato. L’art. 5 della legge 71, salvo che il fatto costituisca reato, distingue le iniziative educative dal rinvio alle autorità: nei casi più gravi, se la condotta è reiterata, e comunque quando l’educazione non ha prodotto esito. Le linee del 2021 aggiungono un passaggio diverso: se il comportamento ha rilevanza penale, la scuola segnala all’autorità giudiziaria. «Tempestivamente», nella legge, riguarda l’informazione ai genitori, non un conteggio di ore. Se c’è un pericolo immediato, la tutela della persona viene prima del dibattito. Per il resto: regolamento, referente, dirigente. Non un gruppo di chat che «decide di denunciare» al posto della scuola."
+      "answer": "Non ogni episodio parte dalla questura, e non spetta a un articolo dirti se questo è un reato. L’art. 5 della legge 71, salvo che il fatto costituisca reato, distingue le iniziative educative dal rinvio alle autorità: nei casi più gravi, ovvero se le condotte sono reiterate, e comunque quando l’educazione non ha prodotto esito positivo. Le linee del 2021 aggiungono un passaggio diverso: se il comportamento ha rilevanza penale, è obbligo della scuola segnalarlo all’autorità giudiziaria. «Tempestivamente», nella legge, riguarda l’informazione ai genitori, non un conteggio di ore. Se c’è un pericolo immediato, la tutela della persona viene prima del dibattito. Per il resto: regolamento, referente, dirigente. Non un gruppo di chat che «decide di denunciare» al posto della scuola."
     },
     {
       "question": "Sequestrare i telefoni risolve?",
@@ -56,7 +67,15 @@
     },
     {
       "question": "Che cosa dico alla classe?",
-      "answer": "Una regola, senza il riassunto del fatto. Non si inoltra un contenuto che ferisce. Chi lo riceve lo dice a un adulto invece di farlo girare. Poi si torna al programma. Queste fonti non misurano se un discorso lungo sul «fenomeno» lasci l’aula più ansiosa. Le linee chiedono di non fare del caso un secondo pubblico."
+      "answer": "Una regola, senza il riassunto del fatto. Non si inoltra un contenuto che ferisce. Chi lo riceve lo dice a un adulto invece di farlo girare. Poi si torna al programma. Queste fonti non misurano se un discorso lungo sul «fenomeno» lasci l’aula più ansiosa. Le linee consigliano di coinvolgere la classe solo se chi ha agito dà un segnale chiaro di cambiamento e se il coinvolgimento non espone in negativo chi ha subito. Chiedono anche riservatezza, e di non esporre una seconda volta chi ha subito."
+    },
+    {
+      "question": "Il 19696 sostituisce la scuola?",
+      "answer": "No. Sulla pagina di Telefono Azzurro per i 13-18 anni il 19696 è gratuito, attivo 24 ore su 24, tutti i giorni dell’anno, anche in chat: c’è una persona che ascolta. Non è la procedura dell’istituto e non è il pronto intervento. Il materiale dannoso o pedopornografico, sulla stessa pagina, si segnala con Clicca e Segnala, non su quella linea. La pagina non parla delle età sotto i 13."
+    },
+    {
+      "question": "Posso mettere il nome in una circolare?",
+      "answer": "No, se la comunicazione non ha destinatari specifici. Il Garante, nella pagina sulla scuola, alla domanda sulle comunicazioni scuola-famiglia, risponde che in circolari, delibere e altre comunicazioni non rivolte a destinatari specifici non si inseriscono dati che rendano identificabili gli alunni: per esempio chi è coinvolto in un caso di bullismo, o chi ha una sanzione disciplinare. Una storia sull’account dell’istituto rientra in quel tipo di comunicazione. La copia in un canale scolastico, senza un giro di commenti, è un’altra cosa: quella risposta non ne parla."
     }
   ],
   "content": {
@@ -80,7 +99,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il cyberbullismo non è «internet fa male» e non è ogni lite in chat. Nella ricerca una tradizione porta online tre criteri del bullismo: intenzione, ripetizione, squilibrio di potere. Vaillancourt, Faris e Mishna (2017) scrivono che online quei criteri sono difficili. L’intenzione si legge male senza il tono. Un atto solo può restare, perché il contenuto si può condividere e rivedere. La tecnologia stessa può creare lo squilibrio: anonimato, pubblico, marginalizzazione. Corcoran, Mc Guckin e Prentice (2015) aggiungono che non c’è una definizione condivisa, e che l’etichetta può essere stretta rispetto all’aggressione online. Non sono studi sulla prevalenza in Italia e non sono un protocollo per i docenti. La legge italiana, più sotto, non copia quei tre criteri. Restano tre fatti pratici, anche senza l’etichetta: il pubblico può essere largo, il contenuto resta, la giornata scolastica non chiude il caso alle 14.",
+              "text": "Il cyberbullismo non è «internet fa male» e non è ogni lite in chat. Nella ricerca una tradizione porta online tre criteri del bullismo: intenzione, ripetizione, squilibrio di potere. Vaillancourt, Faris e Mishna (2017) scrivono che online quei criteri sono difficili. L’intenzione si legge male senza il tono della voce. Un atto solo può restare, perché il contenuto si può condividere e rivedere. La tecnologia stessa può creare lo squilibrio, a differenza del bullismo in presenza, che di solito parte da uno squilibrio già esistente. Contano anche l’anonimato percepito, quanti stanno dalla parte di chi agisce e se chi subisce appartiene a un gruppo marginalizzato. Corcoran, Mc Guckin e Prentice (2015) aggiungono che non c’è una definizione condivisa, e che l’etichetta può essere stretta rispetto all’aggressione online. Non sono studi sulla prevalenza in Italia e non dicono al docente che cosa fare in classe. La legge italiana, più sotto, non copia quei tre criteri. Restano tre fatti pratici, anche senza l’etichetta: il pubblico può essere largo, il contenuto resta, la giornata scolastica non chiude il caso alle 14.",
               "version": 1
             }
           ]
@@ -91,7 +110,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Non ogni cattiveria è bullismo nel senso della legge. Nell’art. 1 della legge 29 maggio 2017, n. 71, il bullismo è l’aggressione o la molestia reiterate, idonee a provocare ansia, timore, isolamento o emarginazione. Il cyberbullismo, nello stesso articolo, è più largo e non chiede i tre criteri della ricerca: pressione, aggressione, molestia, ricatto, ingiuria, denigrazione, diffamazione, furto d’identità, alterazione, acquisizione illecita, manipolazione o trattamento illecito di dati personali in danno di minorenni, per via telematica, e anche la diffusione di contenuti online — pure su familiari — il cui scopo intenzionale e predominante sia isolare un minore o un gruppo, con un serio abuso, un attacco dannoso o la messa in ridicolo. Un insulto isolato, una lite tra pari, una battuta caduta male vanno visti per quello che sono. Gonfiare tutto a «cyberbullismo» produce panico e procedure storte. Minimizzare — «è solo un gruppo» — lascia solo chi sta subendo. Il lavoro dell’adulto è distinguere, in fretta e senza teatro. Un episodio grave si ferma anche se l’etichetta non è chiusa.",
+              "text": "Non ogni cattiveria è bullismo nel senso della legge. Nell’art. 1 della legge 29 maggio 2017, n. 71, il bullismo è l’aggressione o la molestia reiterate, idonee a provocare sentimenti di ansia, di timore, di isolamento o di emarginazione. Il cyberbullismo, nello stesso articolo, è più largo e non chiede i tre criteri della ricerca: pressione, aggressione, molestia, ricatto, ingiuria, denigrazione, diffamazione, furto d’identità, alterazione, acquisizione illecita, manipolazione o trattamento illecito di dati personali in danno di minorenni, per via telematica, e anche la diffusione di contenuti online — anche quando riguardano un familiare — il cui scopo intenzionale e predominante sia isolare un minore o un gruppo, con un serio abuso, un attacco dannoso o la messa in ridicolo. Un insulto isolato, una lite tra pari, una battuta caduta male vanno visti per quello che sono. Gonfiare tutto a «cyberbullismo» produce panico e procedure storte. Minimizzare — «è solo un gruppo» — lascia solo chi sta subendo. Il lavoro dell’adulto è distinguere, in fretta e senza teatro. Un episodio grave si ferma anche se l’etichetta non è chiusa.",
               "version": 1
             }
           ]
@@ -233,7 +252,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Le linee di orientamento del 2021 suggeriscono il colloquio individuale con chi ha subito e con chi ha agito; il colloquio insieme solo se le condizioni di consapevolezza lo consentono. Far incontrare le due parti solo se sono pronte e il team vede un pentimento reale. Il primo giorno, se chi ha subito non è al sicuro, l’incontro è un’altra esposizione. Non è codardia. È ordine.",
+                  "text": " Le linee di orientamento del 2021 suggeriscono il colloquio individuale con chi ha subito e con chi ha agito; il colloquio insieme solo se le condizioni di consapevolezza lo consentono. Far incontrare le due parti solo se sono pronte e il team vede un pentimento genuino e una volontà di riparazione. Il primo giorno, se chi ha subito non è al sicuro, l’incontro è un’altra esposizione. Non è codardia. È ordine.",
                   "version": 1
                 }
               ]
@@ -258,7 +277,24 @@
           "children": [
             {
               "type": "text",
-              "text": "In Italia la prevenzione e il contrasto di bullismo e cyberbullismo stanno nella legge 29 maggio 2017, n. 71, nel testo vigente, che include le modifiche della legge 17 maggio 2024, n. 70, in vigore dal 14 giugno 2024. L’art. 1 privilegia azioni formative ed educative e affida a chi esercita la responsabilità genitoriale l’orientamento a un uso corretto delle tecnologie e la vigilanza sull’uso. L’art. 4 chiede a ogni scuola, in autonomia e in conformità alle linee di orientamento, un codice interno e un tavolo permanente di monitoraggio, di recepire le linee nel regolamento — comprese le procedure — e di individuare fra i docenti un referente che coordini. L’art. 5, salvo che il fatto costituisca reato, prevede che il dirigente applichi le procedure delle linee, informi tempestivamente i genitori e promuova iniziative educative, anche con una mediazione di classe. Nei casi più gravi, oppure se le condotte sono reiterate, e comunque quando le iniziative educative non hanno prodotto esito, il dirigente riferisce alle autorità competenti. «Tempestivamente» riguarda l’informazione ai genitori, non un termine in ore per la denuncia.",
+              "text": "In Italia la prevenzione e il contrasto di bullismo e cyberbullismo stanno nella legge 29 maggio 2017, n. 71, nel testo vigente, che include le modifiche della legge 17 maggio 2024, n. 70, in vigore dal 14 giugno 2024. L’art. 1 privilegia azioni formative ed educative e affida a chi esercita la responsabilità genitoriale l’orientamento a un uso corretto delle tecnologie e il presidio sull’uso. Quel presidio non descrive la lettura delle chat: ne parliamo nel pezzo sul ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "controllo genitori",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". L’art. 4 chiede a ogni scuola, in autonomia e in conformità alle linee di orientamento, un codice interno e un tavolo permanente di monitoraggio, di recepire le linee nel regolamento — comprese le procedure — e di individuare fra i docenti un referente che coordini. L’art. 5, salvo che il fatto costituisca reato, prevede che il dirigente applichi le procedure delle linee, informi tempestivamente i genitori, o chi esercita la responsabilità genitoriale, e promuova iniziative educative, anche con una mediazione di classe. Nei casi più gravi, ovvero se le condotte sono reiterate, e comunque quando le iniziative educative non hanno prodotto esito positivo, il dirigente riferisce alle autorità competenti. «Tempestivamente» riguarda l’informazione ai genitori, non un termine in ore per la denuncia.",
               "version": 1
             }
           ]
@@ -269,7 +305,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Questo articolo non è una circolare e non sostituisce gli atti del tuo istituto. Non ti dice in quante ore, con quale modulo, né se «questo» caso va in questura. Le Linee di orientamento adottate con decreto prot. 18 del 13 gennaio 2021 indicano il docente referente e ritengono utile un Team Antibullismo e un Team per l’Emergenza. I docenti segnalano gli episodi al referente o al team. Negli episodi acuti la prima azione è orientata a proteggere chi ha subito. Se il comportamento ha rilevanza penale, le linee scrivono che la scuola deve segnalarlo all’autorità giudiziaria. Per le segnalazioni di cyberbullismo il dirigente informa tempestivamente la famiglia, sentiti i team. Le linee non prescrivono il sequestro del telefono. La nota del Ministero prot. 121 del 20 gennaio 2025 richiama le scuole a quelle procedure e agli obblighi dell’art. 4 come modificato. Non aggiunge un conteggio di ore. Se un testo online ti dà un minutaggio legale, sta indovinando. Tu apri il regolamento dell’istituto e parli con il referente e con il dirigente.",
+              "text": "Questo articolo non è una circolare e non sostituisce gli atti del tuo istituto. Non ti dice in quante ore, con quale modulo, né se «questo» caso va in questura. Le Linee di orientamento adottate con decreto prot. 18 del 13 gennaio 2021 indicano il docente referente e ritengono utile, in ogni scuola o plesso, un Team Antibullismo e un Team per l’Emergenza, o un gruppo di lavoro integrato. I docenti segnalano gli episodi al referente o al Team Antibullismo. Negli episodi acuti la prima azione è orientata a proteggere chi ha subito. Se il comportamento ha rilevanza penale, le linee scrivono che è obbligo della scuola segnalarlo all’autorità giudiziaria. Per le segnalazioni di cyberbullismo il dirigente ha l’obbligo di informare tempestivamente la famiglia, come indica la legge 71/2017. Le linee consigliano, prima, di consultare i team. Non è un passaggio che la legge mette prima dell’informazione ai genitori. Le linee non prescrivono il sequestro del telefono. La nota del Ministero prot. 121 del 20 gennaio 2025 richiama le scuole a quelle procedure e agli obblighi dell’art. 4 come modificato. Docente referente, codice interno e tavolo permanente di monitoraggio sono, nella nota, adempimenti urgenti e indifferibili. Non aggiunge un conteggio di ore. Se un testo online ti dà un minutaggio legale, sta indovinando. Tu apri il regolamento dell’istituto e parli con il referente e con il dirigente.",
               "version": 1
             }
           ]
@@ -280,7 +316,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Due errori simmetrici. Trattare ogni episodio come un fascicolo penale, e paralizzarsi. Trattare ogni episodio come «roba da ragazzi», e non aprire nemmeno la procedura interna. La via di mezzo è noiosa ed è quella giusta: fatti, tutela di chi ha subito, intervento educativo su chi ha agito, famiglie informate con misura. Le autorità entrano nei casi più gravi o reiterati, quando l’educazione non ha esito, e — se il fatto ha rilevanza penale — con la segnalazione che le linee indicano come obbligo della scuola. La calma è il tono. Non è un rinvio di una settimana «per vedere se si calma da solo», mentre un contenuto continua a girare.",
+              "text": "Due errori simmetrici. Trattare ogni episodio come un fascicolo penale, e paralizzarsi. Trattare ogni episodio come «roba da ragazzi», e non aprire nemmeno la procedura interna. La via di mezzo è noiosa ed è quella giusta: fatti, tutela di chi ha subito, intervento educativo su chi ha agito, famiglie informate con misura. Le autorità entrano nei casi più gravi, ovvero se le condotte sono reiterate, e comunque quando l’educazione non ha prodotto esito positivo. Se il fatto ha rilevanza penale, le linee indicano la segnalazione come obbligo della scuola. La calma è il tono. Non è un rinvio di una settimana «per vedere se si calma da solo», mentre un contenuto continua a girare.",
               "version": 1
             }
           ]
@@ -314,7 +350,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Chi ha subito ha bisogno di essere creduto quanto basta per agire, senza un interrogatorio. Non chiedere «ma tu che cosa hai fatto per provocarli» come apertura. Non promettere «lo faccio sparire da internet entro oggi»: non è una promessa che un docente controlla. Prometti il prossimo passo vero: referente, famiglia, che cosa non dovrà affrontare da solo a ricreazione. Chiedi anche che cosa non vuole che tu faccia. A volte la paura più grande è il modo in cui gli adulti rilanciano.",
+              "text": "Chi ha subito ha bisogno di essere creduto quanto basta per agire, senza un interrogatorio. Non chiedere «ma tu che cosa hai fatto per provocarli» come apertura. Non promettere «lo faccio sparire da internet entro oggi»: non è una promessa che un docente controlla. Prometti il prossimo passo vero: referente, famiglia, che cosa non dovrà affrontare da solo a ricreazione. Chiedi anche che cosa non vuole che tu faccia. A volte la paura più grande è il modo in cui gli adulti rilanciano. Per i 13-18 anni, Telefono Azzurro indica il 19696: è gratuito, attivo 24 ore su 24 e tutti i giorni, anche in chat. È un ascolto. Non sostituisce il referente e non è il pronto intervento.",
               "version": 1
             }
           ]
@@ -410,7 +446,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Una storia sull’account dell’istituto che allude al caso, anche «senza nomi», spesso rende identificabile chi non voleva esserlo. La condanna pubblica non è tutela.",
+                  "text": " Il Garante, nelle domande sulla scuola, dice che in circolari, delibere e altre comunicazioni non rivolte a destinatari specifici non possono essere inseriti dati che rendano identificabili gli alunni, per esempio chi è coinvolto in un caso di bullismo o chi ha una sanzione disciplinare. Una storia sull’account dell’istituto che allude al caso è una comunicazione senza destinatari specifici. La condanna pubblica non è tutela.",
                   "version": 1
                 }
               ]
@@ -474,7 +510,24 @@
           "children": [
             {
               "type": "text",
-              "text": "C’è un caso in cui la prudenza diventa più stretta. Se il contenuto riguarda immagini intime di un minore, non aprirlo «per verificare» in un giro di colleghi, non salvarlo sul telefono personale, non chiedere di «rivederlo». Segnala subito a chi è tenuto a gestire il caso. La curiosità adulta non è diligenza. È un altro rischio, e va chiuso per primo.",
+              "text": "C’è un caso in cui la prudenza diventa più stretta. Se il contenuto riguarda immagini intime di un minore, non aprirlo «per verificare» in un giro di colleghi, non salvarlo sul telefono personale, non chiedere di «rivederlo». Segnala subito a chi è tenuto a gestire il caso. Se c’è una richiesta o una minaccia di diffonderle, i primi minuti sono nel pezzo sulle ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/sextortion-foto-intime-primi-minuti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "richieste di foto intime",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". La curiosità adulta non è diligenza. È un altro rischio, e va chiuso per primo.",
               "version": 1
             }
           ]
@@ -582,111 +635,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Se hai visto il giro senza essere il docente di quella classe, il lavoro non cambia: non rilanciare, non interrogare in pubblico, un passaggio solo a chi coordina. Lo stesso vale per chi educa fuori dall’aula. Il gruppo degli altri genitori non è un canale scolastico. È un feed con i nomi veri.",
+              "text": "Se hai visto il giro senza essere il docente di quella classe, il lavoro non cambia: non rilanciare, non interrogare in pubblico, un passaggio solo a chi coordina. Lo stesso vale per chi educa fuori dall’aula. Il gruppo degli altri genitori non è un canale scolastico: è una ",
               "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
+            },
+            {
+              "type": "link",
+              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "chat di classe",
+                  "version": 1
+                }
+              ]
+            },
             {
               "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Devo sporgere denuncia io, subito?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non ogni episodio parte dalla questura, e non spetta a un articolo dirti se questo è un reato. L’art. 5 della legge 71, salvo che il fatto costituisca reato, distingue le iniziative educative dal rinvio alle autorità: nei casi più gravi, se la condotta è reiterata, e comunque quando l’educazione non ha prodotto esito. Le linee del 2021 aggiungono un passaggio diverso: se il comportamento ha rilevanza penale, la scuola segnala all’autorità giudiziaria. «Tempestivamente», nella legge, riguarda l’informazione ai genitori, non un conteggio di ore. Se c’è un pericolo immediato, la tutela della persona viene prima del dibattito. Per il resto: regolamento, referente, dirigente. Non un gruppo di chat che «decide di denunciare» al posto della scuola.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Sequestrare i telefoni risolve?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No, e le linee di orientamento del 2021 non lo prescrivono. Può servire, dentro le regole dell’istituto, a interrompere un giro in quel momento. Non spegne un contenuto già inoltrato e non sostituisce l’ascolto. Uno spettacolo di sequestri sposta l’attenzione su di te e lascia il contenuto dove già sta: sui telefoni degli altri.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Una sola storia crudele è già cyberbullismo?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Dipende da quale definizione usi, e non coincidono. Nella ricerca i tre criteri — intenzione, ripetizione, squilibrio — sono difficili da applicare online, e un contenuto solo può restare visibile. Nella legge italiana il bullismo richiede la reiterazione; il cyberbullismo è definito in modo più largo e non copia quei tre criteri. Un episodio grave si ferma comunque. L’etichetta non decide la prima mossa: proteggere chi è stato bersaglio, non rilanciare il contenuto, avvisare referente e dirigente.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Che cosa dico alla classe?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Una regola, senza il riassunto del fatto. Non si inoltra un contenuto che ferisce. Chi lo riceve lo dice a un adulto invece di farlo girare. Poi si torna al programma. Queste fonti non misurano se un discorso lungo sul «fenomeno» lasci l’aula più ansiosa. Le linee chiedono di non fare del caso un secondo pubblico.",
+              "text": ", e ha altre regole. È un feed con i nomi veri.",
               "version": 1
             }
           ]
