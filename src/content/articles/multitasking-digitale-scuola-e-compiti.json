@@ -5,73 +5,82 @@
   "cover": "/images/covers/multitasking-digitale-scuola-e-compiti.png",
   "coverAlt": "Illustrazione editoriale a linee: libro, laptop, notebook e smartphone — multitasking digitale.",
   "publishedAt": "2026-11-11T09:00:00.000+01:00",
-  "authorSlugs": ["matteo-foroni"],
-  "categorySlugs": ["schermo-e-tempo", "genitori-e-scuola"],
-  "readingTime": 12,
+  "updatedAt": "2026-12-02T09:00:00.000+01:00",
+  "authorSlugs": [
+    "matteo-foroni"
+  ],
+  "categorySlugs": [
+    "schermo-e-tempo",
+    "genitori-e-scuola"
+  ],
+  "readingTime": 10,
   "status": "published",
   "seo": {
-    "metaTitle": "Multitasking digitale a scuola e compiti",
-    "metaDescription": "Multitasking digitale a scuola e sui compiti: perché non è fare due cose insieme, quanto costa e come ridurlo con un blocco e meno schede.",
+    "metaTitle": "Multitasking digitale a scuola e sui compiti",
+    "metaDescription": "Multitasking digitale a scuola e sui compiti: non è fare due cose insieme. Il passaggio costa; un blocco solo e il telefono fuori riducono gli ingressi.",
     "noIndex": false
   },
   "sources": [
     {
       "title": "Ophir, Nass e Wagner — Cognitive control in media multitaskers (2009)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2747164/",
-      "note": "PNAS, 106(37), 15583–15587. DOI 10.1073/pnas.0903620106. Testo su PMC. Chi fa molto multitasking mediale è, in questo studio, più suscettibile all’interferenza di stimoli ambientali irrilevanti e di rappresentazioni irrilevanti in memoria, e va peggio in un test di cambio di compito. Gli autori lo attribuiscono a un filtro più debole del set di compito irrilevante. È un’associazione, non la prova che una generazione abbia l’attenzione rotta. Il numero di partecipanti non è ripreso qui perché non è nell’abstract usato."
-    },
-    {
-      "title": "Uncapher e colleghi — Media multitasking and cognitive, psychological, neural, and learning differences (2017)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5658797/",
-      "note": "Pediatrics, supplemento, S62–S66. DOI 10.1542/peds.2016-1758d. Rassegna aperta su PMC. Chi fa molto media multitasking mostra differenze, per esempio una memoria più debole. Il multitasking mediale durante l’apprendimento, in classe o a casa, può associarsi a esiti scolastici peggiori. La causalità non è stabilita. L’abstract si apre con cifre di altre indagini statunitensi (circa 7,5 ore al giorno e il 29% che tiene più flussi insieme): questo articolo non le usa e non sono dati italiani. Nessuna soglia del tipo «perdi il 40%»."
+      "note": "PNAS, 106(37), 15583–15587. Online il 24 agosto 2009. DOI 10.1073/pnas.0903620106. Testo su PMC, HTTP 200. Chi fa molto multitasking mediale è più suscettibile all’interferenza di stimoli ambientali irrilevanti e di rappresentazioni irrilevanti in memoria, e va peggio in un test di cambio di compito, «likely due to reduced ability to filter out interference from the irrelevant task set». Gli autori non chiudono la direzione: il risultato resta utile «irrespective of the direction of causality». In discussione può essere una differenza di orientamento, non un deficit. Il questionario è di 262 studenti universitari; le parti di laboratorio usano sottogruppi di Stanford (30 in una parte, 32 in un’altra). Il corpo non usa questi numeri: non c’è un unico N per tutti i test. Non è un compito a casa e non è una generazione."
     },
     {
       "title": "Wiradhany e Nieuwenstein — Cognitive control in media multitaskers: two replication studies and a meta-analysis (2017)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5662702/",
-      "note": "Attention, Perception, & Psychophysics, 79(8), 2620–2641. DOI 10.3758/s13414-017-1408-4. Testo aperto su PMC. Due repliche, 14 test, potenza media di replica 0,81. Solo cinque test erano statisticamente significativi nella direzione attesa; solo due reggevano un’analisi bayesiana più conservativa. Meta-analisi di 39 effetti: associazione piccola, d = 0,17, che diventa non significativa dopo la correzione per gli studi piccoli. In discussione le stime corrette stanno circa fra 0,01 e 0,07 (trim-and-fill d = 0,07; la regressione è vicina a zero). Mettono in dubbio l’associazione nei compiti di laboratorio sull’elaborazione dell’informazione. Non è un intervallo di confidenza stretto attorno a 0,17: quella lettura del PDF non è usata."
+      "note": "Attention, Perception, & Psychophysics, 79(8), 2620–2641. DOI 10.3758/s13414-017-1408-4. Testo aperto su PMC, HTTP 200. Due repliche, 14 test, potenza media di replica 0,81. Solo cinque test erano statisticamente significativi nella direzione attesa; solo due reggevano un’analisi bayesiana più conservativa. Meta-analisi di 39 effetti: associazione piccola, d = 0,17, che in discussione diventa non significativa dopo la correzione per gli studi piccoli. Le due correzioni sono trim-and-fill d = 0,07 (p = 0,81) e regressione d = 0,001; la discussione le riassume come un effetto non significativo fra 0,01 e 0,07. Mettono in dubbio l’associazione nei compiti di laboratorio sull’elaborazione dell’informazione. Non usiamo l’intervallo 0,165–0,173 che compare nel rendering HTML dei risultati e non è quello della discussione. La pagina PMC segnala una correzione (2018, 80(2), 608, DOI 10.3758/s13414-017-1456-9). L’abstract EuropePMC di quella correzione riguarda il numero di partecipanti della prima replica (la pagina originale indicava 13 e 10), non i d usati qui. Quei numeri non entrano nel corpo. La pagina HTML della correzione, da qui, non si è aperta."
     },
     {
       "title": "May e Elder — Efficient, helpful, or distracting? A literature review of media multitasking in relation to academic performance (2018)",
       "url": "https://link.springer.com/article/10.1186/s41239-018-0096-z",
-      "note": "International Journal of Educational Technology in Higher Education, 15. Pubblicato il 27 febbraio 2018. DOI 10.1186/s41239-018-0096-z. Articolo aperto. Rassegna di 38 articoli, 2003–2017, su studenti soprattutto in età universitaria. Il media multitasking interferisce con attenzione e memoria di lavoro ed è associato in modo negativo a media dei voti, prove, ricordo, comprensione del testo, appunti, autoregolazione ed efficienza, in classe — soprattutto a lezione — e durante lo studio. Gli studenti faticano a giudicare l’effetto. La teoria del collo di bottiglia (un compito alla volta, la mente cambia) è la loro sintesi teorica, non un esperimento sui compiti delle medie. Non dice «perdi il 40%»."
+      "note": "International Journal of Educational Technology in Higher Education, 15, articolo 13. Pubblicato il 27 febbraio 2018. DOI 10.1186/s41239-018-0096-z. Articolo aperto. Da questo ambiente la pagina Springer risponde HTTP 200 ma è un client challenge, non l’articolo. Il testo è stato letto sulla copia Wayback del 6 luglio 2025, HTTP 200: https://web.archive.org/web/20250706202258/https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-018-0096-z. Rassegna di 38 articoli, 2003–2017, su abitudini di studenti soprattutto in età universitaria. La teoria del collo di bottiglia (l’attenzione su un compito alla volta, la mente cambia) è la loro sintesi teorica, con rinvio a Broadbent, Maslovat e van der Schuur, non un esperimento sui compiti delle medie. La rassegna indica che il media multitasking interferisce con attenzione e memoria di lavoro e si associa a risultati più deboli su media dei voti, prove, ricordo, comprensione del testo, appunti, autoregolazione ed efficienza, in classe — soprattutto a lezione — e durante lo studio. Gli studenti faticano a giudicare l’effetto. Non dice «perdi il 40%». I numeri di Junco e di Rosen citati dentro la rassegna non sono ripresi: quei paper, da qui, non hanno un URL che restituisca il testo."
     },
     {
-      "title": "Perham e Currie — Does listening to preferred music improve reading comprehension performance? (2014)",
-      "url": "https://pure.cardiffmet.ac.uk/ws/portalfiles/portal/6598066/Does_listening_to_preferred_music_improve_reading_comprehension_performance-Perham_N.pdf",
-      "note": "Applied Cognitive Psychology, 28(2), 279–284. Pubblicato il 6 gennaio 2014. DOI 10.1002/acp.2994. PDF del manoscritto accettato nel repository della Cardiff Metropolitan University: può differire dalla versione dell’editore. 30 studenti universitari, 19–65 anni, disegno entro i soggetti, brani con punteggio da 0 a 6, quattro condizioni sonore (silenzio, testo gradito, testo non gradito, strumentale). ANOVA F(3, 87) = 8,05, p < 0,05. Il silenzio è significativamente migliore del testo non gradito e del testo gradito. Nessuna differenza significativa fra silenzio e strumentale, né fra testo gradito e non gradito. Non sono adolescenti e non è una settimana di compiti."
+      "title": "Ward, Duke, Gneezy e Bos — Brain drain: the mere presence of one’s own smartphone reduces available cognitive capacity (2017)",
+      "url": "https://repositories.lib.utexas.edu/items/20c55045-e212-4623-91b0-8899e81159dd",
+      "note": "Journal of the Association for Consumer Research, 2(2), aprile 2017, 140–154. DOI 10.1086/691462. Adrian F. Ward, Kristen Duke, Ayelet Gneezy, Maarten W. Bos. La pagina del repository dell’Università del Texas ad Austin risponde HTTP 200 e riporta l’abstract. Il PDF indicato sulla stessa pagina, da qui, risponde 403: le frasi usate stanno nell’abstract, non nel testo pieno. Due esperimenti. Anche quando le persone mantengono l’attenzione e non controllano il telefono, la sola presenza del proprio smartphone riduce la capacità cognitiva disponibile. Il costo è più alto per chi, nello studio, dipende di più dallo smartphone. Non è un compito delle medie, non è un voto e non misura «il telefono in un’altra stanza»."
     },
     {
-      "title": "Goodyear, Randhawa, Adab e colleghi — School phone policies (SMART Schools) (2025)",
-      "url": "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/256423016/GoodyearVA2025School.pdf",
-      "note": "The Lancet Regional Health – Europe. DOI 10.1016/j.lanepe.2025.101211. PDF dell’editore, CC BY, dal repository dell’Università di Birmingham. Studio osservazionale trasversale in 30 scuole secondarie inglesi (20 con politica restrittiva, 10 permissiva), 1.227 partecipanti di 12–15 anni. Benessere (WEMWBS): media 47 (deviazione standard 9); differenza media aggiustata −0,48 (intervallo di confidenza al 95% da −2,05 a 1,06, p = 0,62). In orario scolastico: telefono −0,67 ore (da −0,92 a −0,43) e social −0,54 ore (da −0,74 a −0,36). Nessuna evidenza di differenza d’uso nei giorni feriali o nel weekend. Qui si usano solo benessere, uso in orario e uso fuori orario. Ansia, voti e sonno non sono ripresi. Non è l’Italia, non è la primaria, non sono i compiti a casa."
+      "title": "Andrews, Égert e de la Maisonneuve — From decline to revival: policies to unlock human capital and productivity (2024)",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/12/from-decline-to-revival_43a75960/8d0d232c-en.pdf",
+      "note": "OECD Economics Department Working Papers, n. 1827. Dan Andrews, Balázs Égert, Christine de la Maisonneuve. DOI 10.1787/8d0d232c-en. PDF HTTP 200. Gli autori scrivono che i working paper non rappresentano le opinioni ufficiali dell’OCSE o dei Paesi membri. Usano i microdati PISA. Nella tabella 4, 2022, la variabile «Digital use for leisure - in school (hours per day)» ha coefficiente −6,065, significativo al 5%, su circa 180.000 osservazioni in 35 Paesi. La variabile dipendente è la media di matematica, scienze e lettura. Il testo del paper arrotonda a 6 punti per un’ora in più di uso non legato alla lezione, a scuola. La regressione include effetti fissi di Paese, background socioeconomico, genere, lingua a casa e alcune policy di scuola. A pagina 19 gli autori chiedono di non dare ai coefficienti una lettura causale: sono correlazioni. Non è la pagella italiana e non è la chat sui compiti a casa. Le frasi del paper su ansia, Haidt e «weaken focus» citano altri lavori e non entrano qui."
     },
     {
       "title": "MIM — Nota prot. 5274 dell’11 luglio 2024",
       "url": "https://www.mim.gov.it/-/nota-n-5274-dell-11-luglio-2024",
-      "note": "Disposizioni sull’uso degli smartphone e del registro elettronico nel primo ciclo, anno scolastico 2024/2025. Il testo è nel PDF allegato a questa pagina. Divieto di utilizzo in classe del cellulare, anche a fini educativi e didattici, dalla scuola dell’infanzia alla secondaria di primo grado. Eccezioni: Piano educativo individualizzato, Piano didattico personalizzato, condizioni personali documentate. Per la didattica restano pc e tablet sotto la guida dei docenti. L’autonomia organizzativa non è una licenza a tenere il telefono personale «per studiare»."
+      "note": "Disposizioni sull’uso degli smartphone e del registro elettronico nel primo ciclo, anno scolastico 2024/2025. La pagina risponde HTTP 200. Il testo è nel PDF allegato, due pagine immagine: letto con OCR. Divieto di utilizzo in classe del cellulare, anche a fini educativi e didattici, dalla scuola dell’infanzia alla secondaria di primo grado. Eccezioni: Piano educativo individualizzato, Piano didattico personalizzato, condizioni personali documentate e oggettive. Per la didattica restano pc e tablet sotto la guida dei docenti. Raccomanda di accompagnare i compiti sul registro elettronico con la notazione sul diario, così l’alunno non dipende da un dispositivo per sapere che cosa fare. Le citazioni che la nota fa di UNESCO e PISA non sono riprese: sono la parafrasi del ministero, non la pagina di quei rapporti."
     },
     {
       "title": "MIM — Circolare prot. 3392 del 16 giugno 2025",
       "url": "https://www.mim.gov.it/-/circolare-n-3392-del-16-giugno-2025",
-      "note": "Disposizioni sull’uso degli smartphone nel secondo ciclo. Il testo è nel PDF allegato a questa pagina. Divieto per gli studenti del secondo ciclo durante l’attività didattica e, più in generale, in orario scolastico, anche a fini didattici. L’autonomia riguarda le misure organizzative per far rispettare il divieto, non il lasciare il telefono per studiare. Eccezioni: Piano educativo individualizzato, Piano didattico personalizzato, necessità personali motivate, e uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni."
+      "note": "Disposizioni sull’uso degli smartphone nel secondo ciclo. La pagina risponde HTTP 200. Il testo è nel PDF allegato, HTTP 200. Segue la nota 5274. Divieto per gli studenti del secondo ciclo durante l’attività didattica e, più in generale, in orario scolastico, anche a fini didattici. L’autonomia riguarda le misure organizzative per far rispettare il divieto, non il lasciare il telefono per studiare. Eccezioni: Piano educativo individualizzato, Piano didattico personalizzato, necessità personali motivate, e uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc, tablet e lavagna elettronica restano per la didattica programmata. Le cifre e le formule su salute, OCSE, OMS e ISS che la circolare usa per motivare il divieto non sono riprese. Il working paper OCSE che la circolare cita è la fonte Andrews, Égert e de la Maisonneuve, letta a parte e con i caveat di quel PDF."
     }
   ],
   "faq": [
     {
       "question": "Il multitasking non è una competenza richiesta dal mondo del lavoro?",
-      "answer": "Rispondere a più cose in un giorno è un’altra cosa dal farle nello stesso minuto, quando entrambe chiedono lettura e decisione. Queste fonti non dicono come si lavora in ufficio, né che il lavoro separi i compiti in blocchi. May e Elder, su studenti soprattutto universitari, collegano il media multitasking a più interferenza e a risultati più deboli. Allenarsi a non tenere la chat sopra il compito è una scelta sui compiti, non una competenza misurata sul mercato del lavoro."
+      "answer": "Rispondere a più cose in un giorno è un’altra cosa dal farle nello stesso minuto, quando entrambe chiedono lettura e decisione. Queste fonti non dicono come si lavora in ufficio, né che il lavoro separi i compiti in blocchi. May e Elder, su studenti soprattutto in età universitaria, collegano il media multitasking a più interferenza e a risultati più deboli. Allenarsi a non tenere la chat sopra il compito è una scelta sui compiti, non una competenza misurata sul mercato del lavoro."
     },
     {
       "question": "La musica aiuta a concentrarsi?",
-      "answer": "Perham e Currie, su 30 universitari, trovano la lettura migliore in silenzio che con musica con testo, gradita o no. Lo strumentale non si distingueva in modo significativo dal silenzio. Non è una legge per ogni ragazzo e non è un compito delle medie. A volte la musica aiuta a partire. Provala su un blocco e guarda le righe chiuse, non il sollievo."
+      "answer": "Queste fonti non misurano la musica sui compiti delle medie. May e Elder trattano l’attenzione come una risorsa limitata: la loro sintesi è che la mente sta su un compito alla volta e cambia. Una voce in cuffia è un altro ingresso di parole. Se la musica ti serve per partire, provala su un blocco e guarda le righe chiuse, non il sollievo. Non è una legge per ogni ragazzo."
     },
     {
       "question": "Mio figlio dice che senza telefono non studia.",
-      "answer": "Può essere vero che il telefono è diventato il modo per tollerare un compito noioso. Non ne segue che il telefono migliori il compito. May e Elder, soprattutto su universitari, associano il media multitasking durante lo studio a un ricordo e a una comprensione più deboli: non è la prova per ogni famiglia. Un blocco corto, con il telefono fuori e uno stop concordato, è un esperimento di casa, non una punizione e non un protocollo studiato. Se dopo qualche giorno le righe non si muovono, il problema può essere il compito, il sonno o la materia, non solo lo schermo. Allora si guarda quello, senza alzare la voce sul telefono."
+      "answer": "Può essere vero che il telefono è diventato il modo per tollerare un compito noioso. Non ne segue che il telefono migliori il compito. May e Elder, su studenti soprattutto in età universitaria, associano il media multitasking durante lo studio a un ricordo e a una comprensione più deboli: non è la prova per ogni famiglia. Ward, in laboratorio, trova un costo anche nella sola presenza del proprio smartphone, senza controllarlo. Un blocco corto, con il telefono fuori e uno stop concordato, è un esperimento di casa, non una punizione e non un percorso che queste fonti abbiano misurato. Se dopo qualche giorno le righe non si muovono, il problema può essere il compito, il sonno o la materia, non solo lo schermo. Allora si guarda quello, senza alzare la voce sul telefono."
     },
     {
       "question": "In classe il divieto basta?",
-      "answer": "Il divieto in orario c’è già: nota dell’11 luglio 2024 per il primo ciclo, circolare del 16 giugno 2025 per il secondo, anche a fini didattici, con le eccezioni previste. L’autonomia riguarda come farlo rispettare, non se il telefono resta «per studio». Goodyear, in scuole secondarie inglesi, non trova un benessere migliore nelle politiche restrittive e non trova meno uso fuori dall’orario. Non è un dato italiano sui compiti. Il blocco a casa si può fare lo stesso. In classe serve anche un’ora che non chieda cinque schermi insieme."
+      "answer": "Il divieto c’è già, anche a fini didattici, con le eccezioni scritte. Nel primo ciclo, nota dell’11 luglio 2024: in classe, dall’infanzia alla secondaria di primo grado. Nel secondo, circolare del 16 giugno 2025: durante l’attività didattica e più in generale in orario scolastico. L’autonomia, in quella circolare, riguarda come farlo rispettare, non se il telefono resta «per studio». Che cosa un divieto cambi sul benessere o sull’uso fuori dall’orario non è misurato dalle fonti di questo pezzo. Il blocco a casa si può fare lo stesso. In classe serve anche un’ora che non chieda cinque schermi insieme."
+    },
+    {
+      "question": "Il telefono a faccia in giù è già fuori?",
+      "answer": "No, se è ancora sul tavolo. Ward e colleghi, in due esperimenti, trovano che la sola presenza del proprio smartphone riduce la capacità cognitiva disponibile anche quando la persona riesce a non controllarlo. Il costo, in quello studio, è più alto per chi dipende di più dallo smartphone. Non è un compito delle medie e non misura i voti. Metterlo in un’altra stanza per un blocco è un passo di casa, non il risultato di quello studio."
+    },
+    {
+      "question": "Un’ora di telefono a scuola toglie sei punti?",
+      "answer": "No, non in quel senso. Nel working paper OCSE del 2024, un’ora in più al giorno di dispositivi usati per svago a scuola — non per la lezione — è associata a circa 6 punti in meno sulla media PISA di matematica, scienze e lettura. È una correlazione, non una causa, e gli autori scrivono che il paper non è la posizione ufficiale dell’OCSE. Non è la pagella di tuo figlio e non è la chat sui compiti a casa."
     }
   ],
   "content": {
@@ -118,7 +127,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Per i lavori che chiedono attenzione — leggere, scrivere, risolvere, seguire una spiegazione — non tieni due fili nello stesso istante. Passi dall’uno all’altro. Ogni passaggio ha un costo: devi riprendere il filo, ricordare a che punto eri, scartare quello che l’altro schermo ti ha appena messo davanti. May e Elder, in una rassegna del 2018 su articoli soprattutto universitari, riassumono così il passaggio: la mente affronta un compito alla volta e cambia. È la loro sintesi teorica, non un esperimento sui compiti a casa e non una percentuale. I tassi di errore dei test di laboratorio non sono una quota dei compiti. Non serve un numero magico («perdi il 40%»). Quei numeri, quando girano nei post, sono quasi sempre più tondi delle prove. Sui compiti, il tempo del passaggio lo paghi tu. In classe, lo paga anche chi sta spiegando nel vuoto.",
+              "text": "Per i lavori che chiedono attenzione — leggere, scrivere, risolvere, seguire una spiegazione — non tieni due fili nello stesso istante. Passi dall’uno all’altro. Ogni passaggio ha un costo: devi riprendere il filo, ricordare a che punto eri, scartare quello che l’altro schermo ti ha appena messo davanti. May e Elder, in una rassegna del 2018, riassumono così la teoria del collo di bottiglia: l’attenzione sta su un compito alla volta e la mente cambia. È la loro sintesi teorica, non un esperimento sui compiti a casa e non una percentuale. I tempi dei test di laboratorio non sono una quota dei compiti. Non serve un numero magico («perdi il 40%»). Quei numeri, quando girano nei post, sono quasi sempre più tondi delle prove. Sui compiti, il tempo del passaggio lo paghi tu. In classe, lo paga anche chi sta spiegando nel vuoto.",
               "version": 1
             }
           ]
@@ -129,7 +138,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il «sottofondo» non è gratis se ha parole. Perham e Currie (2014) hanno fatto leggere brani a 30 studenti universitari, fra i 19 e i 65 anni, in quattro condizioni: silenzio, musica con testo gradita, musica con testo non gradita, strumentale. Il silenzio è andato meglio del testo, gradito o no. Fra silenzio e strumentale la differenza non era significativa, e nemmeno fra testo gradito e non gradito. Non sono adolescenti e non è una settimana di compiti. Per qualcuno la musica senza testo resta un rumore neutro. Non è una legge valida per tutti. Una prova di casa — un blocco con la voce, un blocco senza — guarda le righe chiuse: non è quello studio. Lo stesso equivoco, a scuola, si traveste da diligenza: registro, chat, scheda e libro aperti insieme «perché è didattica». Lo schermo sul compito non è il problema. Sono gli altri ingressi, lasciati accesi «nel caso».",
+              "text": "Il «sottofondo» non è gratis se ha parole: è un altro ingresso. Queste fonti non misurano se la musica con testo peggiori la lettura dei compiti delle medie. Una prova di casa — un blocco con la voce, un blocco senza — guarda le righe chiuse, non la sensazione di essere concentrati. Lo stesso equivoco, a scuola, si traveste da diligenza: registro, chat, scheda e libro aperti insieme «perché è didattica». Lo schermo sul compito non è il problema. Sono gli altri ingressi, lasciati accesi «nel caso».",
               "version": 1
             }
           ]
@@ -152,7 +161,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sul media multitasking — usare più media insieme, o passare di continuo da uno schermo all’altro — Uncapher e colleghi, in una rassegna del 2017, scrivono che durante l’apprendimento, in classe o a casa, può associarsi a esiti scolastici peggiori, e che chi fa molto media multitasking mostra differenze, per esempio una memoria più debole. La causalità non è stabilita. La rassegna si apre con cifre di altre indagini statunitensi sul tempo di schermo: questo articolo non le usa, e non sono dati italiani. Sono studi che osservano una convivenza, non che dimostrano «questo telefono ha causato quel voto». Chi è già in difficoltà può cercare più interruzioni. Chi viene interrotto può rendere di meno. Le due cose possono essere vere insieme. Trattare l’associazione come una condanna generazionale è un salto che i dati non ti chiedono.",
+              "text": "Uno studio molto citato del 2009, di Ophir, Nass e Wagner, trovava chi fa molto multitasking mediale più suscettibile all’interferenza di stimoli irrilevanti e di rappresentazioni in memoria, e peggiore in un test di cambio di compito. Gli autori lo attribuiscono a una minore capacità di filtrare l’interferenza del compito irrilevante. È un’associazione. Non chiudono la direzione: può essere il multitasking a distrarre, o può essere che chi filtra meno tenga più flussi aperti. Lo scrivono anche come una differenza di orientamento, non come la prova che una generazione abbia l’attenzione «rotta».",
               "version": 1
             }
           ]
@@ -163,7 +172,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Uno studio molto citato del 2009, di Ophir, Nass e Wagner, trovava chi fa molto multitasking mediale più suscettibile all’interferenza di stimoli irrilevanti e di rappresentazioni in memoria, e peggiore in un test di cambio di compito. Gli autori lo attribuiscono a un filtro più debole del compito irrilevante. È un’associazione, non la prova che una generazione abbia l’attenzione «rotta». Wiradhany e Nieuwenstein (2017) hanno replicato: su 14 test, solo cinque erano significativi nella direzione attesa, e solo due reggevano un’analisi bayesiana più conservativa. Nella meta-analisi di 39 effetti l’associazione era piccola (d = 0,17) e diventava non significativa dopo la correzione per gli studi piccoli. Le stime corrette che discutono stanno circa fra 0,01 e 0,07. Mettono in dubbio l’associazione nei compiti di laboratorio sull’elaborazione dell’informazione. Non è una base per dire che Ophir abbia dimostrato il filtro peggiore. Resta un motivo per non organizzare i compiti dentro un flusso di notifiche e poi stupirsi del tempo che ci vuole.",
+              "text": "Wiradhany e Nieuwenstein (2017) hanno provato a replicare quei confronti in laboratorio. Su 14 test, con una potenza media di replica di 0,81, solo cinque erano significativi nella direzione attesa, e solo due reggevano un’analisi bayesiana più conservativa. Nella meta-analisi di 39 effetti l’associazione era piccola (d = 0,17) e diventava non significativa dopo la correzione per gli studi piccoli. In discussione le stime corrette stanno fra 0,01 e 0,07. Mettono in dubbio l’associazione fra multitasking mediale e distraibilità nei compiti di laboratorio. Non è una base per dire che Ophir abbia dimostrato il filtro peggiore. Resta un motivo per non organizzare i compiti dentro un flusso di notifiche e poi stupirsi del tempo che ci vuole.",
               "version": 1
             }
           ]
@@ -174,7 +183,46 @@
           "children": [
             {
               "type": "text",
-              "text": "Il punto pratico è più stretto di una legge. May e Elder collegano il media multitasking, in studenti soprattutto universitari, a un ricordo più debole e a una comprensione del testo più bassa, in classe — soprattutto durante le lezioni — e nello studio. Gli studenti faticano a giudicare l’effetto. Non è la prova che ogni sera di chat cancelli la pagina, e non si trasferisce da solo alle medie. Ricordi di aver avuto il libro aperto e ricordi meno il contenuto: è il senso di quella rassegna, non una misura di casa. La stanchezza è vera, e non è la prova che hai lavorato bene. Non ne segue che ogni pausa sia un danno, né che un’ora senza telefono fabbrichi la concentrazione. Sonno corto e una consegna confusa pesano quanto lo schermo, a volte di più. Togliere il telefono dal quaderno è un esperimento di casa, non la spiegazione unica di un voto. Nessuna di queste fonti misura un protocollo di quattro giorni.",
+              "text": "Il punto sui voti e sul ricordo è la rassegna, non quel laboratorio. May e Elder, su 38 articoli del 2003–2017 e su studenti soprattutto in età universitaria, indicano che il media multitasking interferisce con attenzione e memoria di lavoro e si accompagna a risultati più deboli: media dei voti, prove, ricordo, comprensione del testo, appunti, autoregolazione, efficienza. Vale in classe — soprattutto durante le lezioni — e nello studio. Gli studenti faticano a giudicare l’effetto. La rassegna mescola lavori diversi. Non è la prova che ogni sera di chat cancelli la pagina, e non si trasferisce da solo alle medie. Ricordi di aver avuto il libro aperto e ricordi meno il contenuto: è il senso di quella rassegna, non una misura di casa. Carta o schermo, per lo stesso testo, è un altro pezzo: ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/leggere-su-carta-o-su-schermo",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "leggere su carta",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". La stanchezza è vera, e non è la prova che hai lavorato bene. Nessuna di queste fonti misura se quattro giorni di blocco bastino a vedere il costo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "C’è poi la sola presenza del telefono. Ward, Duke, Gneezy e Bos (2017), in due esperimenti, trovano che il proprio smartphone, anche se non lo si controlla, riduce la capacità cognitiva disponibile. Il costo, in quello studio, è più alto per chi dipende di più dallo smartphone. Non sono i compiti delle medie, non è un voto, non è una settimana a casa. Un telefono a faccia in su sul quaderno non è «spento». Spostarlo in un’altra stanza per un blocco è un esperimento di casa: quello studio non l’ha misurato.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "A scuola, un working paper del dipartimento di economia dell’OCSE (2024) — non una posizione ufficiale dell’organizzazione — usa i microdati PISA. Un’ora in più al giorno di dispositivi digitali per svago, a scuola e non per la lezione, è associata a circa 6 punti in meno sulla media di matematica, scienze e lettura: il coefficiente è −6,065. Gli autori chiedono di non leggerlo come una causa. Non è la pagella italiana e non è la chat sui compiti a casa. Sei punti non sono la prova che un’ora di telefono abbassi il voto.",
               "version": 1
             }
           ]
@@ -214,7 +262,18 @@
             },
             {
               "type": "text",
-              "text": ". Le note del ministero dispongono già il divieto del cellulare personale in orario, anche a fini didattici: la nota prot. 5274 dell’11 luglio 2024 dalla scuola dell’infanzia alla secondaria di primo grado, la circolare prot. 3392 del 16 giugno 2025 nel secondo ciclo. L’autonomia è sulle misure organizzative, non sul lasciare il telefono «per studiare». Restano PEI, PDP e necessità personali; nel primo ciclo pc e tablet restano sotto la guida dei docenti. Goodyear e colleghi (2025), su 1.227 studenti di 12–15 anni in 30 scuole secondarie inglesi, trovano meno uso di telefono e di social durante l’orario nelle scuole restrittive, nessuna differenza di benessere, e nessuna evidenza di una differenza d’uso nei giorni feriali o nel weekend. Non è l’Italia, non è la primaria, non sono i compiti a casa. Un divieto in aula non «sposta» il problema a casa come dato misurato. Il blocco sui compiti non aspetta un’altra policy. Una consegna che apre cinque piattaforme nello stesso quarto d’ora, invece, moltiplica gli ingressi: quello si può togliere anche in classe.",
+              "text": ". Le note del ministero dispongono già il divieto, anche a fini didattici, con eccezioni. La nota prot. 5274 dell’11 luglio 2024, per il primo ciclo, vieta l’uso in classe dalla scuola dell’infanzia alla secondaria di primo grado. Restano PEI, PDP e condizioni personali documentate e oggettive. Per la didattica restano pc e tablet sotto la guida dei docenti. La stessa nota raccomanda di non lasciare i compiti solo sul registro elettronico: la notazione sul diario resta, così l’alunno non dipende da un dispositivo per sapere che cosa fare. La circolare prot. 3392 del 16 giugno 2025, nel secondo ciclo, vieta il cellulare durante l’attività didattica e più in generale in orario scolastico, anche a fini didattici. L’autonomia, in quella circolare, è sulle misure organizzative per far rispettare il divieto, non sul lasciare il telefono «per studiare». Restano PEI, PDP, necessità personali motivate, e l’uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Le due note citano rapporti internazionali con formule più nette di queste fonti. Quei passaggi non entrano qui. Il divieto in aula non misura, da solo, che cosa succede sui compiti a casa. Il blocco sui compiti non aspetta un’altra circolare. Una consegna che apre cinque piattaforme nello stesso quarto d’ora, invece, moltiplica gli ingressi: quello si può togliere anche in classe.",
               "version": 1
             }
           ]
@@ -236,7 +295,41 @@
           "children": [
             {
               "type": "text",
-              "text": "Per chi sta a casa con un figlio sui compiti, il controllo nascosto non è la leva. La leva è un blocco visibile: telefono non sul tavolo, un tempo corto, una pausa vera. Se diventa un interrogatorio su ogni minuto, hai aggiunto ansia e non hai aggiunto attenzione. L’accordo si dice. Non si installa di nascosto. Tre ore con la chat aperta non sono tre ore di storia: sono pochi minuti diluiti. Accorciare il blocco fa vedere, in una sera, quanta pagina era davvero lavoro.",
+              "text": "Per chi sta a casa con un figlio sui compiti, il controllo nascosto non è la leva. La leva è un blocco visibile: telefono non sul tavolo, un tempo corto, una pausa vera. Se diventa un interrogatorio su ogni minuto, hai aggiunto ansia e non hai aggiunto attenzione. L’accordo si dice, come negli ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/accordi-di-schermo-ragazzi-8-14",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "accordi di schermo",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Non si installa di nascosto. Tre ore con la chat aperta non sono tre ore di storia: sono pochi minuti diluiti. Accorciare il blocco fa vedere, in una sera, quanta pagina era davvero lavoro. Sonno corto e una consegna confusa pesano quanto lo schermo, a volte di più. Quello del ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "telefono in camera",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " è un altro discorso, non una conseguenza misurata da queste fonti. Togliere il telefono dal quaderno è un esperimento di casa, non la spiegazione unica di un voto.",
               "version": 1
             }
           ]
@@ -282,7 +375,24 @@
                 },
                 {
                   "type": "text",
-                  "text": " L’esercizio, non l’esercizio più la chat più il video «che c’entra». Le altre schede si chiudono. Se un dato serve, si cerca e si torna. Non si lascia il rubinetto aperto «nel caso».",
+                  "text": " L’esercizio, non l’esercizio più la chat più il video «che c’entra». Le altre schede si chiudono. Se un dato serve, si cerca e si torna. Non si lascia il rubinetto aperto «nel caso». Un chatbot che chiude l’esercizio al posto tuo è un’altra scheda: ne parliamo in ",
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "url": "/articoli/compiti-e-ai-senza-delegare-il-pensiero",
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "compiti e AI",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": ".",
                   "version": 1
                 }
               ]
@@ -333,7 +443,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Non «silenziose ma sul tavolo». Il telefono a faccia in su è un secondo insegnante, e non è quello della materia.",
+                  "text": " Non «silenziose ma sul tavolo». Il telefono a faccia in su è ancora presente: nello studio di Ward la sola presenza riduce la capacità disponibile, anche senza controllarlo.",
                   "version": 1
                 }
               ]
@@ -350,7 +460,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Se leggi peggio con qualcuno che parla, togli la voce. Se senza musica non parti, tieni un sottofondo senza testo e verifica le righe, non la sensazione di essere nel mood.",
+                  "text": " Queste fonti non dicono se il testo in musica aiuti o peggiori i tuoi compiti. Se senza musica non parti, verifica le righe, non la sensazione.",
                   "version": 1
                 }
               ]
@@ -414,7 +524,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Quattro giorni sono una prova di casa, non un protocollo che queste fonti abbiano misurato. Servono a guardare le righe, non a diventare un altro studente. Non è una sfida da pubblicare.",
+              "text": "Quattro giorni sono una prova di casa. Nessuna di queste fonti ha misurato se quattro giorni bastino a vedere il costo. Servono a guardare le righe, non a diventare un altro studente. Non è una sfida da pubblicare.",
               "version": 1
             }
           ]
@@ -477,7 +587,7 @@
           "children": [
             {
               "type": "text",
-              "text": "I docenti possono fare la versione in classe: un’attività, venti minuti, telefoni nel posto già previsto dal regolamento, poi un minuto di domande a voce. Non è un esperimento scientifico. È un modo per far sentire la differenza tra un filo solo e cinque. Il blocco sui compiti a casa non deve aspettare un’altra circolare: il divieto in orario, nel primo e nel secondo ciclo, è già disposto. Nessuna di queste fonti misura se quattro giorni bastino a vedere il costo.",
+              "text": "I docenti possono fare la versione in classe: un’attività, venti minuti, telefoni nel posto già previsto dal regolamento, poi un minuto di domande a voce. Non è un esperimento scientifico. È un modo per far sentire la differenza tra un filo solo e cinque. Il blocco sui compiti a casa non deve aspettare un’altra circolare: il divieto, nel primo ciclo in classe e nel secondo in orario, è già disposto.",
               "version": 1
             }
           ]
@@ -488,111 +598,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Chi ha già un carico di attenzione faticoso non va trattato come un caso di «mancanza di volontà digitale». Il blocco può aiutare come attrito. Non è una terapia e non sostituisce chi segue quel percorso. Questo pezzo non fa diagnosi. Aggiungere tre schermi a una fatica già alta è un costo in più, e si può togliere senza fare la predica.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il multitasking non è una competenza richiesta dal mondo del lavoro?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Rispondere a più cose in un giorno è un’altra cosa dal farle nello stesso minuto, quando entrambe chiedono lettura e decisione. Queste fonti non dicono come si lavora in ufficio, né che il lavoro separi i compiti in blocchi. May e Elder, su studenti soprattutto universitari, collegano il media multitasking a più interferenza e a risultati più deboli. Allenarsi a non tenere la chat sopra il compito è una scelta sui compiti, non una competenza misurata sul mercato del lavoro.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La musica aiuta a concentrarsi?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Perham e Currie, su 30 universitari, trovano la lettura migliore in silenzio che con musica con testo, gradita o no. Lo strumentale non si distingueva in modo significativo dal silenzio. Non è una legge per ogni ragazzo e non è un compito delle medie. A volte la musica aiuta a partire. Provala su un blocco e guarda le righe chiuse, non il sollievo.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Mio figlio dice che senza telefono non studia.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Può essere vero che il telefono è diventato il modo per tollerare un compito noioso. Non ne segue che il telefono migliori il compito. May e Elder, soprattutto su universitari, associano il media multitasking durante lo studio a un ricordo e a una comprensione più deboli: non è la prova per ogni famiglia. Un blocco corto, con il telefono fuori e uno stop concordato, è un esperimento di casa, non una punizione e non un protocollo studiato. Se dopo qualche giorno le righe non si muovono, il problema può essere il compito, il sonno o la materia, non solo lo schermo. Allora si guarda quello, senza alzare la voce sul telefono.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "In classe il divieto basta?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il divieto in orario c’è già: nota dell’11 luglio 2024 per il primo ciclo, circolare del 16 giugno 2025 per il secondo, anche a fini didattici, con le eccezioni previste. L’autonomia riguarda come farlo rispettare, non se il telefono resta «per studio». Goodyear, in scuole secondarie inglesi, non trova un benessere migliore nelle politiche restrittive e non trova meno uso fuori dall’orario. Non è un dato italiano sui compiti. Il blocco a casa si può fare lo stesso. In classe serve anche un’ora che non chieda cinque schermi insieme.",
+              "text": "Chi ha già un carico di attenzione faticoso non va trattato come un caso di «mancanza di volontà digitale». Il blocco può aiutare come attrito. Non sostituisce chi segue quel percorso, e questo pezzo non dà un nome a quella fatica. Aggiungere tre schermi a una fatica già alta è un costo in più, e si può togliere senza fare la predica.",
               "version": 1
             }
           ]
