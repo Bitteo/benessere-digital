@@ -5,6 +5,7 @@
   "cover": "/images/covers/sms-truffa-falsi-corrieri-premi-whatsapp.png",
   "coverAlt": "Illustrazione a linee: un ragazzo e una ragazza seduti su un divano corallo; lui tiene il telefono, sopra di loro uno scudo e un fumetto con una busta appesa a un amo da pesca, davanti un pacco.",
   "publishedAt": "2026-11-27T09:00:00.000+01:00",
+  "updatedAt": "2026-12-03T09:00:00.000+01:00",
   "authorSlugs": [
     "matteo-foroni"
   ],
@@ -12,70 +13,79 @@
     "sicurezza-online",
     "genitori-e-scuola"
   ],
+  "readingTime": 9,
   "status": "published",
   "seo": {
-    "metaTitle": "SMS truffa e WhatsApp: riconoscerli e cosa fare se hai cliccato",
-    "metaDescription": "Smishing, falsi corrieri, falsi premi e furto dell’account WhatsApp: le indicazioni di Polizia postale, Garante privacy, CSIRT Italia, AGCOM e Banca d’Italia.",
+    "metaTitle": "SMS truffa, falsi corrieri e WhatsApp: se hai cliccato",
+    "metaDescription": "SMS truffa, falsi corrieri e WhatsApp: come riconoscerli e che cosa fare se hai cliccato, dato un codice o i dati della carta.",
     "noIndex": false
   },
   "sources": [
     {
       "title": "Garante per la protezione dei dati personali — Smishing",
       "url": "https://www.garanteprivacy.it/temi/cybersecurity/smishing",
-      "note": "Definizione, esempi di messaggi (banche, pacchi, premi, PA, social), istituzioni e banche non chiedono PIN, password o codici via SMS; se si sospetta il furto di credenziali, contattare la banca da canali affidabili e chiedere il blocco delle transazioni."
+      "note": "Definizione: messaggi di testo e messaggistica, compresi i social, per appropriarsi di dati personali a fini illeciti. Link, allegato, risposta con PIN o OTP, chiamata a un finto operatore. Leva: timore di un rischio incombente, toni ultimativi, fretta. Istituzioni e banche non chiedono PIN, password o codici di autorizzazione via SMS o messaggistica. Dubbio su banca o carta: canali conosciuti e misure di protezione; se è stato sottratto denaro, blocco delle transazioni e possibile segnalazione alla polizia."
     },
     {
       "title": "Polizia postale — SMS truffa pacco in arrivo",
       "url": "https://www.commissariatodips.it/notizie/articolo/sms-truffa-pacco-in-arrivo/index.html",
-      "note": "23 dicembre 2022. Sito clone per sbloccare la consegna; verificare solo dal sito dell’ordine; testi dei messaggi più diffusi."
+      "note": "23 dicembre 2022. Sito clone che chiede dati personali e bancari per sbloccare la consegna. Verificare solo dal sito dell’ordine; in dubbio, servizio clienti; se non si è ordinato, ignorare e cancellare. Tra i testi: «Il tuo pacco è stato trattenuto presso il nostro centro di spedizione. Si prega di seguire le istruzioni qui»."
     },
     {
       "title": "Polizia postale — Nuova campagna di smishing: «Il tuo pacco è stato consegnato al centro di spedizione»",
       "url": "https://www.commissariatodips.it/notizie/articolo/nuova-campagna-di-smishing-il-tuo-pacco-e-stato-consegnato-al-centro-di-spedizione/index.html",
-      "note": "24 ottobre 2023. Il falso SMS compare nella stessa chat del corriere vero; segue telefonata con numero falsificato (spoofing)."
+      "note": "24 ottobre 2023. Il falso SMS compare nella stessa chat del corriere vero e invita a un link per le istruzioni di ritiro. Poi una chiamata: con lo spoofing il truffatore sceglie il numero sul display. Se chiama un presunto corriere, contattare direttamente la società di spedizione."
     },
     {
       "title": "Polizia postale — Truffa del «voto alla ballerina»: attenzione ai furti di account WhatsApp",
       "url": "https://www.commissariatodips.it/notizie/articolo/truffa-del-voto-alla-ballerina-attenzione-ai-furti-di-account-whatsapp/index.html",
-      "note": "12 febbraio 2026. Link da contatto noto che chiede numero e codice SMS; richieste di denaro ai contatti; verifica in due passaggi e controllo delle sessioni attive."
+      "note": "12 febbraio 2026. Messaggio apparentemente di un contatto in rubrica, voto a una bambina in un concorso di danza, numero e codice SMS, presa dell’account, richieste di denaro ai contatti. Verifica in due passaggi e controllo delle sessioni attive. Segnalazioni sul sito commissariatodips.it."
     },
     {
       "title": "ACN, CSIRT Italia — Smishing: prosegue la campagna a tema promozioni TIM",
       "url": "https://www.acn.gov.it/portale/w/smishing-prosegue-la-campagna-a-tema-promozioni-tim",
-      "note": "Alert AL02/251104/CSIRT-ITA, 4 novembre 2025. Punti in scadenza, catalogo premi, commissione di 0,99 euro, dati della carta, rimando finale al dominio ufficiale."
+      "note": "Alert AL02/251104/CSIRT-ITA, 4 novembre 2025. Punti in scadenza, catalogo premi, dati personali ed estremi della carta per una commissione di 0,99 euro; dopo il reinserimento dei dati per tre volte, il dominio ufficiale TIM. Scopo descritto: carpire informazioni sensibili ed estremi bancari."
     },
     {
       "title": "AGCOM — Primi dati del filtro anti-spoofing anche per le chiamate da numeri mobili",
       "url": "https://www.agcom.it/comunicazione/comunicati-stampa/comunicato-stampa-63",
-      "note": "24 novembre 2025, delibera 106/25/CONS. Dal 19 novembre 2025 bloccate le chiamate dall’estero con numero italiano, salvo clienti in roaming; spostamento verso numeri internazionali non bloccabili."
+      "note": "24 novembre 2025, delibera 106/25/CONS. Dal 19 novembre 2025 bloccate le chiamate dall’estero con numero italiano, salvo i cellulari di clienti davvero in roaming. Il comunicato parla di chiamate. Spostamento verso numeri internazionali non bloccabili; possibile aumento dello spoofing originato in Italia."
     },
     {
       "title": "Banca d’Italia, L’economia per tutti — Truffe: come difendersi",
       "url": "https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/truffe-nei-pagamenti-e-cybersicurezza/index.html",
-      "note": "Phishing, smishing, vishing e spoofing; la banca non chiede i dati di pagamento; disconoscimento, rimborso, ricorso all’ABF dopo diniego o 15 giorni lavorativi senza risposta; rimborso solo con comportamento diligente."
+      "note": "Phishing, smishing, vishing e spoofing: camuffa email, messaggio o telefonata; l’esempio è la banca. La banca non chiede i dati di pagamento. Disconoscimento, reclamo, ricorso all’ABF se diniego del rimborso o 15 giorni lavorativi senza risposta alla segnalazione di disconoscimento; esposto alla Banca d’Italia. Rimborso solo con diligenza: in genere no, se al telefono si sono dati i dati per accedere al conto online. La denuncia non è indispensabile per il rimborso."
     },
     {
       "title": "WhatsApp, Centro assistenza — Come recuperare un account compromesso",
       "url": "https://faq.whatsapp.com/1131652977717250/?locale=it_IT",
-      "note": "Mai condividere il codice a 6 cifre, nemmeno con amici o familiari; la nuova registrazione disconnette gli altri dispositivi; PIN sconosciuto: attendere 7 giorni; cambiare password non rimuove l’intruso; avvisare i contatti."
+      "note": "Non condividere mai il codice di registrazione, nemmeno con amici o familiari. Nuova registrazione con il codice a 6 cifre: disconnette gli altri dispositivi, con o senza PIN. PIN sconosciuto: in rari casi l’ha attivato chi usa l’account; attendere 7 giorni e riprovare. Il cambio di password non rimuove le altre persone. Il blocco della SIM non le disconnette. Avvisare amici e familiari. Controllare i dispositivi collegati."
     }
   ],
   "faq": [
     {
       "question": "Se l’SMS arriva nella stessa chat del corriere vero, posso fidarmi?",
-      "answer": "No. In una campagna segnalata dalla Polizia postale nell’ottobre 2023, il falso messaggio compariva proprio nella chat delle comunicazioni reali del corriere, e la truffa proseguiva con una telefonata da un numero falsificato. La spedizione si controlla solo dal sito o dall’app dove hai ordinato, aprendoli tu. Se non hai ordinato niente, il messaggio si cancella."
+      "answer": "No. Nella campagna segnalata dalla Polizia postale il 24 ottobre 2023, il falso messaggio compariva nella stessa chat delle comunicazioni reali del corriere, e la truffa proseguiva con una telefonata da un numero scelto dal truffatore. La spedizione si controlla solo dal sito su cui hai ordinato, aprendolo tu. Se chiama un presunto corriere, verifica le richieste contattando la società di spedizione. Se non hai ordinato niente, cancella il messaggio."
     },
     {
       "question": "Ho dato il codice di WhatsApp a un amico che me l’ha chiesto. Che cosa faccio?",
-      "answer": "Rientra nell’account con il tuo numero e il codice a 6 cifre che ti arriva via SMS: secondo il Centro assistenza WhatsApp, chi lo sta usando viene disconnesso. Se compare un PIN che non conosci, aspetta 7 giorni e riprova. Avvisa i tuoi contatti, perché chi ha preso l’account può chiedere soldi a nome tuo, e attiva la verifica in due passaggi. Il tuo amico, probabilmente, è stato truffato prima di te."
+      "answer": "Registra di nuovo l’account con il tuo numero e il codice a 6 cifre che ti arriva via SMS o chiamata. Il Centro assistenza WhatsApp scrive che chi lo sta usando viene disconnesso dopo quel codice, anche se non conosci il PIN. Se il PIN non lo hai, aspetta 7 giorni e riprova: in rari casi può averlo attivato chi ha preso l’account. Cambiare la password non toglie l’altra persona. Avvisa i tuoi contatti, perché chi ha l’account può chiedere soldi a nome tuo. Nella nota della Polizia postale del 12 febbraio 2026 il messaggio arriva da un account già preso: è probabile che il tuo amico sia stato truffato prima di te."
     },
     {
       "question": "Ho inserito i dati della carta: posso riavere i soldi?",
-      "answer": "Chiama subito la banca da un canale ufficiale, chiedi il blocco e disconosci le operazioni che non hai fatto. La Banca d’Italia spiega che si può chiedere il rimborso e, se la banca lo nega o non risponde entro 15 giorni lavorativi, ricorrere all’Arbitro Bancario Finanziario. Il rimborso spetta a chi ha agito con diligenza: chi ha comunicato i codici a un finto operatore, in genere, non ne ha diritto."
+      "answer": "Chiama subito la banca da un canale ufficiale, segnala le operazioni che non hai fatto e, se è stato sottratto denaro, chiedi il blocco. La Banca d’Italia spiega che si può chiedere il rimborso; se la banca lo nega, un reclamo; se nega il rimborso o non risponde alla segnalazione di disconoscimento entro 15 giorni lavorativi, un ricorso all’Arbitro Bancario Finanziario. Il rimborso spetta a chi ha agito con diligenza: se al telefono hai dato i dati per accedere al conto online, in genere non ne hai diritto. La denuncia non è indispensabile per il rimborso."
     },
     {
       "question": "Il filtro dell’AGCOM non blocca già queste truffe?",
-      "answer": "Blocca una parte delle chiamate: dal 19 novembre 2025 gli operatori fermano le chiamate dall’estero con numero italiano, salvo i cellulari davvero in roaming. Non riguarda gli SMS né i messaggi WhatsApp, e l’AGCOM segnala uno spostamento verso chiamate con numeri internazionali, che non si possono bloccare. Resta la regola di base: niente codici e niente dati a chi ti contatta."
+      "answer": "Blocca una parte delle chiamate: dal 19 novembre 2025 gli operatori fermano le chiamate dall’estero con numero italiano, salvo i cellulari di chi è davvero in roaming. Il comunicato del 24 novembre 2025 descrive le chiamate, non gli SMS né i messaggi WhatsApp, e segnala uno spostamento verso numeri internazionali, che non si possono bloccare. Resta la regola di base: niente codici e niente dati a chi ti contatta."
+    },
+    {
+      "question": "Ho cliccato il link e non ho inserito dati. Che cosa faccio?",
+      "answer": "Chiudi la pagina, non scrivere niente e cancella il messaggio. Se non hai ordinato un pacco, la Polizia postale consiglia di ignorarlo e cancellarlo. Chiudere la pagina non toglie un programma che il link può aver installato: il Garante scrive che un link o un allegato possono portare programmi capaci di prendere il controllo del telefono o di accedere alle app della banca. Controllate se è comparsa un’app o un file nuovo, e con quali permessi. I dati della carta e i codici non si inseriscono dopo."
+    },
+    {
+      "question": "Bloccare la SIM toglie chi ha preso WhatsApp?",
+      "answer": "No. Il Centro assistenza WhatsApp scrive che il blocco della SIM non disconnette gli altri dispositivi dall’account. Per toglierli si registra di nuovo l’account con il codice a 6 cifre inviato al proprio numero. Senza la SIM, la stessa pagina dice che alcuni account possono verificarsi con un’email già verificata; se quella verifica non viene offerta, si chiede al gestore una SIM sostitutiva con lo stesso numero."
     }
   ],
   "content": {
@@ -92,7 +102,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Venerdì 27 novembre 2026. Il Black Friday è passato da qualche giorno, e in molte case si aspetta un pacco. Arriva un SMS: «Il tuo pacco è stato trattenuto presso il nostro centro di spedizione. Si prega di seguire le istruzioni qui». È uno dei testi che la Polizia postale elenca tra i messaggi di phishing più diffusi. A un ragazzo, intanto, arriva su WhatsApp un messaggio da un amico vero: vota una bambina in un concorso di danza.",
+              "text": "Venerdì 27 novembre 2026. Il Black Friday è passato da qualche giorno, e in molte case si aspetta un pacco. Arriva un SMS: «Il tuo pacco è stato trattenuto presso il nostro centro di spedizione. Si prega di seguire le istruzioni qui». È uno dei testi che la Polizia postale, il 23 dicembre 2022, elenca tra i messaggi di phishing più diffusi. A un ragazzo, intanto, arriva su WhatsApp un messaggio che sembra di un amico: vota una bambina in un concorso di danza.",
               "version": 1
             }
           ]
@@ -126,7 +136,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il Garante per la protezione dei dati personali lo definisce come una truffa che usa SMS e sistemi di messaggistica, compresi quelli dei social, per appropriarsi di dati personali, per esempio per sottrarre denaro da conti e carte. I messaggi chiedono di cliccare un link, scaricare un allegato, rispondere con dati come il PIN o i codici OTP, oppure chiamare un numero dove risponde un finto operatore. La leva, scrive il Garante, è il timore di un rischio imminente: toni ultimativi, fretta, urgenza.",
+              "text": "Il Garante per la protezione dei dati personali lo definisce come una truffa che usa messaggi di testo e sistemi di messaggistica, compresi quelli dei social, per appropriarsi di dati personali a fini illeciti, per esempio per sottrarre denaro da conti e carte. I messaggi chiedono di cliccare un link, scaricare un allegato, rispondere con dati come il PIN o i codici OTP, oppure chiamare un numero dove risponde un finto operatore. La leva, scrive il Garante, è il timore di un rischio incombente: toni ultimativi, fretta, urgenza.",
               "version": 1
             }
           ]
@@ -137,7 +147,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La Banca d’Italia, nella pagina «Truffe: come difendersi», aggiunge lo spoofing: il truffatore camuffa l’origine del messaggio o della chiamata, perché sembri davvero della banca o dell’azienda.",
+              "text": "La Banca d’Italia, nella pagina «Truffe: come difendersi», aggiunge lo spoofing: il truffatore camuffa l’origine dell’email, del messaggio o della chiamata. Se si presenta come la banca, fa in modo che l’indirizzo o il numero sembrino davvero quelli della banca.",
               "version": 1
             }
           ]
@@ -160,7 +170,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il pacco è trattenuto o da riprogrammare. Il link porta a un sito clone che chiede dati personali e bancari per sbloccare la consegna. La Polizia postale consiglia di verificare la spedizione solo dal sito su cui si è fatto l’ordine, di chiedere al servizio clienti in caso di dubbio, e di cancellare il messaggio se non si è ordinato niente.",
+              "text": "Il link porta a un sito clone che chiede dati personali e bancari per sbloccare la consegna. La Polizia postale, nella nota del 23 dicembre 2022, consiglia di verificare la spedizione solo dal sito su cui si è fatto l’ordine, di chiedere al servizio clienti in caso di dubbio, e di cancellare il messaggio se non si è ordinato niente. I dati non si inseriscono su un sito aperto da un link ricevuto in un messaggio.",
               "version": 1
             }
           ]
@@ -171,7 +181,7 @@
           "children": [
             {
               "type": "text",
-              "text": "C’è una variante più insidiosa. In una campagna segnalata dalla Postale nell’ottobre 2023, il falso SMS compariva nella stessa chat dei messaggi veri del corriere, e la truffa proseguiva con una telefonata da un numero scelto dal truffatore con lo spoofing. La chat giusta e il nome giusto non provano niente. Prova solo l’app o il sito ufficiale, aperti da te.",
+              "text": "C’è una variante più insidiosa. In una campagna segnalata dalla Postale il 24 ottobre 2023, il falso SMS compariva nella stessa chat dei messaggi veri del corriere: il pacco sarebbe arrivato al centro di spedizione e un link mostrava le istruzioni per il ritiro. La truffa proseguiva con una telefonata. Con lo spoofing il truffatore può scegliere il numero che compare sul display e sembrare un addetto alla consegna. La chat giusta e il nome giusto non provano niente. La spedizione si controlla dal sito dell’ordine, aperto da te. Se chiama un presunto corriere, la stessa nota dice di verificare le richieste contattando direttamente la società di spedizione.",
               "version": 1
             }
           ]
@@ -194,7 +204,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Punti in scadenza, un regalo da riscattare, una piccola commissione. Il 4 novembre 2025 il CSIRT Italia dell’Agenzia per la cybersicurezza nazionale ha descritto la ripresa di una campagna a tema promozioni TIM. L’SMS parla di punti in scadenza, il sito propone un catalogo di premi e chiede i dati personali e poi quelli della carta, per una commissione di 0,99 euro. Dopo tre inserimenti dei dati, la vittima viene rimandata al dominio ufficiale TIM, così sembra tutto normale.",
+              "text": "Punti in scadenza, un regalo da riscattare, una piccola commissione. Il 4 novembre 2025 il CSIRT Italia dell’Agenzia per la cybersicurezza nazionale ha descritto la ripresa di una campagna a tema promozioni TIM, alert AL02/251104/CSIRT-ITA. L’SMS parla di punti in scadenza. La pagina chiede il numero o l’email, mostra un catalogo di premi e poi i dati personali e gli estremi della carta, per una commissione di 0,99 euro. Dopo che i dati della carta sono stati reinseriti per tre volte, la vittima viene indirizzata al dominio ufficiale TIM.",
               "version": 1
             }
           ]
@@ -205,7 +215,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La cifra piccola è il trucco. Non serve a incassare 99 centesimi. Serve a farti scrivere numero, scadenza e codice della carta.",
+              "text": "Il CSIRT descrive la campagna come un modo per carpire informazioni sensibili ed estremi bancari. I 0,99 euro sono la commissione che la pagina chiede per consegnare il presunto premio. Non sono la prova che il premio esista.",
               "version": 1
             }
           ]
@@ -228,7 +238,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il 12 febbraio 2026 la Polizia postale ha segnalato la truffa del «voto alla ballerina». Un contatto in rubrica invita a votare una bambina in un concorso di danza. La pagina chiede il numero di telefono e un codice arrivato via SMS. Con quel codice i truffatori prendono l’account WhatsApp e scrivono subito a familiari e amici, fingendo un’emergenza e chiedendo soldi, mentre il titolare non riesce più a entrare per avvisarli.",
+              "text": "Il 12 febbraio 2026 la Polizia postale ha segnalato la truffa del «voto alla ballerina». Un messaggio, apparentemente di un contatto in rubrica, invita a votare una bambina in un concorso di danza. La pagina chiede il numero di telefono e un codice arrivato via SMS. Con quei dati i truffatori prendono l’account di messaggistica e scrivono subito a familiari e amici, fingendo un’emergenza e chiedendo soldi, mentre il titolare non riesce più a entrare per avvisarli.",
               "version": 1
             }
           ]
@@ -239,7 +249,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il contatto è vero: è il suo account che è stato preso. Per questo la regola non è «fidati di chi conosci». È: il codice di WhatsApp non si dà a nessuno. Il Centro assistenza WhatsApp scrive di non condividere mai il codice di registrazione, «nemmeno con amici o familiari».",
+              "text": "Il contatto è in rubrica: è il suo account che è stato preso. Per questo la regola non è «fidati di chi conosci». È: il codice di registrazione di WhatsApp non si dà a nessuno. Il Centro assistenza WhatsApp scrive di non condividerlo mai, «nemmeno con amici o familiari».",
               "version": 1
             }
           ]
@@ -268,7 +278,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Urgenza: ultimo avviso, entro poche ore, punti che scadono.",
+                  "text": "Urgenza: un avviso ultimativo, punti che scadono, un pacco da sbloccare subito.",
                   "version": 1
                 }
               ]
@@ -290,7 +300,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Una richiesta di dati che non si chiedono per messaggio: il Garante ricorda che istituzioni e banche non chiedono PIN, password o codici di autorizzazione via SMS o messaggistica.",
+                  "text": "Una richiesta di dati che non si chiedono per messaggio: il Garante ricorda che istituzioni e banche non chiedono dati personali via SMS o messaggistica istantanea, specie PIN, password o codici di autorizzazione.",
                   "version": 1
                 }
               ]
@@ -301,7 +311,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Un contatto noto che chiede soldi o codici. Si verifica su un altro canale: una chiamata al suo numero, una domanda di persona.",
+                  "text": "Un contatto noto che chiede soldi o un codice. Non si apre il link. I soldi chiesti a suo nome si controllano di persona, o con una chiamata al numero che hai già, non restando in quella chat.",
                   "version": 1
                 }
               ]
@@ -314,7 +324,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sui numeri falsificati: dal 19 novembre 2025 il filtro anti-spoofing previsto dall’AGCOM blocca le chiamate dall’estero con numero italiano, fisso o mobile, salvo i cellulari di chi è davvero in roaming. Riguarda le chiamate, non gli SMS. L’Autorità avverte che il fenomeno si sta spostando sulle chiamate dall’estero con numeri internazionali, che non possono essere bloccate. Un numero sul display, italiano o straniero, non è una garanzia.",
+              "text": "Sui numeri falsificati: dal 19 novembre 2025 il filtro anti-spoofing previsto dall’AGCOM blocca le chiamate dall’estero con numero italiano, fisso o mobile, salvo quelle dal cellulare di chi è davvero in roaming. Il comunicato del 24 novembre 2025 parla di chiamate. Non descrive gli SMS né i messaggi WhatsApp. L’Autorità avverte che il fenomeno si sta spostando sulle chiamate dall’estero con numeri internazionali, che non possono essere bloccate, e che lo spoofing originato in Italia può aumentare. Un numero sul display non chiude il dubbio.",
               "version": 1
             }
           ]
@@ -337,7 +347,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Per i ragazzi, la prima mossa è dirlo subito a un adulto. Non è una colpa: conta il tempo.",
+              "text": "Per i ragazzi, la prima mossa è dirlo subito a un adulto. Non è una colpa: i passi cambiano a seconda di che cosa è stato scritto.",
               "version": 1
             }
           ]
@@ -348,7 +358,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Hai aperto il link e chiuso la pagina, senza scrivere niente. Chiudi, non inserire nulla, cancella il messaggio. Se la pagina ti ha fatto scaricare un’app o un file, parlatene e controllate insieme che cosa è stato installato e con quali permessi, come nel pezzo sui ",
+              "text": "Hai aperto il link e chiuso la pagina, senza scrivere niente. Chiudi, non inserire nulla, cancella il messaggio. Il Garante scrive di non cliccare i link nei messaggi di sconosciuti e di non aprire gli allegati: possono contenere programmi capaci di prendere il controllo del telefono. Un link può anche servire a installare un programma che carpisce dati o accede alle app della banca. Se compare un’app o un file nuovo, parlatene e controllate insieme che cosa è stato installato e con quali permessi, come nel pezzo sui ",
               "version": 1
             },
             {
@@ -376,7 +386,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Hai inserito una password. Cambiala subito, dall’app o dal sito ufficiale, e cambia quella di ogni altro account in cui usavi la stessa. Poi attiva la verifica in due passaggi: è nel pezzo su ",
+              "text": "Hai inserito una password. Cambiala dall’app o dal sito ufficiale, non dal link del messaggio. Se la usavi anche altrove, cambiala anche lì, sempre dall’app o dal sito ufficiale. Poi attiva la verifica in due passaggi: è nel pezzo su ",
               "version": 1
             },
             {
@@ -404,7 +414,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Hai inserito i dati della carta o un codice della banca. Contatta subito la banca o l’emittente della carta con un canale che conosci già: il numero sul retro della carta, l’app ufficiale. Non il numero scritto nel messaggio. Il Garante consiglia di segnalare l’accaduto e chiedere le misure di protezione e, se è stato sottratto denaro, il blocco delle transazioni.",
+              "text": "Hai inserito i dati della carta o un codice della banca. Contatta subito la banca o l’emittente della carta con un canale che conosci già: il numero sul retro della carta, l’app ufficiale. Non il numero scritto nel messaggio. Se il dubbio riguarda dati bancari o della carta, il Garante consiglia di segnalare l’accaduto da canali conosciuti e affidabili e di chiedere le misure di protezione. Se è stato sottratto denaro, la stessa pagina indica di chiedere il blocco delle transazioni.",
               "version": 1
             }
           ]
@@ -415,7 +425,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se un addebito è già partito, la Banca d’Italia indica i passi: segnalare subito le operazioni alla banca e chiedere il rimborso; se la banca lo nega o non risponde entro 15 giorni lavorativi, si può ricorrere all’Arbitro Bancario Finanziario. La stessa pagina avverte che il rimborso spetta a chi ha agito con diligenza. Dare al telefono i codici a un finto operatore, in genere, lo esclude.",
+              "text": "Se un addebito è già partito, la Banca d’Italia indica i passi: segnalare subito le operazioni alla banca e chiedere il rimborso; se la banca lo nega, si può mandare un reclamo; se nega il rimborso o non risponde alla segnalazione di disconoscimento entro 15 giorni lavorativi, si può ricorrere all’Arbitro Bancario Finanziario. Si può anche inviare un esposto alla Banca d’Italia. La stessa pagina avverte che il rimborso spetta a chi ha agito con diligenza. Non ne hai in genere diritto, per esempio, se al telefono hai dato i dati per accedere al conto online. La denuncia alle forze dell’ordine non è indispensabile per il rimborso: può però aiutare a contrastare le truffe.",
               "version": 1
             }
           ]
@@ -426,7 +436,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Hai dato il codice di WhatsApp. Il Centro assistenza indica di registrare di nuovo l’account con il tuo numero e il codice a 6 cifre ricevuto via SMS: chi sta usando l’account viene disconnesso. Se ti viene chiesto un PIN della verifica in due passaggi che non conosci, può averlo attivato chi ha preso l’account: aspetta 7 giorni e riprova. Cambiare password, scrive WhatsApp, non basta a togliere un intruso. Poi avvisa amici e familiari, attiva la verifica in due passaggi e controlla i dispositivi collegati, come consiglia anche la Polizia postale.",
+              "text": "Hai dato il codice di WhatsApp. Il Centro assistenza indica di registrare di nuovo l’account: se richiesto, il numero in formato internazionale, poi il codice a 6 cifre ricevuto via SMS o chiamata. A quel punto i dispositivi che avevano effettuato l’accesso vengono disconnessi. Vale anche se non conosci il PIN della verifica in due passaggi: WhatsApp scrive che, con o senza PIN, chi sta usando l’account viene disconnesso dopo il codice a 6 cifre. Se il PIN non lo hai, in rari casi può averlo attivato chi ha preso l’account: aspetta 7 giorni e riprova. Il cambio di password non toglie le altre persone dall’account. L’unico modo indicato da WhatsApp è la nuova registrazione con quel codice. Bloccare la SIM non disconnette gli altri dispositivi. Poi avvisa amici e familiari, perché chi ha l’account può scrivere al posto tuo, e controlla i dispositivi collegati. La Polizia postale, nella nota del 12 febbraio 2026, aggiunge di attivare la verifica in due passaggi e di togliere le sessioni che non riconosci.",
               "version": 1
             }
           ]
@@ -437,7 +447,7 @@
           "children": [
             {
               "type": "text",
-              "text": "In ogni caso, segnala il messaggio alla Polizia postale dal portale commissariatodips.it. Se c’è stato un danno, la denuncia è un passo in più.",
+              "text": "Per episodi come il furto dell’account, la Polizia postale indica il sito del Commissariato di P.S. online, commissariatodips.it. Il CSIRT, per la campagna sui premi, invita a segnalare comunicazioni simili alla Polizia postale e al CSIRT. Se è stato sottratto denaro, il Garante scrive che si può segnalare la truffa anche alle autorità di polizia.",
               "version": 1
             }
           ]
@@ -460,7 +470,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Una riga sul frigo vale più di una lista: «Nessun codice a nessuno. Un pacco si controlla solo dall’app di chi lo spedisce». Aggiungete chi chiamare se succede, con il numero della banca già salvato in rubrica. Se avete una chat di famiglia o di classe, è il posto giusto per avvisare quando gira una truffa, come nel pezzo sulle ",
+              "text": "Una riga sul frigo vale più di una lista: «Nessun codice a nessuno. Un pacco si controlla solo dal sito dell’ordine, aperto da te». Aggiungete chi chiamare se succede, con il numero della banca già salvato in rubrica. Se avete una chat di famiglia o di classe, è il posto giusto per avvisare quando gira una truffa, come nel pezzo sulle ",
               "version": 1
             },
             {
@@ -498,113 +508,8 @@
               "version": 1
             }
           ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se l’SMS arriva nella stessa chat del corriere vero, posso fidarmi?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. In una campagna segnalata dalla Polizia postale nell’ottobre 2023, il falso messaggio compariva proprio nella chat delle comunicazioni reali del corriere, e la truffa proseguiva con una telefonata da un numero falsificato. La spedizione si controlla solo dal sito o dall’app dove hai ordinato, aprendoli tu. Se non hai ordinato niente, il messaggio si cancella.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Ho dato il codice di WhatsApp a un amico che me l’ha chiesto. Che cosa faccio?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Rientra nell’account con il tuo numero e il codice a 6 cifre che ti arriva via SMS: secondo il Centro assistenza WhatsApp, chi lo sta usando viene disconnesso. Se compare un PIN che non conosci, aspetta 7 giorni e riprova. Avvisa i tuoi contatti, perché chi ha preso l’account può chiedere soldi a nome tuo, e attiva la verifica in due passaggi. Il tuo amico, probabilmente, è stato truffato prima di te.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Ho inserito i dati della carta: posso riavere i soldi?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Chiama subito la banca da un canale ufficiale, chiedi il blocco e disconosci le operazioni che non hai fatto. La Banca d’Italia spiega che si può chiedere il rimborso e, se la banca lo nega o non risponde entro 15 giorni lavorativi, ricorrere all’Arbitro Bancario Finanziario. Il rimborso spetta a chi ha agito con diligenza: chi ha comunicato i codici a un finto operatore, in genere, non ne ha diritto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il filtro dell’AGCOM non blocca già queste truffe?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Blocca una parte delle chiamate: dal 19 novembre 2025 gli operatori fermano le chiamate dall’estero con numero italiano, salvo i cellulari davvero in roaming. Non riguarda gli SMS né i messaggi WhatsApp, e l’AGCOM segnala uno spostamento verso chiamate con numeri internazionali, che non si possono bloccare. Resta la regola di base: niente codici e niente dati a chi ti contatta.",
-              "version": 1
-            }
-          ]
         }
       ]
     }
-  },
-  "readingTime": 9
+  }
 }
