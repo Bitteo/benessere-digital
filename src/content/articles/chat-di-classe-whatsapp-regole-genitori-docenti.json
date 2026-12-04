@@ -5,68 +5,82 @@
   "cover": "/images/covers/chat-di-classe-whatsapp-regole-genitori-docenti.png",
   "coverAlt": "Illustrazione a linee: due studenti ai banchi si scambiano messaggi sul telefono, con fumetti di chat che passano dall’uno all’altro.",
   "publishedAt": "2026-11-09T09:00:00.000+01:00",
-  "authorSlugs": ["matteo-foroni"],
-  "categorySlugs": ["genitori-e-scuola", "sicurezza-online"],
+  "updatedAt": "2026-12-04T09:00:00.000+01:00",
+  "authorSlugs": [
+    "matteo-foroni"
+  ],
+  "categorySlugs": [
+    "genitori-e-scuola",
+    "sicurezza-online"
+  ],
   "readingTime": 10,
   "status": "published",
   "seo": {
     "metaTitle": "Chat di classe WhatsApp: regole per genitori e docenti",
-    "metaDescription": "Regole pratiche per la chat di classe su WhatsApp: privacy, consenso, registro elettronico e cyberbullismo. Fonti del Garante, della legge 71/2017 e di WhatsApp.",
+    "metaDescription": "Chat di classe su WhatsApp: che cosa non inviare, consenso per le foto e registro elettronico per le comunicazioni della scuola.",
     "noIndex": false
   },
   "sources": [
     {
       "title": "Garante Privacy — Provvedimento del 27 febbraio 2025, doc. web n. 10126123",
       "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10126123",
-      "note": "Le chat di classe o i gruppi WhatsApp creati da alunni, genitori o rappresentanti non sono attività istituzionale della scuola. Nello stesso fascicolo, uno screenshot dal registro finisce nel gruppo."
+      "note": "Chat create da alunni, genitori o rappresentanti di classe, con i genitori dentro, e usate per notizie sulla vita scolastica, non sono attività istituzionale o didattica della scuola. Sono comportamenti di privati, dei quali la scuola non è tenuta a rispondere. Nel caso, un PEI resta visibile per errore sul registro e un genitore pubblica nel gruppo lo screenshot dell’avviso, senza scaricare il documento. Quella visibilità è trattata come comunicazione di dati personali, anche di salute."
     },
     {
       "title": "Garante Privacy — Vademecum «La scuola a prova di privacy» (2025)",
       "url": "https://www.garanteprivacy.it/documents/10160/0/Vademecum+-+La+scuola+a+prova+di+privacy+2025.pdf/f1d98c71-9f9d-faaa-9126-478d4bb4f2ad?version=4.0",
-      "note": "Scheda «Chat di classe»: consenso per notizie, foto e video; limite alle chat per le comunicazioni ufficiali, a favore del registro elettronico. Schede su cyberbullismo, sharenting e immagini di recite e gite."
+      "note": "Scheda «Chat di classe»: lo stesso confine del doc. web n. 10126123; consenso esplicito per notizie, foto e video; opportuno limitare le chat per le comunicazioni ufficiali, per esempio con il registro elettronico. Cyberbullismo: WhatsApp fra i sistemi di messaggistica, non aspettare di fronte a commenti odiosi. Sharenting: una chat può far uscire il contenuto dal controllo di chi invia. Recite e gite: la ripresa familiare non viola la privacy; la pubblicazione su Internet e sui social richiede di regola il consenso informato di chi ha la responsabilità genitoriale e delle persone presenti."
     },
     {
       "title": "Garante Privacy — Scuola, domande frequenti",
       "url": "https://www.garanteprivacy.it/temi/scuola",
-      "note": "Dati sulla salute non diffusi; niente dati identificativi su bullismo o sanzioni nelle comunicazioni non rivolte a destinatari specifici; raccomandazione sulle chat di classe."
+      "note": "I dati sulla salute non si diffondono: non è consentita una circolare online con i nomi di studenti con disabilità o di chi segue una mensa diversa per motivi di salute. Nelle comunicazioni non rivolte a destinatari specifici non vanno dati che rendano identificabili alunni coinvolti in bullismo o sanzioni. Alle chat di classe: non divulgare notizie, foto e video senza il consenso dei ragazzi o delle persone coinvolte; per le comunicazioni ufficiali, privilegiare il registro elettronico."
     },
     {
       "title": "Garante Privacy — Sharenting: suggerimenti ai genitori",
       "url": "https://www.garanteprivacy.it/temi/minori/sharenting",
-      "note": "Ciò che si condivide in una chat di messaggistica può uscire dal controllo di chi lo invia; uno schermo si può catturare."
+      "note": "Ciò che si pubblica online o si condivide in una chat di messaggistica rischia di non essere più nel controllo di chi invia. Quando qualcosa appare su uno schermo, può essere catturato."
     },
     {
       "title": "Normattiva — Legge 29 maggio 2017, n. 71",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-05-29;71",
-      "note": "Testo aggiornato (ultimo aggiornamento all’atto pubblicato il 24 aprile 2026). Finalità preventive ed educative, dovere dei genitori, definizioni di bullismo e cyberbullismo."
+      "note": "Testo vigente, ultimo aggiornamento all’atto il 24/04/2026. Finalità preventive, formative ed educative. Obbligo di chi ha la responsabilità genitoriale di orientare i figli al corretto utilizzo delle tecnologie e di presidiarne l’uso. Il bullismo è definito come condotta reiterata. La definizione di cyberbullismo elenca condotte per via telematica, fra cui ingiuria e denigrazione, e non ripete in quel comma la parola «reiterate»."
     },
     {
       "title": "Piattaforma ELISA (Ministero) — Linee di orientamento bullismo e cyberbullismo",
       "url": "https://www.piattaformaelisa.it/linee-di-orientamento-per-la-prevenzione-e-il-contrasto-del-bullismo-e-cyberbullismo/",
-      "note": "Linee 2021, decreto n. 18 del 13 gennaio 2021. Docente referente, team antibullismo, team per l’emergenza, protocolli che partono da chi subisce."
+      "note": "Linee 2021, aggiornate con decreto n. 18 del 13 gennaio 2021. Docente referente. Team antibullismo: dirigente, referente, animatore digitale e altre figure della scuola. Team per l’emergenza integrato da figure specializzate del territorio. Elenco suggerito per un primo esame dei casi di emergenza: intervento con chi subisce, poi con chi agisce, colloquio di gruppo con chi agisce, poi coinvolgimento del gruppo classe e di chi ha assistito."
     },
     {
       "title": "WhatsApp — Terms of Service, European Region",
       "url": "https://www.whatsapp.com/legal/terms-of-service-eea",
-      "note": "Condizioni in vigore dal 17 agosto 2026. Età minima 13 anni o età superiore se richiesta dal Paese; sotto i 18, lettura con un genitore. Licenza limitata al funzionamento del servizio, messaggi non consegnati conservati fino a 30 giorni."
+      "note": "Condizioni in vigore dal 17 agosto 2026. Età minima 13 anni per l’uso in autonomia, o età superiore se il Paese o il territorio la richiede. Sotto quella soglia, dove disponibile, un genitore o tutore può creare un account gestito e deve leggere le condizioni con il minore. Sotto i 18, lettura con un genitore o tutore. Registrazione con il numero di telefono attuale. Caricamento della rubrica, se la legge lo consente. Licenza limitata al funzionamento del servizio, compresa la conservazione dei messaggi non ancora consegnati fino a 30 giorni."
     }
   ],
   "faq": [
     {
       "question": "La scuola risponde della chat dei genitori?",
-      "answer": "Il Garante, nel provvedimento del 27 febbraio 2025 e nel vademecum del 2025, dice di no: una chat creata da alunni, genitori o rappresentanti, con i genitori dentro, è un comportamento di privati, non un trattamento istituzionale dell’istituto. Chi scrive resta tenuto a non diffondere notizie, foto e video senza il consenso delle persone interessate. Le comunicazioni ufficiali stanno meglio sul registro elettronico."
+      "answer": "No. Il Garante, nel provvedimento del 27 febbraio 2025 e nella scheda «Chat di classe» del vademecum 2025, scrive che una chat creata da alunni, genitori o rappresentanti, con i genitori dentro, non è un’attività istituzionale della scuola. È un comportamento di privati, e la scuola non è tenuta a risponderne. Chi scrive resta tenuto a non divulgare notizie, foto e video senza il consenso esplicito delle persone interessate. Per le comunicazioni ufficiali il vademecum indica di limitare le chat e di privilegiare, per esempio, il registro elettronico."
     },
     {
       "question": "Posso inviare la foto del compito?",
-      "answer": "Un foglio si può fotografare se non compaiono un volto, un nome, un voto o un dato di salute. La foto di un compagno, o di una verifica già corretta con il nome leggibile, è un’altra cosa: il Garante chiede il consenso di chi è ripreso e, per i minori, di chi esercita la responsabilità genitoriale. Uno screenshot, poi, vive anche fuori dal gruppo."
+      "answer": "Un foglio in cui non si vedono un volto, un nome, un voto o un dato di salute non identifica una persona. La foto di un compagno, o una verifica corretta con il nome leggibile, è un’altra cosa: il vademecum chiede di non divulgare foto e notizie senza il consenso esplicito delle persone interessate. Per le immagini di recite e gite, la pubblicazione chiede di regola il consenso informato di chi esercita la responsabilità genitoriale e delle altre persone presenti. Uno schermo, poi, si può catturare, e il contenuto può uscire dal gruppo."
     },
     {
       "question": "A che età si può usare WhatsApp?",
-      "answer": "Nelle condizioni per lo Spazio economico europeo in vigore dal 17 agosto 2026, l’uso in autonomia parte dai 13 anni, o da un’età più alta se il Paese la esige. Sotto quella soglia è previsto, dove disponibile, un account gestito da un genitore. Sotto i 18 anni le condizioni chiedono di leggerle con un genitore o tutore. Un gruppo di bambini sul telefono di un adulto è comunque un gruppo che tratta dati di minori."
+      "answer": "Nelle condizioni per lo Spazio economico europeo in vigore dal 17 agosto 2026, l’uso in autonomia parte dai 13 anni, o da un’età più alta se il Paese la richiede. Sotto quella soglia, dove la funzione è disponibile, un genitore o tutore può creare un account gestito e deve leggere le condizioni con il minore. Sotto i 18 anni le condizioni chiedono di leggerle con un genitore o tutore. Un gruppo di bambini sul telefono di un adulto resta un gruppo in cui passano dati di minori."
     },
     {
       "question": "Un insulto nel gruppo è cyberbullismo?",
-      "answer": "Non per forza. La legge n. 71 del 2017, nel testo aggiornato, chiede reiterazione, o una diffusione il cui scopo sia isolare, ridicolizzare o danneggiare un minore. Una frase sola può essere grave lo stesso, e va fermata, senza aspettare l’etichetta. Il passaggio successivo è il referente e il dirigente, non un secondo processo dentro la chat. La distinzione la approfondiamo nell’articolo sul cyberbullismo a scuola."
+      "answer": "Il gruppo non assegna l’etichetta. Nella legge n. 71 del 2017 il bullismo è un’aggressione o una molestia reiterata. Il cyberbullismo comprende, fra le altre, l’ingiuria e la denigrazione fatte per via telematica: in quella definizione la legge non ripete la parola «reiterate». Comprende anche la diffusione il cui scopo predominante sia isolare un minore. Una frase sola si interrompe lo stesso, senza aspettare l’etichetta. Il passo che le linee del Ministero mettono nella scuola è il referente e il dirigente, non un secondo processo nella chat. La distinzione la approfondiamo nell’articolo sul cyberbullismo a scuola."
+    },
+    {
+      "question": "Il docente deve stare nel gruppo dei genitori?",
+      "answer": "No. Il vademecum scrive che sarebbe opportuno limitare le chat per le comunicazioni ufficiali e privilegiare strumenti fatti per quello, per esempio il registro elettronico. Non dice che l’insegnante debba essere nel gruppo, e non chiama negligenza il fatto di non rispondere lì. Un voto, un dato di salute o un richiamo scritto in quel filo è la scrivania sbagliata."
+    },
+    {
+      "question": "La foto della recita si può mandare nel gruppo?",
+      "answer": "Il vademecum distingue. Le riprese raccolte dai genitori a recite, gite e saggi, per uso familiare, non violano la privacy. La pubblicazione su Internet e sui social richiede di regola il consenso informato di chi esercita la responsabilità genitoriale e delle altre persone nelle immagini. Mettere il volto di un compagno nel gruppo dei genitori è la condivisione che, nelle pagine sullo sharenting, può uscire dal controllo di chi invia, perché uno schermo si cattura. Il gruppo non è un’eccezione più morbida di una pubblicazione."
     }
   ],
   "content": {
@@ -124,7 +138,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il Garante, nel provvedimento del 27 febbraio 2025 (doc. web n. 10126123), scrive una frase che il vademecum «La scuola a prova di privacy», edizione 2025, riprende quasi alla lettera. La creazione, da parte di alunni, genitori o rappresentanti di classe, di chat di cui fanno parte i genitori, e l’uso di quegli strumenti per notizie sulla vita scolastica, non è un’attività istituzionale della scuola come titolare del trattamento. È un comportamento di privati. La scuola non è tenuta a risponderne.",
+              "text": "Il Garante, nel provvedimento del 27 febbraio 2025 (doc. web n. 10126123), scrive una frase che il vademecum «La scuola a prova di privacy», edizione 2025, riprende. La creazione, da parte di alunni, genitori o rappresentanti di classe, di chat di cui fanno parte i genitori, e l’uso di quegli strumenti per notizie sulla vita scolastica, non è un’attività istituzionale o didattica della scuola come titolare del trattamento. È un comportamento di privati. La scuola non è tenuta a risponderne.",
               "version": 1
             }
           ]
@@ -135,7 +149,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La frase toglie all’istituto un ruolo che non ha. Chi scrive resta tenuto alla normativa sui dati: il vademecum e la pagina del Garante sulla scuola chiedono di non divulgare notizie, foto e video senza il consenso esplicito delle persone interessate, ragazzi compresi.",
+              "text": "La frase toglie all’istituto un ruolo che non ha. Chi scrive resta tenuto alla normativa sui dati. Il vademecum chiede di non divulgare notizie, foto e video senza il consenso esplicito delle persone interessate. La pagina del Garante sulla scuola raccomanda lo stesso a genitori, studenti e componenti delle chat, e parla del consenso dei ragazzi o delle persone coinvolte.",
               "version": 1
             }
           ]
@@ -146,7 +160,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Per le comunicazioni ufficiali il vademecum indica un’altra strada. Sarebbe opportuno che le scuole limitassero l’uso delle chat e privilegiassero strumenti fatti per quello, per esempio il registro elettronico, oppure che sensibilizzassero a un uso corretto. Un messaggio letto alle 22 non è una circolare. Un messaggio non letto non è una circolare mancata. Il canale della scuola resta il registro, e il telefono in classe è un tema vicino ma distinto: ne parliamo in ",
+              "text": "Per le comunicazioni ufficiali il vademecum indica un’altra strada. Sarebbe opportuno che le scuole limitassero l’uso delle chat e privilegiassero strumenti fatti per quello, per esempio il registro elettronico, oppure che sensibilizzassero a un uso corretto. Un messaggio letto alle 22 non sostituisce una circolare. Un messaggio non letto non è una circolare mancata. Sono distinzioni pratiche, non frasi del vademecum: quello indica il registro per le comunicazioni ufficiali. Il telefono in classe è un tema vicino ma distinto: ne parliamo in ",
               "version": 1
             },
             {
@@ -186,7 +200,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il provvedimento del febbraio 2025 nasce da un caso ordinario. Un piano educativo individualizzato diventa visibile, per errore, ai genitori della classe sul registro, e un genitore ne pubblica uno screenshot nel gruppo. Il Garante tratta la visibilità sul registro come comunicazione di dati, anche di salute, e tiene la chat fuori dall’attività dell’istituto. Il gruppo, intanto, ha già fatto da megafono.",
+              "text": "Il provvedimento del febbraio 2025 nasce da un caso ordinario. Un piano educativo individualizzato resta visibile, per errore, ai genitori della classe sul registro, e un genitore pubblica nel gruppo uno screenshot dell’avviso di visibilità, senza scaricare il documento. Il Garante tratta quella visibilità sul registro come comunicazione di dati personali, anche di salute, e tiene la chat fuori dall’attività dell’istituto. Il gruppo, intanto, ha già fatto da megafono dell’avviso.",
               "version": 1
             }
           ]
@@ -197,7 +211,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sulla pagina della scuola, il Garante ricorda due confini che in un gruppo saltano facilmente. I dati sulla salute non si diffondono: una circolare online con i nomi di studenti con disabilità, o di chi segue una mensa diversa per motivi di salute, non è consentita. E nelle comunicazioni che non sono rivolte a destinatari specifici non vanno inseriti dati che rendano identificabili gli alunni, per esempio quelli coinvolti in casi di bullismo o quelli cui è stata data una sanzione disciplinare. Il gruppo dei genitori è, per costruzione, una comunicazione a molti. Un nome, un voto, una diagnosi, un «ha fatto la spia» non sono un aggiornamento logistico.",
+              "text": "Sulla pagina della scuola, il Garante ricorda due confini che in un gruppo saltano facilmente. I dati sulla salute non si diffondono: una circolare online con i nomi di studenti con disabilità, o di chi segue una mensa diversa per motivi di salute, non è consentita. E nelle comunicazioni che non sono rivolte a destinatari specifici non vanno inseriti dati che rendano identificabili gli alunni, per esempio quelli coinvolti in casi di bullismo o quelli cui è stata data una sanzione disciplinare. Un messaggio nel gruppo dei genitori arriva a molte famiglie, non solo a chi è direttamente coinvolto. Un nome, un voto, un dato di salute, un «ha fatto la spia» non sono un aggiornamento logistico.",
               "version": 1
             }
           ]
@@ -208,7 +222,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Per recite e gite il vademecum distingue la ripresa a uso familiare dalla diffusione: questa richiede di regola il consenso di chi esercita la responsabilità genitoriale e delle persone presenti. Nelle pagine sullo sharenting il Garante aggiunge che una chat di messaggistica può far uscire il contenuto dal controllo di chi lo invia, perché uno schermo si cattura. Il volto di un compagno nel gruppo è già quella diffusione. Ne parliamo anche in ",
+              "text": "Per recite e gite il vademecum distingue la ripresa a uso familiare, che non viola la privacy, dalla diffusione. La pubblicazione su Internet e sui social richiede di regola il consenso informato di chi esercita la responsabilità genitoriale e delle altre persone presenti. Nelle pagine sullo sharenting il Garante aggiunge che ciò che si condivide in una chat di messaggistica rischia di uscire dal controllo di chi lo invia, perché uno schermo si può catturare. Il volto di un compagno nel gruppo è quella condivisione, non un’eccezione più morbida di una pubblicazione. Ne parliamo anche in ",
               "version": 1
             },
             {
@@ -225,7 +239,7 @@
             },
             {
               "type": "text",
-              "text": ": la chat non è un’eccezione più morbida del profilo.",
+              "text": ".",
               "version": 1
             }
           ]
@@ -237,7 +251,7 @@
           "children": [
             {
               "type": "text",
-              "text": "WhatsApp: età, numero, copia del messaggio",
+              "text": "WhatsApp: età, account, copia del messaggio",
               "version": 1
             }
           ]
@@ -248,7 +262,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Le condizioni di WhatsApp per lo Spazio economico europeo, in vigore dal 17 agosto 2026, chiedono almeno 13 anni per l’uso in autonomia, o l’età più alta se il Paese la esige. Sotto quella soglia, dove la funzione c’è, un genitore può creare un account gestito. Sotto i 18 anni chiedono di leggere le condizioni insieme a un genitore o tutore. In quella frase non c’è un’età italiana diversa dal 13: c’è il 13, e la riserva per il Paese che chiede di più. Si leggono le condizioni aggiornate, non il ricordo di quando la soglia europea era 16.",
+              "text": "Le condizioni di WhatsApp per lo Spazio economico europeo, in vigore dal 17 agosto 2026, chiedono almeno 13 anni per l’uso in autonomia, o l’età più alta se il Paese o il territorio la esige. Sotto quella soglia, dove la funzione è disponibile, un genitore o un tutore può creare un account gestito, e in quel caso deve leggere le condizioni insieme al minore. Sotto i 18 anni chiedono di leggerle con un genitore o tutore. In quella pagina c’è il 13, e la riserva per il Paese che chiede di più: non c’è un’età italiana scritta a parte. Si leggono le condizioni in vigore, non un’età ricordata.",
               "version": 1
             }
           ]
@@ -259,7 +273,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L’account è un numero di telefono: entrare nel gruppo lo mostra agli altri. Le condizioni descrivono anche il caricamento della rubrica, se la legge lo consente, e una licenza limitata a far funzionare il servizio, compresa la conservazione dei messaggi non ancora consegnati fino a 30 giorni. È il trasporto, non un permesso di inoltrare. Uno screenshot è un’altra copia, fatta da una persona, e vive in un secondo gruppo.",
+              "text": "L’account si registra con un numero di telefono attuale. Le condizioni descrivono anche il caricamento della rubrica, se la legge lo consente, e una licenza limitata a far funzionare il servizio, compresa la conservazione dei messaggi non ancora consegnati fino a 30 giorni. È il trasporto del messaggio, non un permesso di inoltrarlo a un secondo gruppo. Uno screenshot è un’altra copia, fatta da una persona.",
               "version": 1
             }
           ]
@@ -270,7 +284,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Una classe delle elementari spesso sta nel gruppo sul telefono del genitore. L’età delle condizioni non si aggira così: il filo contiene comunque dati di minori. Il gruppo degli studenti sta meglio su un’età in cui l’app prevede l’uso in autonomia, con un adulto che ha letto le condizioni insieme.",
+              "text": "Una classe delle elementari spesso sta nel gruppo sul telefono del genitore. Le condizioni, in quel punto, parlano di chi usa il servizio: non trasformano il filo in un’attività della scuola. Il gruppo contiene comunque dati di minori. Il gruppo degli studenti sta meglio su un’età in cui le condizioni prevedono l’uso in autonomia, con un adulto che le ha lette insieme.",
               "version": 1
             }
           ]
@@ -293,7 +307,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Quello che segue è un testo da fissare nel gruppo. Si cambia solo insieme.",
+              "text": "Quello che segue è un testo da fissare nel gruppo. Si cambia solo insieme. Dove una riga è una scelta vostra, lo dice. Non è una circolare del Garante.",
               "version": 1
             }
           ]
@@ -367,7 +381,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Un foglio di esercizi si può fotografare se non si vede un volto e non si legge un nome. Un vocale che nomina un compagno no. Una pagella no. Un dato di salute no.",
+                  "text": "Un foglio in cui non si vedono un volto, un nome, un voto o un dato di salute non identifica una persona. Un vocale che nomina un compagno no. Una pagella no. Un dato di salute no.",
                   "version": 1
                 }
               ]
@@ -384,7 +398,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Il numero si dice a chi amministra, non si inoltra a catena. Uscire dal gruppo è lecito. Restare non è un dovere di genitore presente.",
+                  "text": "Il numero si dice a chi amministra, non si inoltra a catena. Uscire è previsto da questa pagina. Restare non è un dovere scritto dal Garante.",
                   "version": 1
                 }
               ]
@@ -401,7 +415,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Il registro è il canale ufficiale. Un insegnante che non è nel gruppo dei genitori è allineato all’indicazione del Garante di preferire quel canale. Il silenzio in chat non è una negligenza.",
+                  "text": "Per le comunicazioni ufficiali il vademecum indica il registro. Non chiede che l’insegnante sia nel gruppo dei genitori, e non chiama negligenza il silenzio in quella chat.",
                   "version": 1
                 }
               ]
@@ -443,6 +457,34 @@
           ]
         },
         {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Se nel filo compare un link di consegna, un codice da inoltrare o una richiesta dei dati della carta, non è un avviso di classe. Come si riconoscono quei messaggi è nell’articolo su ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/sms-truffa-falsi-corrieri-premi-whatsapp",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "SMS truffa e WhatsApp",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
+              "version": 1
+            }
+          ]
+        },
+        {
           "type": "heading",
           "tag": "h2",
           "version": 1,
@@ -460,7 +502,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Non ogni frase brusca è cyberbullismo. La legge 29 maggio 2017, n. 71, nel testo aggiornato su Normattiva, definisce il bullismo come aggressione o molestia reiterate, in danno di un minore, idonee a provocare sentimenti di ansia, di timore, di isolamento o di emarginazione. Il cyberbullismo, nello stesso articolo, comprende fra le altre la pressione, l’ingiuria, la denigrazione, la diffamazione, il furto d’identità e il trattamento illecito di dati per via telematica, e la diffusione di contenuti il cui scopo predominante sia isolare un minore, con un abuso, un attacco o la messa in ridicolo. Sono parole della legge. Descrivono condotte, non un’etichetta da assegnare nel gruppo alle 22.",
+              "text": "Non ogni frase brusca va etichettata nel gruppo. La legge 29 maggio 2017, n. 71, nel testo su Normattiva (ultimo aggiornamento all’atto il 24 aprile 2026), definisce il bullismo, in sintesi, come aggressione o molestia reiterate, da parte di una persona o di un gruppo, in danno di un minore o di un gruppo di minori, idonee a provocare sentimenti di ansia, di timore, di isolamento o di emarginazione. Il cyberbullismo, nello stesso articolo e sempre in sintesi, comprende fra le altre la pressione, l’ingiuria, la denigrazione, la diffamazione, il furto d’identità e il trattamento illecito di dati personali in danno di minorenni, se fatti per via telematica, e anche la diffusione di contenuti il cui scopo intenzionale e predominante sia isolare un minore, con un serio abuso, un attacco dannoso o la messa in ridicolo. In quella definizione la legge non ripete la parola «reiterate». È il perimetro del testo, non un’etichetta da assegnare nel gruppo alle 22.",
               "version": 1
             }
           ]
@@ -471,7 +513,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La legge punta su azioni formative ed educative, e affida a chi ha la responsabilità genitoriale il compito di orientare i figli all’uso delle tecnologie e di presidiarne l’uso. Il gruppo dei genitori è uno di quei posti. Presidiare non è aprire un processo parallelo.",
+              "text": "La legge punta su azioni preventive, formative ed educative, e pone su chi ha la responsabilità genitoriale l’obbligo di orientare i figli al corretto utilizzo delle tecnologie e di presidiarne l’uso. Il gruppo dei genitori è uno di quei posti. Presidiare non è aprire un processo parallelo.",
               "version": 1
             }
           ]
@@ -482,7 +524,7 @@
           "children": [
             {
               "type": "text",
-              "text": "A scuola, le Linee di orientamento del 2021, aggiornate con il decreto n. 18 del 13 gennaio 2021 e illustrate sulla piattaforma ELISA del Ministero, chiedono un docente referente, un team antibullismo (dirigente, referente, animatore digitale e altre figure della scuola) e un team per l’emergenza che possa coinvolgere, quando serve, i servizi del territorio. I protocolli indicati partono dall’intervento con chi subisce, poi con chi agisce, e solo dopo coinvolgono il gruppo classe. Partire dal gruppo WhatsApp, con il nome già scritto, inverte l’ordine. Ne parliamo in ",
+              "text": "A scuola, le Linee di orientamento del 2021, aggiornate con il decreto n. 18 del 13 gennaio 2021 e illustrate sulla piattaforma ELISA del Ministero, chiedono un docente referente, un team antibullismo (dirigente, referente, animatore digitale e altre figure della scuola) e un team per l’emergenza integrato da figure specializzate del territorio, per favorire il coinvolgimento di altre agenzie educative e di tutela dei minori, delle forze dell’ordine, dei servizi sanitari e delle strutture educative. L’elenco suggerito per un primo esame dei casi di emergenza parte da chi subisce, poi da chi agisce, poi da un colloquio di gruppo con chi agisce, e più avanti coinvolge il gruppo classe e chi ha assistito. Partire dal gruppo WhatsApp, con il nome già scritto, anticipa il gruppo classe, che in quell’elenco arriva dopo. Ne parliamo in ",
               "version": 1
             },
             {
@@ -510,7 +552,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il vademecum del Garante cita WhatsApp fra i posti in cui si vedono comportamenti fastidiosi o commenti odiosi, e chiede di non aspettare che la situazione peggiori. Conservate quel che serve, smettete di inoltrare, ditelo a chi ha un ruolo: il genitore dell’interessato, il referente, il dirigente. Se c’è un pericolo immediato, la tutela della persona viene prima del dibattito nel gruppo.",
+              "text": "Il vademecum del Garante cita WhatsApp fra i sistemi di messaggistica in cui si possono notare comportamenti fastidiosi, e chiede di non aspettare se ci sono commenti odiosi o altre ingerenze. Chiede di avvisare compagni, professori e famiglie, e di segnalare il problema all’istituzione scolastica, dove di regola c’è un referente per il cyberbullismo, al Garante e alle altre autorità competenti. Nel gruppo, il gesto pratico è smettere di inoltrare e conservare quel che serve a quella segnalazione: non è una frase del vademecum, è il modo per non allargare il pubblico mentre si avvisa chi ha un ruolo. Se c’è un pericolo immediato, dirlo alla scuola e alle autorità competenti viene prima del dibattito nel gruppo.",
               "version": 1
             }
           ]
@@ -533,7 +575,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un docente nel gruppo ci sta come privato, con un’ombra professionale. Un voto, un dato di salute o un «lo dico al dirigente» scritto nel filo dei genitori è la scrivania sbagliata. Nelle linee del Ministero la scrivania è il referente e il dirigente. Se la scuola parla a tutte le famiglie, lo fa dal registro, senza pubblicare la rubrica.",
+              "text": "Un docente nel gruppo ci sta come privato, con un’ombra professionale. Un voto, un dato di salute o un «lo dico al dirigente» scritto nel filo dei genitori è la scrivania sbagliata. Nelle linee del Ministero la scrivania è il referente e il dirigente. Se la scuola parla a tutte le famiglie, lo strumento che il vademecum indica è il registro, non la rubrica del gruppo.",
               "version": 1
             }
           ]
@@ -584,7 +626,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Aprite il gruppo. Fissate in alto le righe della pagina: scopo, orario, niente volti, niente nomi in un litigio, il registro per le cose ufficiali, si esce se si vuole, lo screenshot non si inoltra, il conflitto esce dal gruppo. Se il filo degli studenti non le ha ancora, le scrivete con loro. Chi amministra ricorda la pagina quando parte il vocale di troppo, e toglie un contenuto fuori scopo senza aprire un processo sul carattere di qualcuno.",
+              "text": "Aprite il gruppo. Fissate in alto le righe della pagina: scopo, orario, niente volti, niente nomi in un litigio, il registro per le cose ufficiali, si esce se la pagina lo prevede, lo screenshot non si inoltra, il conflitto esce dal gruppo. Se il filo degli studenti non le ha ancora, le scrivete con loro. Chi amministra ricorda la pagina quando parte il vocale di troppo, e toglie un contenuto fuori scopo senza aprire un processo sul carattere di qualcuno.",
               "version": 1
             }
           ]
@@ -596,110 +638,6 @@
             {
               "type": "text",
               "text": "La chat serve a non perdere l’orario della gita. Smette di servire quando si discute un minore davanti a tutti i numeri del gruppo. Il Garante ha già separato quel filo dall’attività della scuola. A chi scrive resta il limite di un avviso.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La scuola risponde della chat dei genitori?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il Garante, nel provvedimento del 27 febbraio 2025 e nel vademecum del 2025, dice di no: una chat creata da alunni, genitori o rappresentanti, con i genitori dentro, è un comportamento di privati, non un trattamento istituzionale dell’istituto. Chi scrive resta tenuto a non diffondere notizie, foto e video senza il consenso delle persone interessate. Le comunicazioni ufficiali stanno meglio sul registro elettronico.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Posso inviare la foto del compito?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un foglio si può fotografare se non compaiono un volto, un nome, un voto o un dato di salute. La foto di un compagno, o di una verifica già corretta con il nome leggibile, è un’altra cosa: il Garante chiede il consenso di chi è ripreso e, per i minori, di chi esercita la responsabilità genitoriale. Uno screenshot, poi, vive anche fuori dal gruppo.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "A che età si può usare WhatsApp?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Nelle condizioni per lo Spazio economico europeo in vigore dal 17 agosto 2026, l’uso in autonomia parte dai 13 anni, o da un’età più alta se il Paese la esige. Sotto quella soglia è previsto, dove disponibile, un account gestito da un genitore. Sotto i 18 anni le condizioni chiedono di leggerle con un genitore o tutore. Un gruppo di bambini sul telefono di un adulto è comunque un gruppo che tratta dati di minori.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un insulto nel gruppo è cyberbullismo?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non per forza. La legge n. 71 del 2017, nel testo aggiornato, chiede reiterazione, o una diffusione il cui scopo sia isolare, ridicolizzare o danneggiare un minore. Una frase sola può essere grave lo stesso, e va fermata, senza aspettare l’etichetta. Il passaggio successivo è il referente e il dirigente, non un secondo processo dentro la chat. La distinzione la approfondiamo nell’articolo sul cyberbullismo a scuola.",
               "version": 1
             }
           ]
