@@ -5,7 +5,7 @@
   "cover": "/images/covers/smartphone-a-scuola-cosa-funziona.png",
   "coverAlt": "Illustrazione editoriale a linee: ingresso di una scuola con zaini e organizer per telefoni, tono calmo, senza sequestro teatrale.",
   "publishedAt": "2026-10-07T09:00:00.000+02:00",
-  "updatedAt": "2026-10-12T09:00:00.000+02:00",
+  "updatedAt": "2026-12-08T09:00:00+01:00",
   "authorSlugs": [
     "matteo-foroni"
   ],
@@ -13,7 +13,7 @@
     "genitori-e-scuola",
     "benessere-digitale"
   ],
-  "readingTime": 11,
+  "readingTime": 14,
   "status": "published",
   "seo": {
     "metaTitle": "Smartphone a scuola: cosa funziona oltre il divieto",
@@ -26,42 +26,60 @@
       "note": "The Lancet Regional Health – Europe. DOI 10.1016/j.lanepe.2025.101211. PDF dell’editore, CC BY, dal repository dell’Università di Birmingham. Studio osservazionale trasversale, non randomizzato, in 30 scuole secondarie inglesi (20 con politica restrittiva, 10 permissiva), 1.227 partecipanti di 12–15 anni, dati raccolti fra novembre 2022 e novembre 2023. Risposta delle scuole: 8,73% tra le restrittive e 10,42% tra le permissive. Benessere (WEMWBS): media 47 (deviazione standard 9); differenza media aggiustata −0,48 (intervallo di confidenza al 95% da −2,05 a 1,06, p = 0,62). Nessuna evidenza di differenza su ansia, depressione, uso problematico dei social, sonno, attività fisica, comportamento in classe, voti di inglese e matematica. In orario scolastico: telefono −0,67 ore (da −0,92 a −0,43) e social −0,54 ore (da −0,74 a −0,36). Nessuna differenza significativa sul tempo nel giorno feriale, nel weekend o nella settimana. Nella maggior parte delle scuole restrittive il telefono stava spento nello zaino. Più tempo complessivo di telefono o social si associa a esiti peggiori; il tempo durante l’orario, sul benessere, non è significativo. Non è l’Italia e non è la primaria."
     },
     {
+      "title": "Beland e Murphy — Ill Communication (2016)",
+      "url": "https://www.richardmurphy.org/_files/ugd/bfbfd3_9a905fb60c9f40048c028c11cc6ddfed.pdf",
+      "note": "Labour Economics, 41 (2016), 61–76. Ricevuto il 18 agosto 2015, rivisto il 7 aprile 2016, accettato il 10 aprile 2016, online il 16 aprile 2016. DOI 10.1016/j.labeco.2016.04.004, stampato nel PDF. Copia Elsevier ospitata da uno degli autori. Difference-in-differences, non un esperimento randomizzato. Sondaggio nella primavera 2013 a scuole superiori di Birmingham, Leicester, Londra e Manchester: 91 scuole, il 21% di quelle contattate in quelle città, unite al National Pupil Database, GCSE a 16 anni. Nell’abstract, dopo il divieto i punteggi salgono di circa 0,07 deviazioni standard. Nel paragrafo dei risultati, la crescita è maggiore di 6,41% di una deviazione standard rispetto a una scuola senza divieto, significativa al 10%, con errori standard raggruppati per scuola. Nel quintile più basso dei risultati a 11 anni il testo conclusivo indica 14,23% di una deviazione standard; nella sezione sull’eterogeneità la stessa stima è 0,142 deviazioni standard. Il quintile più alto non ha un effetto significativo. Non è l’Italia e non è il 2025."
+    },
+    {
       "title": "Böttger e Zierer — To Ban or Not to Ban? (2024)",
       "url": "https://www.mdpi.com/2227-7102/14/8/906",
-      "note": "Education Sciences, 14(8), 906. Pubblicato il 20 agosto 2024. DOI 10.3390/educsci14080906. CC BY. Rapid review su cinque studi quantitativi, non una revisione sistematica completa. Nel testo dei risultati l’effetto complessivo è d = 0,15 (p < 0,001); l’abstract scrive d = 0,162. In tabella, rendimento scolastico d = 0,05 (intervallo di confidenza al 95% da −0,04 a 0,14, p = 0,30), non significativo; benessere sociale d = 0,22 (da 0,11 a 0,32). Gli autori rifiutano l’ipotesi di un miglioramento del rendimento e tengono quella sul clima sociale. Alcuni effetti sono stati letti dai grafici. Non include Goodyear 2025. La loro raccomandazione di introdurre i divieti non è un risultato ripreso qui."
+      "note": "Education Sciences, 14(8), 906. Pubblicato il 20 agosto 2024. DOI 10.3390/educsci14080906. CC BY. Rapid review su cinque studi quantitativi, non una revisione sistematica completa. Nel testo dei risultati l’effetto complessivo è d = 0,15 (p < 0,001); l’abstract scrive d = 0,162. In tabella, rendimento scolastico d = 0,05 (intervallo di confidenza al 95% da −0,04 a 0,14, p = 0,30), non significativo. Benessere sociale d = 0,22 (intervallo da 0,11 a 0,32): il testo dei risultati scrive p < 0,001, la tabella stampa p < 0,01. Gli autori rifiutano l’ipotesi di un miglioramento del rendimento e tengono quella sul clima sociale. I tre effetti sul rendimento, scrive il metodo, sono stati letti da rappresentazioni grafiche. Fra questi c’è Beland e Murphy: in tabella d = 0,06, errore standard 1,00, p = 0,95, intervallo da −1,90 a 2,02, peso 0,24%, n = 130.482. Non è la stima 6,41% del paper. Non include Goodyear 2025. La loro raccomandazione di introdurre i divieti non è un risultato ripreso qui."
     },
     {
       "title": "UNESCO — Global Education Monitoring Report 2023",
       "url": "https://www.unesco.at/fileadmin/Redaktion/Bildung/2023GEM-Report_Tech_in_Ed_long.pdf",
-      "note": "Technology in education: A tool on whose terms? Rapporto completo, PDF aperto della Commissione nazionale UNESCO austriaca. Una meta-analisi del 2008–2017 in 14 Paesi trova un piccolo effetto negativo del cellulare sui risultati scolastici, più ampio all’università. Notifiche in arrivo, o la sola vicinanza del dispositivo, possono distrarre. Nel capitolo 8 il rapporto cita studi in Belgio, Spagna e Regno Unito in cui il divieto si associa a risultati migliori, soprattutto per chi parte più indietro. Quasi un Paese su quattro aveva un divieto in legge o in policy; nel dettaglio, il 13% in legge e il 14% in policy. Un divieto può essere legittimo se la tecnologia non migliora l’apprendimento o peggiora il benessere. Il rapporto aggiunge che serve altro: regole chiare su che cosa è permesso, il ruolo della tecnologia, e studenti che imparino rischi e opportunità. Tenerli solo lontani dal dispositivo può svantaggiarli. La Francia, nel rapporto, ha eccezioni per la disabilità e per usi pedagogici: non è la nota italiana del 2024."
+      "note": "Technology in education: A tool on whose terms? Rapporto completo, PDF aperto della Commissione nazionale UNESCO austriaca. Una meta-analisi del 2008–2017 in 14 Paesi trova un piccolo effetto negativo del cellulare sui risultati scolastici, più ampio all’università. Notifiche in arrivo, o la sola vicinanza del dispositivo, possono distrarre. Nel capitolo 8 il rapporto cita studi in Belgio (Baert e colleghi, 2020), Spagna (Beneito e Vicente-Chirivella, 2020) e Regno Unito (Beland e Murphy, 2016) in cui il divieto si associa a risultati migliori, soprattutto per chi parte più indietro. Quasi un Paese su quattro aveva un divieto in legge o in policy; nel dettaglio, il 13% in legge e il 14% in policy. Un divieto può essere legittimo se la tecnologia non migliora l’apprendimento o peggiora il benessere. Il rapporto aggiunge che serve altro: regole chiare su che cosa è permesso, il ruolo della tecnologia, e studenti che imparino rischi e opportunità. Tenerli solo lontani dal dispositivo può svantaggiarli. La Francia, nel rapporto, ha eccezioni per la disabilità e per usi pedagogici: non è la nota italiana del 2024."
+    },
+    {
+      "title": "OCSE — PISA 2022 Results (Volume II) (2023)",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/12/pisa-2022-results-volume-ii_222a5ef6/a97db61c-en.pdf",
+      "note": "Learning During – and From – Disruption. OECD Publishing, Paris. Nella citazione del PDF: OECD (2023), DOI 10.1787/a97db61c-en. © OECD 2023. Media OCSE: il 30% degli studenti riferisce di distrarsi usando dispositivi digitali nella maggior parte delle lezioni di matematica o in tutte; il 25% riferisce di distrarsi per i dispositivi degli altri. Chi riporta questa seconda distrazione in almeno qualche lezione ha 15 punti in meno in matematica rispetto a chi dice che non succede quasi mai, al netto del profilo socio-economico di studente e scuola. Uno schema simile è osservato nell’80% dei sistemi con dati. Chi usa più spesso lo smartphone a scuola riferisce più spesso di distrarsi, al netto del profilo socio-economico e del punteggio di matematica. Dove il cellulare è vietato nei locali, gli studenti riferiscono meno spesso di distrarsi; il volume scrive che i divieti appaiono efficaci nel ridurre la distrazione in classe, soprattutto dove l’uso è davvero più basso. Il 29% degli studenti nelle scuole in cui il cellulare è vietato dice di usare uno smartphone più volte al giorno, e un altro 21% ogni giorno o quasi. Linee scritte in termini generici mostrano poca associazione con la probabilità di distrarsi. Non è un esperimento sul divieto e non è un punteggio italiano."
     },
     {
       "title": "MIM — Nota prot. 5274 dell’11 luglio 2024",
       "url": "https://www.mim.gov.it/-/nota-n-5274-dell-11-luglio-2024",
-      "note": "Disposizioni sull’uso degli smartphone e del registro elettronico nel primo ciclo, anno scolastico 2024/2025. Il testo è nel PDF allegato a questa pagina. Segue la nota 107190 del 19 dicembre 2022. Divieto di utilizzo in classe del cellulare, anche a fini educativi e didattici, dalla scuola dell’infanzia alla secondaria di primo grado. Eccezioni: Piano educativo individualizzato, Piano didattico personalizzato, condizioni personali documentate e oggettive. Per la didattica restano pc e tablet sotto la guida dei docenti. Le scuole aggiornano regolamento e patto di corresponsabilità; sanzioni disciplinari nella secondaria di primo grado. Raccomanda di affiancare al registro elettronico la notazione sul diario. Cita il GEM Report 2023 come motivazione, inclusa una «diretta correlazione» che questo articolo non riprende. Il passaggio sull’hikikomori non è ripreso."
+      "note": "Disposizioni sull’uso degli smartphone e del registro elettronico nel primo ciclo, anno scolastico 2024/2025. Il testo è nel PDF allegato a questa pagina: è una scansione, registro ufficiale 0005274 del 11 luglio 2024, ore 18:34. Segue la nota 107190 del 19 dicembre 2022. Divieto di utilizzo in classe del cellulare, anche a fini educativi e didattici, dalla scuola dell’infanzia alla secondaria di primo grado. Eccezioni: Piano educativo individualizzato come supporto per la disabilità, Piano didattico personalizzato come supporto per i disturbi specifici di apprendimento, condizioni personali documentate e oggettive. Per la didattica restano pc e tablet sotto la guida dei docenti. Le scuole aggiornano regolamento e patto di corresponsabilità; sanzioni disciplinari nella secondaria di primo grado. Raccomanda di affiancare al registro elettronico la notazione sul diario. Cita il GEM Report 2023 e il volume II di PISA 2022 come motivazione, inclusa una «diretta correlazione» che questo articolo non riprende. Il passaggio sull’hikikomori non è ripreso. Il divieto disposto è l’uso in classe, non la formula «orario scolastico» della circolare del 2025."
     },
     {
       "title": "MIM — Circolare prot. 3392 del 16 giugno 2025",
       "url": "https://www.mim.gov.it/-/circolare-n-3392-del-16-giugno-2025",
-      "note": "Disposizioni sull’uso degli smartphone nel secondo ciclo. Il testo è nel PDF allegato a questa pagina. Segue la nota 5274. Divieto per gli studenti del secondo ciclo durante l’attività didattica e, più in generale, in orario scolastico, anche a fini didattici. Le scuole aggiornano regolamento e patto, con sanzioni. L’autonomia riguarda le misure organizzative per far rispettare il divieto. Eccezioni: Piano educativo individualizzato, Piano didattico personalizzato, necessità personali motivate, e uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc, tablet e lavagna elettronica restano per la didattica programmata. Il divieto non esaurisce il ruolo della scuola: resta l’educazione all’uso responsabile, con rinvio alle Linee guida per l’insegnamento dell’educazione civica (decreto ministeriale 7 settembre 2024, n. 183), non riassunte qui. Le cifre che la circolare attribuisce a OCSE, OMS e ISS non sono riprese."
+      "note": "Disposizioni sull’uso degli smartphone nel secondo ciclo. La pagina titola «Circolare n. 3392 del 16 giugno 2025»; nel PDF l’atto si chiama circolare e il numero di registro è 3392, registro del 16 giugno 2025, ore 17:05. Il testo è nel PDF allegato a questa pagina. Segue la nota 5274. Divieto per gli studenti del secondo ciclo durante l’attività didattica e, più in generale, in orario scolastico, anche a fini didattici. Le scuole aggiornano regolamento e patto, con sanzioni. L’autonomia riguarda le misure organizzative per far rispettare il divieto. Eccezioni: Piano educativo individualizzato per la disabilità, Piano didattico personalizzato per i disturbi specifici di apprendimento, necessità personali motivate, e uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc, tablet e lavagna elettronica restano per la didattica programmata. Il divieto non esaurisce il ruolo della scuola: resta l’educazione all’uso responsabile, con rinvio alle Linee guida per l’insegnamento dell’educazione civica (decreto ministeriale 7 settembre 2024, n. 183), non riassunte qui. Le cifre che la circolare attribuisce a un altro studio OCSE del 2024, all’OMS e all’ISS non sono riprese."
     }
   ],
   "faq": [
     {
       "question": "Il divieto in primaria e media è sufficiente?",
-      "answer": "Come regola in classe, la nota dell’11 luglio 2024 lo dispone, anche a fini didattici, con le eccezioni di PEI, PDP e condizioni personali documentate. Come educazione all’uso, la stessa nota e la circolare del 2025 dicono che il divieto non chiude il lavoro: resta da parlare di tecnologie, cellulari, social e rischi. SMART Schools, su scuole secondarie inglesi, non trova nelle politiche restrittive un benessere migliore né un uso più basso fuori dall’orario. Non è un corso di wellness."
+      "answer": "Come regola in classe, la nota prot. 5274 dell’11 luglio 2024 lo dispone, anche a fini didattici, dall’infanzia alla secondaria di primo grado. Le eccezioni sono il PEI per la disabilità, il PDP per i disturbi specifici di apprendimento e le condizioni personali documentate e oggettive. La stessa nota chiede anche di parlare di tecnologie, cellulari, social e rischi. Il divieto in classe non è, da solo, un programma di educazione all’uso."
     },
     {
       "question": "Alle superiori il telefono può restare «per studio»?",
-      "answer": "No, non come regola generale. La circolare del 16 giugno 2025 dispone il divieto anche nel secondo ciclo, durante l’attività didattica e in orario scolastico, anche a fini didattici. L’autonomia è sulle misure organizzative, non sul lasciare il telefono per studiare. Restano PEI, PDP, necessità personali motivate, e l’uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc e tablet, per la didattica programmata, restano."
+      "answer": "No, non come regola generale. La circolare prot. 3392 del 16 giugno 2025 dispone il divieto nel secondo ciclo durante l’attività didattica e, più in generale, in orario scolastico, anche a fini didattici. L’autonomia è sulle misure organizzative. Restano PEI, PDP, necessità personali motivate, e l’uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc, tablet e lavagna elettronica restano per la didattica programmata."
     },
     {
       "question": "Confiscare il telefono è opportuno?",
-      "answer": "Le note non lo prescrivono. Chiedono sanzioni disciplinari nel regolamento e nel patto. Un ritiro temporaneo in orario, restituito in giornata, può stare in quel regolamento: è una scelta di istituto, non «la pratica più comune» misurata. Trattenere per giorni, o usare il telefono come riscatto, non è in quei testi. Su dubbi giuridici, la scuola ha i suoi riferimenti: non si improvvisa in corridoio."
+      "answer": "Le note non lo prescrivono. Chiedono sanzioni disciplinari nel regolamento e nel patto di corresponsabilità. Un ritiro per l’orario, restituito in giornata, può stare in quel regolamento: è una scelta di istituto, non una pratica misurata. Trattenere il telefono per giorni non è in quei testi."
     },
     {
       "question": "E i docenti con il telefono in cattedra?",
-      "answer": "Le note parlano degli studenti, non dello scroll in cattedra. Registro elettronico o una chiamata di servizio non sono, in quei testi, la stessa cosa di un feed aperto. Non è uno studio. È coerenza: gli studenti vedono che cosa fa l’adulto nella stessa ora."
+      "answer": "Le note parlano degli studenti, non dello schermo in cattedra. Registro elettronico o una chiamata di servizio non sono, in quei testi, la stessa cosa di un feed aperto. Non è uno studio. È coerenza: gli studenti vedono che cosa fa l’adulto nella stessa ora."
+    },
+    {
+      "question": "Un divieto fa salire i voti?",
+      "answer": "Dipende da quale studio, e nessuno di questi è l’Italia di oggi. Beland e Murphy (2016), con un difference-in-differences su scuole inglesi, stimano dopo il divieto una crescita maggiore di 6,41% di una deviazione standard sui GCSE, significativa al 10%, più ampia nel quintile più basso. SMART Schools (2025), studio trasversale, non trova una differenza significativa sui voti di inglese e matematica. Böttger e Zierer (2024), su cinque studi, trovano sul rendimento d = 0,05, non significativo. Sono disegni diversi, non una legge."
+    },
+    {
+      "question": "Se la scuola vieta il telefono, gli studenti non lo usano?",
+      "answer": "Non risulta. Nel volume II di PISA 2022, media OCSE, il 29% degli studenti nelle scuole in cui il cellulare è vietato dice di usare uno smartphone più volte al giorno a scuola, e un altro 21% ogni giorno o quasi. Il volume associa il divieto a meno distrazione raccontata in matematica, soprattutto dove l’uso è davvero più basso. Non misura i voti italiani."
     }
   ],
   "content": {
@@ -85,7 +103,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Non è un manifesto pro o contro. È un quadro per scuole italiane: che cosa dispongono le note del ministero, che cosa hanno misurato gli studi sul divieto, e come non scaricare tutto sul singolo docente. Il dibattito ama i divieti netti. La giornata è fatta di eccezioni e classi che non si assomigliano.",
+              "text": "Non è un manifesto pro o contro. È un quadro per scuole italiane: che cosa dispongono le note del ministero, che cosa hanno misurato gli studi sul divieto e sulla distrazione, e come non scaricare tutto sul singolo docente. Il dibattito ama i divieti netti. La giornata è fatta di eccezioni e classi che non si assomigliano.",
               "version": 1
             }
           ]
@@ -108,7 +126,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Un divieto chiaro punta al pezzo più visibile: lo schermo sul banco, le storie girate in classe, la notifica che spezza una spiegazione. Nello studio SMART Schools, su 1.227 ragazzi di 12–15 anni in 30 scuole secondarie inglesi, chi stava in una scuola con regole restrittive — di solito il telefono spento nello zaino — riportava meno tempo di telefono (−0,67 ore) e di social (−0,54 ore) durante l’orario scolastico. Non è un consenso degli istituti italiani, e non è una prova che l’aula sia più quieta. Meno rumore in aula resta un obiettivo legittimo. Non è, da solo, «tecnofobia».",
+              "text": "Un divieto chiaro punta al pezzo più visibile: lo schermo sul banco, le storie girate in classe, la notifica che spezza una spiegazione. Quel passaggio di attenzione è il tema del ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/multitasking-digitale-scuola-e-compiti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "multitasking digitale",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Qui si guarda che cosa succede se la regola toglie il telefono dall’ora. Nello studio SMART Schools, su 1.227 ragazzi di 12–15 anni in 30 scuole secondarie inglesi, chi stava in una scuola con regole restrittive — di solito il telefono spento nello zaino — riportava meno tempo di telefono (−0,67 ore) e di social (−0,54 ore) durante l’orario scolastico. Non è un consenso degli istituti italiani, e non è una prova che l’aula sia più quieta. Meno rumore in aula resta un obiettivo legittimo. Non è, da solo, «tecnofobia».",
               "version": 1
             }
           ]
@@ -119,7 +154,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Quel minor uso in orario non è un benessere migliore, né un uso più basso nell’intera giornata. Nello stesso studio non c’è evidenza di una differenza tra scuole restrittive e scuole permissive su benessere mentale, ansia, depressione, sonno, attività fisica, voti di inglese e matematica, comportamento in classe. Sul tempo di telefono e di social nel giorno feriale e nel weekend, nei modelli aggiustati, la differenza non è significativa. È uno studio trasversale, non un esperimento: non dice che il divieto «non funziona». Dice che, così com’è stato confrontato, non risulta associato a quegli esiti.",
+              "text": "Quel minor uso in orario non è un benessere migliore, né un uso più basso nell’intera giornata. Nello stesso studio non c’è evidenza di una differenza tra scuole restrittive e scuole permissive su benessere mentale, ansia, depressione, sonno, attività fisica, voti di inglese e matematica, comportamento in classe. Sul tempo di telefono e di social nel giorno feriale, nel weekend e nella settimana, nei modelli aggiustati, la differenza non è significativa. È uno studio trasversale, non un esperimento: non dice che il divieto «non funziona». Dice che, così com’è stato confrontato, non risulta associato a quegli esiti.",
               "version": 1
             }
           ]
@@ -130,7 +165,51 @@
           "children": [
             {
               "type": "text",
-              "text": "Il quadro sugli apprendimenti, negli studi precedenti, non è un solo numero. Il rapporto UNESCO del 2023 citava lavori in Belgio, Spagna e Regno Unito in cui il divieto si associava a risultati scolastici migliori, soprattutto per chi partiva più indietro. Una rapid review del 2024, su cinque studi quantitativi, trova sul rendimento un effetto piccolo e non significativo (d = 0,05) e sul benessere sociale un effetto più ampio (d = 0,22). Sono cinque studi, in parte con effetti letti dai grafici, e non includono SMART Schools. «Guadagni modestissimi» o «quasi nulla» è una lettura di questi lavori, non un consenso. Il divieto, da solo, non è un programma di educazione all’uso. La circolare del 2025 lo scrive: non esaurisce il ruolo della scuola. Le note italiane, poi, non sono un divieto nudo. Prevedono eccezioni per PEI, PDP e necessità personali. Foto e riprese in classe non sono misurate da questi studi: sono un’altra regola, da scrivere a parte.",
+              "text": "Sugli apprendimenti gli studi non dicono la stessa cosa, e non usano lo stesso disegno. Beland e Murphy, su Labour Economics nel 2016, stimano con un difference-in-differences i divieti introdotti da scuole superiori in quattro città inglesi: Birmingham, Leicester, Londra e Manchester. Il sondaggio della primavera 2013 ha raccolto 91 scuole, il 21% di quelle contattate in quelle città. Sui GCSE, l’abstract parla di circa 0,07 deviazioni standard in più dopo il divieto. Il paragrafo dei risultati, sulla specificazione che gli autori preferiscono, dice una crescita maggiore di 6,41% di una deviazione standard rispetto a una scuola che il divieto non lo introduce: la stima è significativa al 10%. Nel quintile più basso dei risultati a 11 anni, il testo conclusivo indica 14,23% di una deviazione standard; il quintile più alto non mostra un effetto significativo. Non è un esperimento randomizzato, non è l’Italia e non è il 2025. La stima sta in piedi se tengono le ipotesi del difference-in-differences.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La rapid review di Böttger e Zierer del 2024 include quello studio fra cinque lavori quantitativi, ma non ne riprende la stima. In tabella, l’effetto che assegnano a Beland e Murphy sul rendimento è d = 0,06, letto da un grafico, con intervallo da −1,90 a 2,02 e un peso dello 0,24%. Sul rendimento, la loro sintesi è d = 0,05 (intervallo da −0,04 a 0,14, p = 0,30), non significativo. Sul benessere sociale, d = 0,22 (intervallo da 0,11 a 0,32). L’abstract scrive un effetto complessivo d = 0,162; il testo dei risultati scrive d = 0,15. Non include SMART Schools. Gli autori rifiutano l’ipotesi di un miglioramento del rendimento. La loro raccomandazione di introdurre i divieti non è un risultato, e qui non si riprende.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il rapporto UNESCO del 2023 cita studi in Belgio, Spagna e Regno Unito — per il Regno Unito, Beland e Murphy — in cui il divieto si associa a risultati scolastici migliori, soprattutto per chi partiva più indietro. Una meta-analisi del 2008–2017 in 14 Paesi trova un effetto negativo piccolo del cellulare sui risultati, più ampio all’università. A parte, il rapporto scrive che notifiche in arrivo, o la sola vicinanza del dispositivo, possono distrarre: non è il risultato di quella meta-analisi. Quasi un Paese su quattro ha introdotto divieti in legge o in policy. Nel dettaglio, il 13% ha leggi e il 14% ha policy. Un divieto può essere legittimo se la tecnologia non migliora l’apprendimento o peggiora il benessere. Il rapporto aggiunge che servono regole chiare su che cosa è permesso, un ruolo dichiarato della tecnologia, e studenti che imparino rischi e opportunità. Tenerli solo lontani dal dispositivo può svantaggiarli. La Francia, nel rapporto, ha eccezioni per la disabilità e per usi pedagogici: non è la nota italiana del 2024, che toglie il cellulare anche quando la giustificazione è didattica.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il volume II di PISA 2022 misura un’altra cosa: quanto gli studenti dicono di distrarsi, non l’effetto di un divieto sui voti. Nella media OCSE, il 30% riferisce di distrarsi usando dispositivi digitali nella maggior parte delle lezioni di matematica o in tutte; il 25% riferisce di distrarsi per i dispositivi degli altri. Chi dice che questa seconda distrazione succede in almeno qualche lezione ha 15 punti in meno in matematica rispetto a chi dice che non succede quasi mai, al netto del profilo socio-economico di studente e scuola. È un’associazione su ciò che gli studenti raccontano. Chi usa più spesso lo smartphone a scuola riferisce più spesso di distrarsi. Dove il cellulare è vietato nei locali della scuola, gli studenti riferiscono meno spesso di distrarsi nelle lezioni di matematica, e il volume scrive che i divieti appaiono efficaci nel ridurre la distrazione, soprattutto dove l’uso è davvero più basso. Nella stessa media, però, il 29% degli studenti nelle scuole in cui il cellulare è vietato dice di usare uno smartphone più volte al giorno, e un altro 21% ogni giorno o quasi. Regole scritte in termini generici, nel volume, mostrano poca associazione con la probabilità di distrarsi. Non è un punteggio italiano, e non è la prova che il divieto alzi i voti.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il divieto, da solo, non è un programma di educazione all’uso. La circolare del 2025 lo scrive: non esaurisce il ruolo della scuola. Le note italiane, poi, non sono un divieto nudo. Prevedono eccezioni. Foto e riprese in classe non sono misurate da questi studi: sono un’altra regola, da scrivere a parte.",
               "version": 1
             }
           ]
@@ -153,7 +232,40 @@
           "children": [
             {
               "type": "text",
-              "text": "In Italia il quadro non è più «primaria e media sì, superiori a scelta». La nota del Ministero dell’istruzione e del merito prot. 5274 dell’11 luglio 2024, per l’anno scolastico 2024/2025, dispone il divieto di utilizzo in classe del cellulare, anche a fini educativi e didattici, dalla scuola dell’infanzia alla secondaria di primo grado. Restano i casi previsti dal Piano educativo individualizzato o dal Piano didattico personalizzato, e le condizioni personali documentate e oggettive. Per la didattica la stessa nota lascia pc e tablet, sotto la guida dei docenti. Chiede alle scuole di aggiornare il regolamento e il patto di corresponsabilità, con sanzioni disciplinari nella secondaria di primo grado. Raccomanda anche di non lasciare i compiti solo sul registro elettronico: la notazione sul diario resta, così l’alunno non dipende da un dispositivo per sapere che cosa fare a casa. La circolare prot. 3392 del 16 giugno 2025 estende il divieto agli studenti del secondo ciclo, durante l’attività didattica e più in generale in orario scolastico, anche a fini didattici. Le scuole aggiornano regolamento e patto, con sanzioni. L’autonomia che resta è sulle misure organizzative per far rispettare il divieto, non sulla scelta di lasciare il telefono «per studio». Restano le eccezioni per PEI, PDP e necessità personali motivate, e l’uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc, tablet e lavagna elettronica restano per la didattica programmata dalla scuola. La nota del 2024 motiva il divieto citando, tra gli altri, il rapporto UNESCO del 2023. Non è un parere legale, e non è questo l’articolo in cui rifare quel ragionamento. La domanda utile, in istituto, è quale comportamento è scritto, in quale plesso, e chi lo applica alle 11:40. Senza un protocollo locale la stessa nota diventa geometria variabile: severi in terza A, elastici in terza C. La scuola non risolve il conflitto domestico, tra chi vuole il telefono «per la strada» e chi il divieto totale: a casa servono ",
+              "text": "In Italia il quadro non è più «primaria e media sì, superiori a scelta». La nota del Ministero dell’istruzione e del merito prot. 5274 dell’11 luglio 2024, per l’anno scolastico 2024/2025, dispone il divieto di utilizzo in classe del cellulare, anche a fini educativi e didattici, dalla scuola dell’infanzia alla secondaria di primo grado. Le eccezioni sono il Piano educativo individualizzato, come supporto per la disabilità, il Piano didattico personalizzato, come supporto per i disturbi specifici di apprendimento, e le condizioni personali documentate e oggettive. Per la didattica la stessa nota lascia pc e tablet, sotto la guida dei docenti. Chiede alle scuole di aggiornare il regolamento e il patto di corresponsabilità, con sanzioni disciplinari nella secondaria di primo grado. Raccomanda anche di non lasciare i compiti solo sul registro elettronico: la notazione sul diario resta, così l’alunno non dipende da un dispositivo per sapere che cosa fare a casa.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La nota motiva il divieto citando, tra gli altri, il rapporto UNESCO del 2023 e il volume II di PISA 2022. Parla di una «diretta correlazione» fra l’uso del cellulare in classe e il livello degli apprendimenti, e scrive che in 14 Paesi la sola vicinanza di un dispositivo distrae e ha un impatto negativo sull’apprendimento. Il rapporto tiene distinti i due passaggi: la meta-analisi e la vicinanza del dispositivo. Qui restano distinti, e la «diretta correlazione» non si riprende. Il passaggio sull’hikikomori, nella stessa nota, non si riprende.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La circolare prot. 3392 del 16 giugno 2025 — la pagina del ministero la titola circolare, e il testo si chiama così — estende il divieto agli studenti del secondo ciclo, durante l’attività didattica e più in generale in orario scolastico, anche a fini didattici. Non è la stessa formula del 2024, che resta «in classe». Le scuole aggiornano regolamento e patto, con sanzioni. L’autonomia che resta è sulle misure organizzative per far rispettare il divieto, non sulla scelta di lasciare il telefono «per studio». Restano le eccezioni per PEI, PDP e necessità personali motivate, e l’uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc, tablet e lavagna elettronica restano per la didattica programmata dalla scuola. Le cifre che la circolare attribuisce a un altro studio OCSE del 2024, all’OMS e all’ISS non sono riprese.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Non è un parere legale. La domanda utile, in istituto, è quale comportamento è scritto, in quale plesso, e chi lo applica alle 11:40. Senza una regola uguale tra le classi, la stessa nota diventa geometria variabile: severi in terza A, elastici in terza C. La scuola non risolve il conflitto domestico, tra chi vuole il telefono «per la strada» e chi il divieto totale: a casa servono ",
               "version": 1
             },
             {
@@ -262,7 +374,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Le note non definiscono «emergenza». Prevedono necessità personali documentate o motivate, oltre a PEI e PDP. In istituto si può scrivere che cosa passa dalla segreteria: un familiare che deve raggiungere lo studente, un problema di salute, un ritardo del trasporto. Non è, in quel protocollo, il gruppo WhatsApp, il voto uscito, o «mamma ha detto di scriverle a ricreazione» se esiste già un canale scuola-famiglia. I collaboratori devono sapere come si passa una chiamata. Se l’unico canale resta il telefono in tasca, la regola scritta e la giornata non coincidono. Non c’è uno studio che misuri quel buco.",
+              "text": "Le note non definiscono «emergenza». Prevedono necessità personali documentate o motivate, oltre a PEI e PDP. In istituto si può scrivere che cosa passa dalla segreteria: un familiare che deve raggiungere lo studente, un problema di salute, un ritardo del trasporto. Non rientrano, in quella regola, la ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "chat di classe",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ", il voto uscito, o «mamma ha detto di scriverle a ricreazione» se esiste già un canale scuola-famiglia. I collaboratori devono sapere come si passa una chiamata. Se l’unico canale resta il telefono in tasca, la regola scritta e la giornata non coincidono. Non c’è uno studio che misuri quel buco.",
               "version": 1
             }
           ]
@@ -359,7 +488,24 @@
                 },
                 {
                   "type": "text",
-                  "text": "Foto in classe, negli spogliatoi, durante una crisi: è un’altra regola, non la stessa dell’attenzione. Questi studi non misurano se gli studenti distinguono «non ti distrarre» da «non riprendere gli altri». Vale la pena scriverlo lo stesso, a parte.",
+                  "text": "Foto in classe, negli spogliatoi, durante una crisi: è un’altra regola, non la stessa dell’attenzione. Questi studi non misurano se gli studenti distinguono «non ti distrarre» da «non riprendere gli altri». Il ",
+                  "version": 1
+                },
+                {
+                  "type": "link",
+                  "url": "/articoli/cyberbullismo-a-scuola-oltre-la-denuncia",
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "cyberbullismo a scuola",
+                      "version": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " sta su quel piano. Vale la pena scriverlo lo stesso, a parte.",
                   "version": 1
                 }
               ]
@@ -389,7 +535,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Le eccezioni non sono favori. Le note le scrivono: PEI, PDP, condizioni personali documentate. Il rapporto UNESCO, parlando della Francia, ricorda un divieto con eccezioni per la disabilità. Ricorda anche che chi è più svantaggiato resta spesso fuori dai benefici della tecnologia. Una regola di istituto che assume lo stesso telefono e un adulto libero all’uscita non è in quegli studi. È un punto da guardare quando si scrive il protocollo dei rientri.",
+              "text": "Le eccezioni non sono favori. Le note le scrivono: PEI, PDP, condizioni personali documentate o motivate. Il rapporto UNESCO, parlando della Francia, ricorda un divieto con eccezioni per la disabilità e per usi pedagogici. Altrove ricorda che chi è più svantaggiato resta spesso fuori dalle opportunità della tecnologia. Una regola di istituto che assume lo stesso telefono e un adulto libero all’uscita non è in quegli studi. È un punto da guardare quando si scrive come si rientra.",
               "version": 1
             }
           ]
@@ -412,24 +558,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Il patto di corresponsabilità, che le note chiedono di aggiornare, può stare in tre frasi, non in quindici. Non perché uno studio abbia contato fino a tre. Alle famiglie: in orario scolastico si passa dalla scuola, non dal telefono del figlio. Agli studenti: spento e fuori mano, salvo le eccezioni scritte. Alla scuola: un recapito che risponde e la stessa regola in tutte le sezioni. Se i genitori scrivono in classe, la regola e la giornata non coincidono. Le note sono uscite prima dell’anno, a luglio 2024 e a giugno 2025: il momento per aggiornare il regolamento è quello, non un dibattito a maggio. Con gli studenti, niente crociata. «Qui lo schermo personale non sta in aula. Fuori, l’uso è un altro discorso.» Il rapporto UNESCO aggiunge che gli studenti vanno anche educati ai rischi e alle opportunità, non solo tenuti lontani dal dispositivo. Un discorso sulla dopamina in assemblea non è in queste fonti. A casa, sul sonno, il pezzo vicino è il ",
+              "text": "Il patto di corresponsabilità, che le note chiedono di aggiornare, può stare in tre frasi, non in quindici. Non perché uno studio abbia contato fino a tre. Alle famiglie: in orario scolastico si passa dalla scuola, non dal telefono del figlio. Agli studenti: spento e fuori mano, salvo le eccezioni scritte. Alla scuola: un recapito che risponde e la stessa regola in tutte le sezioni. Se i genitori scrivono in classe, la regola e la giornata non coincidono. Le note sono uscite prima dell’anno, a luglio 2024 e a giugno 2025: il momento per aggiornare il regolamento è quello, non un dibattito a maggio. Con gli studenti, niente crociata. «Qui lo schermo personale non sta in aula. Fuori, l’uso è un altro discorso.» Il rapporto UNESCO aggiunge che gli studenti vanno anche educati ai rischi e alle opportunità, non solo tenuti lontani dal dispositivo. Un discorso sulla dopamina in assemblea non è in queste fonti. A casa, età e regole del ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
+              "url": "/articoli/primo-smartphone-eta-e-regole",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "telefono in camera",
+                  "text": "primo smartphone",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ".",
+              "text": " non sono il regolamento di istituto.",
               "version": 1
             }
           ]
@@ -441,7 +587,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un protocollo minimo per una scuola",
+              "text": "Da dove partire, in istituto",
               "version": 1
             }
           ]
@@ -452,7 +598,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se dovete partire da zero, questo è un protocollo corto, non una riforma e non un tempo studiato:",
+              "text": "Se dovete partire da zero, questo è un elenco corto, non una riforma e non un tempo studiato:",
               "version": 1
             }
           ]
@@ -526,111 +672,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Poi guardate dove la giornata non coincide con il testo: ricreazione, bagno, cambio dell’ora, supplenza. Le supplenze non sono «il buco classico» misurato. Sono il punto in cui un docente che entra per la prima volta deve trovare la regola già scritta.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il divieto in primaria e media è sufficiente?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Come regola in classe, la nota dell’11 luglio 2024 lo dispone, anche a fini didattici, con le eccezioni di PEI, PDP e condizioni personali documentate. Come educazione all’uso, la stessa nota e la circolare del 2025 dicono che il divieto non chiude il lavoro: resta da parlare di tecnologie, cellulari, social e rischi. SMART Schools, su scuole secondarie inglesi, non trova nelle politiche restrittive un benessere migliore né un uso più basso fuori dall’orario. Non è un corso di wellness.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Alle superiori il telefono può restare «per studio»?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No, non come regola generale. La circolare del 16 giugno 2025 dispone il divieto anche nel secondo ciclo, durante l’attività didattica e in orario scolastico, anche a fini didattici. L’autonomia è sulle misure organizzative, non sul lasciare il telefono per studiare. Restano PEI, PDP, necessità personali motivate, e l’uso strettamente funzionale negli indirizzi tecnici di informatica e telecomunicazioni. Pc e tablet, per la didattica programmata, restano.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Confiscare il telefono è opportuno?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Le note non lo prescrivono. Chiedono sanzioni disciplinari nel regolamento e nel patto. Un ritiro temporaneo in orario, restituito in giornata, può stare in quel regolamento: è una scelta di istituto, non «la pratica più comune» misurata. Trattenere per giorni, o usare il telefono come riscatto, non è in quei testi. Su dubbi giuridici, la scuola ha i suoi riferimenti: non si improvvisa in corridoio.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "E i docenti con il telefono in cattedra?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Le note parlano degli studenti, non dello scroll in cattedra. Registro elettronico o una chiamata di servizio non sono, in quei testi, la stessa cosa di un feed aperto. Non è uno studio. È coerenza: gli studenti vedono che cosa fa l’adulto nella stessa ora.",
+              "text": "Poi guardate dove la giornata non coincide con il testo: ricreazione, bagno, cambio dell’ora, supplenza. Le supplenze non sono «il buco classico» misurato. Sono il punto in cui un docente che entra per la prima volta deve trovare la regola già scritta. Nel primo ciclo la nota parla di uso in classe: la ricreazione non è, in quel testo, la stessa frase. Nel secondo ciclo la circolare parla di orario scolastico. PISA, nel volume II, ricorda un limite diverso: un divieto scritto non è, da solo, un divieto applicato.",
               "version": 1
             }
           ]
