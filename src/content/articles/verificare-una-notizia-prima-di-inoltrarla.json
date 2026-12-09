@@ -5,49 +5,65 @@
   "cover": "/images/covers/verificare-una-notizia-prima-di-inoltrarla.png",
   "coverAlt": "Illustrazione a linee: un ragazzo con il dito sul tasto di condivisione di un telefono, accanto una lente d’ingrandimento su un messaggio e un secondo telefono.",
   "publishedAt": "2026-10-30T09:00:00.000+01:00",
-  "authorSlugs": ["matteo-foroni"],
-  "categorySlugs": ["social-media", "genitori-e-scuola"],
+  "updatedAt": "2026-12-09T09:00:00+01:00",
+  "authorSlugs": [
+    "matteo-foroni"
+  ],
+  "categorySlugs": [
+    "social-media",
+    "genitori-e-scuola"
+  ],
   "status": "published",
   "seo": {
     "metaTitle": "Verificare una notizia prima di inoltrarla",
-    "metaDescription": "Lettura laterale, due fonti e niente etichetta fake news: UNESCO, Wineburg e McGrew, Pagella Politica, Facta e il Codice IFCN."
+    "metaDescription": "Prima di inoltrare: frase verificabile, chi c’è dietro, seconda fonte con la stessa data. Senza etichetta fake news."
   },
   "sources": [
     {
-      "title": "UNESCO — Modulo 4, Media and information literacy",
+      "title": "UNESCO — Modulo 4, Media and information literacy (2021)",
       "url": "https://www.unesco.org/mil4teachers/en/module4",
-      "note": "Curriculum 2021. Sconsiglia l’etichetta fake news. Tre capacità: riconoscere, verificare, contrastare senza amplificare."
+      "note": "Curriculum 2021, modulo 4, «In defense of truth-seeking and peace». Sconsiglia l’etichetta fake news: se il contenuto è falso, non è una notizia. Usa misinformation come termine generico e, a un altro livello, distingue disinformation, misinformation e mal-information. Tre capacità: identificare misinformation e contenuto dannoso, smontarli con il fact-checking e, quando serve, contrastarli senza amplificarli ancora, con una segnalazione o un messaggio di contrasto."
     },
     {
-      "title": "EDMO — Guidelines for Effective Media Literacy Initiatives (PDF, ottobre 2024)",
-      "url": "https://edmo.eu/wp-content/uploads/2024/10/EDMO-Guidelines-for-Effective-Media-Literacy-Initiatives.pdf",
-      "note": "Definizione di media literacy ripresa dal Media Literacy Expert Group della Commissione europea: capacità tecniche, cognitive, sociali, civiche e creative."
+      "title": "Vosoughi, Roy e Aral — The spread of true and false news online (2018)",
+      "url": "https://www.science.org/doi/10.1126/science.aap9559",
+      "note": "Science, 359(6380), 1146-1151, 9 marzo 2018. DOI 10.1126/science.aap9559. PMID 29590045. I numeri sono quelli dell’abstract, letto sul record PubMed: il testo completo sulla pagina dell’editore non è stato recuperato. Notizie vere e false verificate su Twitter dal 2006 al 2017. Circa 126.000 storie, twittate da circa 3 milioni di persone per più di 4,5 milioni di volte. Sei organizzazioni di fact-checking indipendenti, accordo tra il 95% e il 98%. La falsità si è diffusa in modo significativamente più lontano, più in fretta, più in profondità e più in larghezza della verità, in tutte le categorie. Effetto più marcato per le notizie politiche false che per terrorismo, disastri naturali, scienza, leggende urbane o informazione finanziaria. I robot acceleravano vero e falso allo stesso ritmo; gli autori ne ricavano che la differenza stava nelle persone. Non è WhatsApp e non è un campione italiano."
     },
     {
-      "title": "Wineburg e McGrew — Lateral Reading and the Nature of Expertise (PDF)",
+      "title": "Wineburg e McGrew — Lateral Reading and the Nature of Expertise",
       "url": "https://stacks.stanford.edu/file/druid:yk133ht8603/Wineburg%20McGrew_Lateral%20Reading%20and%20the%20Nature%20of%20Expertise.pdf",
-      "note": "10 storici, 10 fact-checker, 25 studenti di Stanford. Lettura laterale, orientamento e click restraint. Non è un campione di adolescenti italiani."
+      "note": "Manoscritto del 28 luglio 2018, indicato dagli autori come in press su Teachers College Record. PDF dello Stanford Digital Repository. 10 storici con dottorato, 10 fact-checker professionisti, 25 studenti undergraduate di Stanford. Sessioni sul web vivo, pensiero ad alta voce, temi come bullismo, salario minimo e tenure. Lettura verticale: restare nel sito. Lettura laterale: dopo uno sguardo, uscire e aprire schede. Orientamento (taking bearings) e click restraint: leggere titoli e frammenti prima del primo click. Nel compito sul caso Vergara, una fact-checker salta i primi tre risultati legati a Students Matter, oltre a vergaratrial.com e a un sito che non riconosce, e apre articoli di tre testate e Wikipedia dopo quasi 20 secondi sui frammenti. I fact-checker arrivavano a conclusioni più giustificate in una frazione del tempo. Non è un campione di adolescenti italiani."
     },
     {
       "title": "Pagella Politica — Progetto e metodo",
       "url": "https://pagellapolitica.it/progetto",
-      "note": "Online dal 3 ottobre 2012. Firmataria IFCN dal 2017. Almeno due fonti, fonti primarie, due cicli di revisione, pagina delle correzioni."
+      "note": "Online dal 3 ottobre 2012. Firmataria del Codice dei principi dell’IFCN dal 2017. Sceglie dichiarazioni basate su fatti o numeri verificabili, cita la frase come è stata detta e lascia il link. Almeno due fonti, preferibilmente di più, tranne quando ne esiste una sola pertinente. Fonti primarie; se usa una fonte secondaria, spiega perché. Se i dati vengono aggiornati dopo, non riscrive l’analisi: vale ciò che era disponibile al momento della dichiarazione. Prima della pubblicazione, due cicli di revisione da parte di due fact-checker, oltre all’autore. Correzioni in una pagina dedicata."
     },
     {
       "title": "Facta — Chi siamo",
       "url": "https://www.facta.news/chi-siamo",
-      "note": "Progetto del 2020 sulla disinformazione non politica. IFCN da marzo 2021. Segnalazioni su WhatsApp al 342 1829843 e all’email segnalazioni@facta.news."
+      "note": "Progetto indipendente sulla disinformazione, nato nel 2020. Parte di TFCF SRL, la stessa società che opera Pagella Politica. Firmataria del Codice IFCN da marzo 2021. Tra i fondatori dell’European Fact-Checking Standards Network e firmataria del suo codice dal 2023. Gran parte del lavoro parte dalle segnalazioni. WhatsApp 342 1829843, email segnalazioni@facta.news, oltre ai canali social."
     },
     {
       "title": "IFCN — The commitments of the Code of Principles",
-      "url": "https://ifcncodeofprinciples.poynter.org/know-more/the-commitments-of-the-code-of-principles",
-      "note": "Stesso standard per ogni verifica, fonti replicabili, trasparenza dei finanziamenti, correzioni. Un badge non elencato tra i firmatari non fa di un sito un firmatario."
+      "url": "https://ifcncodeofprinciples.poynter.org/the-commitments",
+      "note": "Stesso standard per ogni verifica, qualunque sia chi ha detto la frase. Fonti abbastanza dettagliate da poter rifare il percorso, fonti primarie quando ci sono, più di una fonte salvo il caso in cui ne esista una sola pertinente. Trasparenza dei finanziamenti: se arrivano da altre organizzazioni, chi finanzia non deve influire sulle conclusioni. Politica di correzioni visibile. Lo status non si dà a un’organizzazione il cui lavoro editoriale è controllato da uno Stato, da un partito o da un politico. Il badge in homepage non basta: se l’organizzazione non è nell’elenco dei firmatari, non è firmataria."
+    },
+    {
+      "title": "Pennycook, Epstein, Mosleh, Arechar, Eckles e Rand — Shifting attention to accuracy can reduce misinformation online (2021)",
+      "url": "https://www.nature.com/articles/s41586-021-03344-2",
+      "note": "Nature, 17 marzo 2021. DOI 10.1038/s41586-021-03344-2. I numeri sono letti sul PDF degli autori, intestato come pubblicato su Nature in quella data. Studio 1: 1.015 americani su Mechanical Turk, 36 titoli di cui metà del tutto falsi e metà veri, metà favorevoli ai Democratici e metà ai Repubblicani. Nel giudizio di accuratezza, i veri superano i falsi di 55,9 punti percentuali (F(1,36172)=375,05, p<0,0001). Nella condivisione, l’allineamento politico pesa 19,3 punti percentuali e il vero o falso 5,9 (F(1,36172)=19,73, p<0,0001). Titoli falsi ma politicamente affini: il 37,4% li condividerebbe, il 18,2% li giudica accurati. Studi 3 e 4, ancora su Mechanical Turk (N=727 e N=780): chiedere di valutare l’accuratezza di un solo titolo non politico si accompagna a una minore intenzione di condividere i falsi (studio 4, b=−0,058, F(1,18673)=11,99, p=0,0005) e non a una minore intenzione di condividere i veri (studio 4, b=0,007, p=0,63). Sul campo, utenti di Twitter con abitudini di condivisione già di bassa qualità: il discernment (differenza, per utente e al giorno, fra link mainstream e link a siti falsi o iperpartigiani) è riportato 2,8 volte più alto dopo il messaggio (b=0,059, t(5371)=3,27, pFRI=0,003). Prima del messaggio, il 46,6% dei siti di notizie condivisi da quegli utenti pubblicava contenuto falso o fuorviante (0,9% fake news, 45,7% iperpartigiani): è il loro mix, non una quota di tutto Twitter. Non è una chat italiana."
+    },
+    {
+      "title": "Reuters Institute — Digital News Report 2025",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2025-06/Digital_News-Report_2025.pdf",
+      "note": "YouGov, questionario online da metà gennaio a fine febbraio 2025, 48 mercati, campioni con quote nazionali, in genere circa 2.000 persone per mercato. Sezione 2.1, Rasmus Kleis Nielsen. Più della metà del pubblico sui mercati coperti dice di essere preoccupata di che cosa sia vero e che cosa sia falso nelle notizie online; anche in Danimarca, Germania e Paesi Bassi la quota supera il 40%. Domanda a risposta multipla su dove si andrebbe di solito a controllare qualcosa di importante sospettato falso, fuorviante o fake. Base 97.055, tutti i mercati, non una stima solo italiana. Una fonte di notizie di cui ci si fida 38%; fonte ufficiale, per esempio un sito di governo, 35%; motore di ricerca 33%; sito di fact-checking 25%; una persona conosciuta e di cui ci si fida 19%; commenti di altri utenti 18%; Wikipedia 17%; social o rete video 14%; chatbot 9%; non so 13%. Dati dichiarati: il rapporto scrive che non coincidono sempre con il comportamento e che si tende a sopravvalutare quanto si controlla. Il rapporto non tratta come significative le differenze di 2 punti percentuali o meno."
     }
   ],
   "faq": [
     {
       "question": "Se lo ha scritto un amico, devo verificarlo lo stesso?",
-      "answer": "Sì, se stai per inoltrarlo. Un amico può avere visto la stessa schermata che hai visto tu, senza una seconda fonte. Pagella Politica, nel metodo pubblicato sul sito, usa almeno due fonti, tranne quando ne esiste una sola pertinente, e preferisce le fonti primarie. Il fatto che il messaggio arrivi da una persona che conosci dice chi te l’ha mandato. Non dice se l’affermazione regge."
+      "answer": "Sì, se stai per inoltrarlo. Un amico può avere visto la stessa schermata che hai visto tu, senza una seconda fonte. Pagella Politica, nel metodo pubblicato sul sito, usa almeno due fonti, tranne quando ne esiste una sola pertinente, e preferisce le fonti primarie. Nel Digital News Report 2025, sui 48 mercati e non solo in Italia, il 19% dice che per controllare andrebbe da una persona che conosce e di cui si fida: è una risposta dichiarata, non una verifica. Il fatto che il messaggio arrivi da una persona che conosci dice chi te l’ha mandato. Non dice se l’affermazione regge."
     },
     {
       "question": "Aprire il sito e leggere la pagina «Chi siamo» basta?",
@@ -60,6 +76,14 @@
     {
       "question": "Il badge di un fact-checker sulla home garantisce il sito?",
       "answer": "No. Il Codice IFCN dice che un’organizzazione con il badge, se non è nell’elenco dei firmatari, non è firmataria. L’elenco sta sul sito dell’IFCN. Pagella Politica è firmataria dal 2017, Facta da marzo 2021: sono due progetti della stessa società, con metodi pubblici. Il badge da solo, su un sito che non conosci, non chiude la verifica."
+    },
+    {
+      "question": "Inoltrare la smentita insieme allo screenshot avvisa il gruppo?",
+      "answer": "Non da solo. Il modulo 4 UNESCO, del 2021, mette tra le capacità della literacy il contrastare il contenuto falso senza amplificarlo ancora. Una smentita incollata sotto lo screenshot, mandata al gruppo, fa viaggiare anche lo screenshot. Se il gruppo non lo aveva, glielo hai appena consegnato. Si può rispondere a chi l’ha mandato, o mandare il controllo senza l’immagine originale."
+    },
+    {
+      "question": "Le notizie false si diffondono sempre più di quelle vere?",
+      "answer": "Non è una legge, e non è una chat di oggi. Nell’abstract di Vosoughi, Roy e Aral su Science, 9 marzo 2018, la falsità su Twitter dal 2006 al 2017 si è diffusa in modo significativamente più lontano, più in fretta, più in profondità e più in larghezza della verità, in tutte le categorie misurate. Circa 126.000 storie, circa 3 milioni di persone, più di 4,5 milioni di tweet. Sei fact-checker, con un accordo tra il 95% e il 98%. I robot acceleravano vero e falso allo stesso ritmo. Non è WhatsApp, non è l’Italia, e non dice che una persona inoltra perché vuole il falso."
     }
   ],
   "content": {
@@ -117,7 +141,19 @@
           "children": [
             {
               "type": "text",
-              "text": "Lo stesso modulo assegna alla literacy tre capacità: riconoscere il contenuto falso o dannoso, smontarlo con il fact-checking, e, quando serve, contrastarlo senza amplificarlo ancora. La terza è quella che in una chat si dimentica. Una smentita incollata sotto lo screenshot, inoltrata al gruppo, fa viaggiare anche lo screenshot. Prima di rispondere a tutti, la domanda è se il gruppo aveva già quel contenuto.",
+              "text": "Lo stesso modulo assegna alla literacy tre capacità: identificare il contenuto falso o dannoso, smontarlo con il fact-checking e, quando serve, contrastarlo senza amplificarlo ancora. La terza è quella che in una chat si dimentica. Una smentita incollata sotto lo screenshot, inoltrata al gruppo, fa viaggiare anche lo screenshot. Prima di rispondere a tutti, la domanda è se il gruppo aveva già quel contenuto.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Su Twitter la falsità ha viaggiato più della verità",
               "version": 1
             }
           ]
@@ -128,7 +164,29 @@
           "children": [
             {
               "type": "text",
-              "text": "L’EDMO, nelle linee guida per iniziative di media literacy dell’ottobre 2024, riprende la definizione del gruppo di esperti della Commissione europea. Media literacy è un’espressione ombrello: capacità tecniche, cognitive, sociali, civiche e creative che permettono di accedere ai media, capirli in modo critico e interagire. L’EDMO scrive che una literacy migliore è verosimile che aumenti la resistenza a misinformazione e disinformazione. È una frase di indirizzo, non una percentuale misurata su una classe.",
+              "text": "Soroush Vosoughi, Deb Roy e Sinan Aral, su Science del 9 marzo 2018, hanno misurato la diffusione delle notizie vere e false già verificate su Twitter dal 2006 al 2017. Nell’abstract si parla di circa 126.000 storie, twittate da circa 3 milioni di persone per più di 4,5 milioni di volte. Vero e falso vengono da sei organizzazioni di fact-checking indipendenti, con un accordo tra il 95% e il 98%.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "In quell’insieme la falsità si è diffusa in modo significativamente più lontano, più in fretta, più in profondità e più in larghezza della verità, in tutte le categorie. L’effetto, scrivono, era più marcato per le notizie politiche false che per le notizie false su terrorismo, disastri naturali, scienza, leggende urbane o informazione finanziaria. I robot acceleravano il vero e il falso allo stesso ritmo. Gli autori ne ricavano che la differenza stava nelle persone, non nei robot. È la loro lettura di quei dati, non una misura di voglia di falso.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Non è WhatsApp e non è una classe italiana. È un archivio di cascate su Twitter, dal 2006 al 2017. Quello che serve prima del tasto è più stretto: inoltrare, in quei dati, non era un gesto neutro. Se la frase era falsa, ha viaggiato più della verità.",
               "version": 1
             }
           ]
@@ -151,7 +209,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sam Wineburg e Sarah McGrew hanno confrontato come tre gruppi valutano informazioni online, in uno studio poi uscito su Teachers College Record. Il campione è piccolo e specifico: 10 storici con dottorato, 10 fact-checker professionisti, 25 studenti universitari di Stanford. In sessioni sul web vivo hanno ragionato ad alta voce su temi come salario minimo, bullismo e tenure degli insegnanti. Non è un campione di adolescenti italiani. È un confronto tra chi fa quel mestiere e chi, pur essendo studente in un’università molto tecnica, valuta i siti in un altro modo.",
+              "text": "Sam Wineburg e Sarah McGrew hanno confrontato come tre gruppi valutano informazioni online. Il manoscritto è datato 28 luglio 2018 e gli autori lo indicano in corso di stampa su Teachers College Record. Il campione è piccolo e specifico: 10 storici con dottorato, 10 fact-checker professionisti, 25 studenti universitari di Stanford. In sessioni sul web vivo hanno ragionato ad alta voce su temi come salario minimo, bullismo e tenure degli insegnanti. Non è un campione di adolescenti italiani. È un confronto tra chi fa quel mestiere e chi, pur essendo studente in un’università molto selettiva, valuta i siti in un altro modo.",
               "version": 1
             }
           ]
@@ -162,7 +220,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Storici e studenti, nello studio, restavano spesso dentro il sito. Logo, impaginazione, dominio: tratti facili da costruire. I fact-checker, dopo uno sguardo, uscivano e aprivano schede nuove per giudicare chi c’è dietro. Gli autori la chiamano lettura laterale. Nello stesso lavoro descrivono altre due mosse. Prendere un orientamento: capire in che zona del web sei finito, prima di leggere tutto. Click restraint: sulla pagina dei risultati, leggere titoli e frammenti prima di aprire il primo link. In un compito, una fact-checker ha saltato i primi risultati legati a una parte in causa e ha aperto articoli di tre testate e Wikipedia, dopo aver guardato i frammenti.",
+              "text": "Storici e studenti, nello studio, restavano spesso dentro il sito. Gli autori la chiamano lettura verticale. Logo, impaginazione, dominio: tratti facili da costruire. I fact-checker, dopo uno sguardo, uscivano e aprivano schede nuove per giudicare chi c’è dietro. È la lettura laterale. Nello stesso lavoro descrivono altre due mosse. Prendere un orientamento: capire in che zona del web sei finito, prima di leggere tutto. Click restraint: sulla pagina dei risultati, leggere titoli e frammenti prima di aprire il primo link. In un compito sul caso Vergara, una fact-checker ha saltato i primi risultati affiliati a Students Matter, una delle parti, e ha aperto articoli di tre testate e Wikipedia, dopo aver guardato i frammenti.",
               "version": 1
             }
           ]
@@ -196,7 +254,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Pagella Politica, online dal 3 ottobre 2012, pubblica il metodo. Dal 2017 è firmataria del Codice dei principi dell’International Fact-Checking Network. Seleziona dichiarazioni politiche verificabili, citando la frase come è stata detta e lasciando il link. Usa almeno due fonti, preferibilmente di più, tranne quando ne esiste una sola pertinente. Preferisce fonti primarie. Se usa una fonte secondaria, spiega perché. Prima della pubblicazione, due cicli di revisione da due fact-checker diversi, oltre all’autore. Chiunque può replicare. Le correzioni stanno in una pagina dedicata.",
+              "text": "Pagella Politica, online dal 3 ottobre 2012, pubblica il metodo. Dal 2017 è firmataria del Codice dei principi dell’International Fact-Checking Network. Sceglie dichiarazioni che si basano su fatti o numeri verificabili, cita la frase come è stata detta e lascia il link. Usa almeno due fonti, preferibilmente di più, tranne quando ne esiste una sola pertinente. Preferisce fonti primarie. Se usa una fonte secondaria, spiega perché. Prima della pubblicazione, due cicli di revisione da parte di due fact-checker, oltre all’autore. Chiunque può replicare. Le correzioni stanno in una pagina dedicata.",
               "version": 1
             }
           ]
@@ -218,7 +276,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Facta, lanciata nell’aprile 2020 dalla stessa società per la disinformazione non politica, è firmataria IFCN da marzo 2021 e del codice dell’European Fact-Checking Standards Network dal 2023. Gran parte del lavoro, scrive, parte dalle segnalazioni. C’è un numero WhatsApp, 342 1829843, oltre a email e canali social. Non è un dovere dello studente segnalare. È la prova che anche una redazione non vede tutto da sola: qualcuno manda il contenuto, e qualcun altro apre le fonti.",
+              "text": "Facta è nata nel 2020. È parte della stessa società che opera Pagella Politica, e si occupa di disinformazione. È firmataria dell’IFCN da marzo 2021, è tra i fondatori dell’European Fact-Checking Standards Network ed è firmataria del codice di quella rete dal 2023. Gran parte del lavoro, scrive, parte dalle segnalazioni. C’è un numero WhatsApp, 342 1829843, oltre a email e canali social. Non è un dovere dello studente segnalare. È la prova che anche una redazione non vede tutto da sola: qualcuno manda il contenuto, e qualcun altro apre le fonti.",
               "version": 1
             }
           ]
@@ -229,7 +287,69 @@
           "children": [
             {
               "type": "text",
-              "text": "Il Codice IFCN, sulla pagina degli impegni, chiede lo stesso standard qualunque sia chi ha detto la frase. Chiede fonti abbastanza dettagliate perché il lettore possa rifare il percorso, fonti primarie quando ci sono, e più di una fonte salvo il caso in cui ne esista una sola pertinente. Chiede trasparenza sui finanziamenti, e che chi finanzia non decida le conclusioni. Chiede una politica di correzioni visibile. Lo status di firmatario non si dà a un’organizzazione il cui lavoro editoriale è controllato da uno Stato, da un partito o da un politico. E il badge in homepage non basta: se l’organizzazione non è nell’elenco dei firmatari, non è firmataria.",
+              "text": "Il Codice IFCN, sulla pagina degli impegni, chiede lo stesso standard qualunque sia chi ha detto la frase. Chiede fonti abbastanza dettagliate perché il lettore possa rifare il percorso, fonti primarie quando ci sono, e più di una fonte salvo il caso in cui ne esista una sola pertinente. Chiede trasparenza sui finanziamenti e che, se arrivano da altre organizzazioni, chi finanzia non influisca sulle conclusioni. Chiede una politica di correzioni visibile. Lo status di firmatario non si dà a un’organizzazione il cui lavoro editoriale è controllato da uno Stato, da un partito o da un politico. E il badge in homepage non basta: se l’organizzazione non è nell’elenco dei firmatari, non è firmataria.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Dove si dice di andare a controllare",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il Digital News Report 2025 del Reuters Institute, ricerca YouGov online da metà gennaio a fine febbraio 2025 su 48 mercati, chiede che cosa farebbe una persona se decidesse di controllare qualcosa di importante nelle notizie online che sospetta falso o fuorviante. È una domanda a risposta multipla, su ciò che le persone dichiarano, non un conteggio dei click. Il rapporto avverte che si tende a sopravvalutare quanto, e quanto a fondo, si controlla. La base di quella domanda è 97.055 risposte, sull’insieme dei mercati, non una stima solo italiana.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Più della metà del pubblico, sui mercati coperti, dice di essere preoccupata di che cosa sia vero e che cosa sia falso nelle notizie online. Anche in Danimarca, Germania e Paesi Bassi la quota preoccupata supera il 40%. Fra i posti nominati per un controllo: una fonte di notizie di cui ci si fida, 38%; una fonte ufficiale, per esempio un sito di un governo, 35%; un motore di ricerca, 33%; un sito di fact-checking, 25%; una persona che si conosce e di cui ci si fida, 19%; un chatbot, 9%. Il 13% risponde di non saperlo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Una persona che si conosce, in quel 19%, non è una seconda fonte: può avere visto lo stesso screenshot. Un chatbot, nel 9%, non è una fonte primaria, e non diventa una seconda fonte se ripete la frase. Nel pezzo su ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/compiti-e-ai-senza-delegare-il-pensiero",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "compiti e AI",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " il punto è lo stesso: non delegare il controllo. La seconda fonte, nel metodo di Pagella Politica, è un’altra origine del dato, preferibilmente primaria, non la stessa frase incollata altrove e non una risposta generata.",
               "version": 1
             }
           ]
@@ -252,7 +372,24 @@
           "children": [
             {
               "type": "text",
-              "text": "In classe non serve un caso famoso. Serve un messaggio che qualcuno ha davvero ricevuto, con la data visibile e senza mettere in mezzo una persona. Tre domande, nello stesso ordine.",
+              "text": "In classe non serve un caso famoso. Serve un messaggio che qualcuno ha davvero ricevuto, con la data visibile e senza mettere in mezzo una persona. Spesso non arriva da un sito: arriva nella ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "chat di classe",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Le regole di quel gruppo sono un altro discorso. Qui contano tre domande, nello stesso ordine.",
               "version": 1
             }
           ]
@@ -304,7 +441,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Se una delle tre resta senza risposta, il messaggio non si inoltra «nel dubbio». Il dubbio è proprio la ragione per fermarsi. Inoltrare per avvertire gli altri è ancora un inoltro: lo screenshot viaggia un’altra volta.",
+              "text": "Se il messaggio è un post con un codice sconto o un «link in bio», non è un dato da confrontare con una legge: è pubblicità. Ne parliamo nel pezzo su ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/black-friday-influencer-pubblicita-ragazzi",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Black Friday e influencer",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Se una delle tre domande resta senza risposta, il messaggio non si inoltra «nel dubbio». Il dubbio è proprio la ragione per fermarsi. Inoltrare per avvertire gli altri è ancora un inoltro: lo screenshot viaggia un’altra volta.",
               "version": 1
             }
           ]
@@ -316,6 +470,28 @@
             {
               "type": "text",
               "text": "A casa, la stessa sequenza sta in un minuto, prima di passare il messaggio a un altro gruppo. Non è un interrogatorio a chi l’ha mandato. Si può rispondere «lo guardo e ti dico». Quella frase tiene il rapporto e toglie la fretta.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "C’è uno studio, su adulti americani e poi su Twitter, che misura una pausa dello stesso tipo. Pennycook, Epstein, Mosleh, Arechar, Eckles e Rand, in un paper pubblicato su Nature il 17 marzo 2021, hanno separato il giudizio di accuratezza dall’intenzione di condividere. Nello studio 1, 1.015 persone reclutate su Mechanical Turk vedevano 36 titoli presi dai social, metà del tutto falsi e metà veri. Quando dovevano giudicare, i titoli veri erano valutati accurati 55,9 punti percentuali più spesso dei falsi. Quando dovevano dire se li avrebbero condivisi, l’allineamento politico pesava 19,3 punti percentuali e il fatto che il titolo fosse vero o falso solo 5,9 punti percentuali. Sui titoli falsi ma politicamente affini, il 37,4% diceva di volerli condividere e il 18,2% li giudicava accurati.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "In due esperimenti successivi, su altri adulti americani reclutati su Mechanical Turk, chiedere all’inizio di valutare l’accuratezza di un solo titolo non politico si accompagnava a una minore intenzione di condividere i titoli falsi, e non a una minore intenzione di condividere quelli veri. Sul campo, fra utenti di Twitter già inclini a condividere fonti di bassa qualità, il paper scrive che la differenza — per utente e al giorno, fra link a testate mainstream e link a siti falsi o iperpartigiani — era 2,8 volte più alta dopo un messaggio che chiedeva di valutare l’accuratezza di un titolo. Non è una chat italiana. È un risultato su quei campioni: la domanda «è accurato?» sta prima del tasto, non dopo.",
               "version": 1
             }
           ]
@@ -395,111 +571,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La prossima volta che un messaggio ti chiede di passarlo avanti, non aprirlo solo dentro la chat. Apri una scheda. Cerca chi ha pubblicato la frase, non la frase da sola. Se trovi una fonte primaria — un testo di legge, un dato di un istituto, un comunicato — confronta il numero e la data con lo screenshot. Se non la trovi, non inoltrare. Puoi dire che non sei riuscito a verificarla. È una risposta completa.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se lo ha scritto un amico, devo verificarlo lo stesso?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Sì, se stai per inoltrarlo. Un amico può avere visto la stessa schermata che hai visto tu, senza una seconda fonte. Pagella Politica, nel metodo pubblicato sul sito, usa almeno due fonti, tranne quando ne esiste una sola pertinente, e preferisce le fonti primarie. Il fatto che il messaggio arrivi da una persona che conosci dice chi te l’ha mandato. Non dice se l’affermazione regge.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Aprire il sito e leggere la pagina «Chi siamo» basta?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. Wineburg e McGrew, nello studio con 10 fact-checker, 10 storici e 25 studenti universitari di Stanford, chiamano lettura verticale il restare dentro il sito. Loghi e nomi di dominio si possono costruire. La lettura laterale è un’altra mossa: dopo uno sguardo, esci e apri schede nuove per capire chi c’è dietro. La pagina «Chi siamo» è una di quelle schede, non l’unica.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un’opinione si verifica come un numero?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. Pagella Politica sceglie dichiarazioni che si basano su fatti o numeri verificabili, e cita la frase come è stata detta, con il link. «Questa legge è ingiusta» è un giudizio. «Questa legge vale dal 1° marzo» è un’affermazione che si può controllare su una fonte primaria. Se non è controllabile, non si inoltra come se fosse un fatto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il badge di un fact-checker sulla home garantisce il sito?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. Il Codice IFCN dice che un’organizzazione con il badge, se non è nell’elenco dei firmatari, non è firmataria. L’elenco sta sul sito dell’IFCN. Pagella Politica è firmataria dal 2017, Facta da marzo 2021: sono due progetti della stessa società, con metodi pubblici. Il badge da solo, su un sito che non conosci, non chiude la verifica.",
+              "text": "La prossima volta che un messaggio ti chiede di passarlo avanti, non aprirlo solo dentro la chat. Apri una scheda. Cerca chi ha pubblicato la frase, non la frase da sola. Se trovi una fonte primaria — un testo di legge, un dato di un istituto, un comunicato — confronta il numero e la data con lo screenshot. Se non la trovi, non inoltrare. Un chatbot che risponde «sembra vero» non chiude il controllo. Puoi dire che non sei riuscito a verificarla. È una risposta completa.",
               "version": 1
             }
           ]
@@ -511,5 +583,5 @@
       "version": 1
     }
   },
-  "readingTime": 8
+  "readingTime": 10
 }
