@@ -1,84 +1,88 @@
 {
   "slug": "controllo-prime-relazioni-adolescenti",
   "title": "25 novembre: il controllo nelle prime relazioni tra adolescenti",
-  "excerpt": "Mercoledì 25 novembre 2026 è la Giornata internazionale per l’eliminazione della violenza contro le donne. Posizione, password e «fammi vedere il telefono»: come distinguere fiducia e controllo, e a chi rivolgersi.",
+  "excerpt": "Posizione, password e «fammi vedere il telefono»: come distinguere fiducia e controllo, che cosa misurano le indagini, e a chi rivolgersi.",
   "cover": "/images/covers/controllo-prime-relazioni-adolescenti.png",
   "coverAlt": "Illustrazione a linee: due adolescenti camminano vicini, lei guarda il telefono; tra loro un piccolo cuore e un lucchetto aperto.",
   "publishedAt": "2026-11-25T09:00:00.000+01:00",
+  "updatedAt": "2026-12-14T09:00:00+01:00",
   "authorSlugs": ["matteo-foroni"],
   "categorySlugs": ["sicurezza-online", "genitori-e-scuola"],
   "status": "published",
   "seo": {
     "metaTitle": "Controllo e fiducia nelle prime relazioni",
-    "metaDescription": "Posizione condivisa, password e telefono controllato: che cosa dicono Istat e Save the Children, come parlarne e i numeri 1522 e 19696.",
+    "metaDescription": "Posizione, password e telefono in una prima relazione. I numeri di Istat e Save the Children, e quando servono 1522 e 19696.",
     "noIndex": false
   },
   "sources": [
     {
-      "title": "Nazioni Unite — Giornata internazionale per l’eliminazione della violenza contro le donne",
-      "url": "https://www.un.org/en/observances/ending-violence-against-women-day/background",
-      "note": "Il 7 febbraio 2000 l’Assemblea generale adotta la risoluzione 54/134 e designa il 25 novembre."
-    },
-    {
       "title": "Istat — Stereotipi di genere e immagine sociale della violenza, ragazzi e ragazze, 2023 (testo integrale)",
       "url": "https://www.istat.it/wp-content/uploads/2025/07/Stereotipi-di-genere-1.pdf",
-      "note": "Modulo nell’indagine Bambini e ragazzi: 39.214 risposte di residenti in Italia di 11-19 anni, 1° ottobre–20 dicembre 2023. Gelosia, controllo del cellulare e accettabilità dello schiaffo sono riferiti ai 14-19enni."
+      "note": "Modulo nell’indagine Bambini e ragazzi: 39.214 risposte di residenti in Italia di 11-19 anni, 1° ottobre–20 dicembre 2023. Gelosia (29,1%), controllo del cellulare (36%, 43,7% ragazzi, 27,7% ragazze) e accettabilità dello schiaffo (11,1% e 7,3%) sono nel testo sui 14-19enni."
     },
     {
       "title": "Istat — La violenza contro le donne dentro e fuori la famiglia, primi risultati 2025 (PDF)",
       "url": "https://www.istat.it/wp-content/uploads/2025/11/La-violenza-contro-le-donne-dentro-e-fuori-la-famiglia_Anno-2025.pdf",
-      "note": "Stime preliminari. Circa 17.500 cittadine italiane di 16-75 anni, interviste telefoniche marzo–agosto 2025. Il 37,6% delle 16-24enni è nella tavola dei cinque anni precedenti l’intervista, fascia di confronto 16-70."
+      "note": "Primi risultati del 21 novembre 2025, stime preliminari. Circa 17.500 cittadine italiane di 16-75 anni, interviste telefoniche marzo–agosto 2025; la parte sulle donne straniere era ancora in corso. Il 37,6%, il 28,4%, il 17,7%, il 30,8%, il 17,2% e il 18,8% sono nel prospetto dei cinque anni, fascia 16-24, donne di 16-70 anni."
     },
     {
-      "title": "Save the Children — Stavo solo scherzando (dossier, febbraio 2026)",
-      "url": "https://s3-www.savethechildren.it/public/allegati/stavo-solo-scherzando.pdf",
-      "note": "Indagine Ipsos: 1.000 residenti in Italia di 14-18 anni, CAWI, 23 settembre–2 ottobre 2025, rappresentativi per genere, età e area. Livello di rappresentatività del campione del 95%, errore di campionamento tra ±0,6% e ±3,1%. Le quote sul controllo citate nel pezzo sono sul campione intero."
-    },
-    {
-      "title": "Løkkeberg, Ihlebæk, Brottveit, Del Busso — Trauma, Violence, & Abuse (2023)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11155222/",
-      "note": "Scoping review, 18 studi empirici, adolescenti di 18 anni o meno. DOI 10.1177/15248380231201816. Descrive il controllo digitale nella relazione. Non è una percentuale italiana."
-    },
-    {
-      "title": "1522 — Che cos’è il numero",
-      "url": "https://www.1522.eu/cose-1522/",
-      "note": "Gratuito, 24 ore su 24, anonimato, violenza di genere e stalking, orientamento ai centri antiviolenza."
+      "title": "Save the Children Italia — Stavo solo scherzando (dossier, febbraio 2026)",
+      "url": "https://www.savethechildren.it/cosa-facciamo/pubblicazioni/stavo-solo-scherzando",
+      "note": "Dossier di febbraio 2026, ISBN 979-12-985796-2-0. Ipsos, 1000 residenti in Italia di 14-18 anni, CAWI dal 23 settembre al 2 ottobre 2025, rappresentatività 95%, errore di campionamento tra +/- 0,6% e +/- 3,1%. Le quote del capitolo 3 citate nel pezzo sono sul campione intervistato. Il riquadro 2023-2025 ricalcola solo chi ha o ha avuto una relazione, esclusi i «non sa»."
     },
     {
       "title": "Dipartimento per le pari opportunità — 1522",
       "url": "https://www.pariopportunita.gov.it/it/numeri-utili/1522-numero-antiviolenza-e-antistalking/",
-      "note": "Vittime di violenza e stalking. Si può chiamare anche solo per un consiglio, chattare su www.1522.eu o usare l’app."
+      "note": "Servizio pubblico, gratuito, 24 ore su 24, operatrici specializzate, violenza e stalking. Si può chiamare anche solo per un consiglio, chattare su www.1522.eu o usare l’app. Accoglienza in italiano, inglese, francese, spagnolo, arabo, tedesco e, su appuntamento, nelle varietà elencate in pagina."
     },
     {
-      "title": "Telefono Azzurro — ragazzi 13-18 anni",
+      "title": "Telefono Azzurro — Ragazzi 13-18 anni",
       "url": "https://azzurro.it/ragazzi-13-18/",
-      "note": "19696, gratuito, 24 ore su 24, da fisso e mobile, anche in chat."
+      "note": "19696 e 1.96.96, chat, gratuiti, 24 ore su 24, tutti i giorni, rete fissa e mobile. Nella sezione sulla teen dating violence: tre volti (fisico, psicologico, sessuale) e, se c’è pericolo immediato, 114 Emergenza Infanzia."
     },
     {
-      "title": "Polizia postale — Segnala online",
-      "url": "https://www.commissariatodips.it/segnalazioni/segnala-online/index.html",
-      "note": "Il modulo non è una denuncia e non sostituisce il pronto intervento. Per un contatto urgente: 112 o 113."
+      "title": "Polizia postale — Consigli per un uso più sicuro dei social",
+      "url": "https://www.commissariatodips.it/approfondimenti/social-network/consigli/index.html",
+      "note": "Pagina del Commissariato di PS online. Password alfanumerica, da custodire evitando di divulgarla o condividerla. «Evita di condividere la tua posizione in tempo reale»: il motivo scritto in pagina è il rischio che qualcuno approfitti dell’assenza per entrare in casa. Indicazioni generali sui social, non un’indagine sulle coppie."
+    },
+    {
+      "title": "Garante per la protezione dei dati personali — Intervento di Guido Scorza, 7 dicembre 2023",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9960539",
+      "note": "Gazzetta del Sud, 7 dicembre 2023. Prove d’amore digitali tra adolescenti: password dei social e posizione in tempo reale. Scorza le descrive come limitazione della libertà. Nessuna percentuale."
+    },
+    {
+      "title": "CDC — Teen dating violence",
+      "url": "https://www.cdc.gov/intimate-partner-violence/about/about-teen-dating-violence.html",
+      "note": "Pagina datata Jan. 14, 2025. Dating violence in person, online, or through technology. Youth Risk Behavior Survey 2021, U.S. high school students con un dating nei 12 mesi precedenti: «About 1 in 12» violenza fisica, «About 1 in 10» violenza sessuale. Associazione «are more likely to» per gli esiti. Non è un campione italiano."
     }
   ],
   "faq": [
     {
       "question": "Condividere la posizione è sempre un controllo?",
-      "answer": "Una posizione accesa per il rientro, decisa da te e spegnibile, è una scelta. È controllo quando serve a verificare con chi sei, o quando un no fa litigare. Nell’indagine Ipsos per Save the Children (1.000 adolescenti di 14-18 anni in Italia, 23 settembre–2 ottobre 2025) il 32% del campione dice di essere stato geolocalizzato almeno una volta dalla persona con cui ha o ha avuto una relazione. Il 42% riferisce una videochiamata per mostrare dove era e con chi."
+      "answer": "Una posizione accesa per il rientro, decisa da te e spegnibile, è una scelta. È controllo quando serve a verificare con chi sei, o quando un no fa litigare. Nel dossier Save the Children di febbraio 2026, sulle 1000 interviste a persone di 14-18 anni in Italia dal 23 settembre al 2 ottobre 2025, al 32% del campione è capitato almeno una volta di essere geolocalizzato dalla persona con cui ha o ha avuto una relazione, o che venissero usate app per controllare la posizione (28% le ragazze, 36% i ragazzi). Al 42% è capitata la richiesta di videochiamate per verificare dove si trovava e con chi (39% le ragazze, 45% i ragazzi). Sono racconti di almeno un episodio sul campione intero."
     },
     {
       "question": "Se mi chiedono la password, che cosa posso rispondere?",
-      "answer": "La password non si condivide: il telefono resta tuo, un dubbio si dice a parole. Nell’indagine Istat del 2023 il 36% dei 14-19enni considera accettabile, sempre o in certe circostanze, che un ragazzo controlli abitualmente il cellulare o i social della propria ragazza (43,7% dei ragazzi, 27,7% delle ragazze). Base: indagine Bambini e ragazzi, 39.214 risposte di 11-19enni dal 1° ottobre al 20 dicembre 2023; le domande sulla coppia sono dei 14-19enni. È un’opinione misurata, non una regola."
+      "answer": "Puoi dire: «La password non la condivido. Il telefono resta mio.» La Polizia postale scrive di custodirla «evitando di divulgarla o condividerla con altri utenti». Guido Scorza, componente del Garante, il 7 dicembre 2023 descrive la richiesta della password dei social tra adolescenti come una prova d’amore digitale che non prova l’amore. Nell’indagine Istat del 2023 risponde positivamente il 36% dei giovani alla domanda se sia accettabile, sempre o in certe circostanze, che un ragazzo controlli abitualmente il cellulare o i social network della propria ragazza (43,7% tra i ragazzi, 27,7% tra le ragazze). Hanno risposto 39.214 giovani di 11-19 anni dal 1° ottobre al 20 dicembre 2023; la figura su questo controllo è dei 14-19enni. È un’opinione misurata."
     },
     {
       "question": "A chi posso rivolgermi se ho paura?",
-      "answer": "Il 1522, del Dipartimento per le pari opportunità, è gratuito e attivo 24 ore su 24, anche solo per un consiglio: violenza e stalking, anonimato, orientamento ai centri antiviolenza. Si può chattare su www.1522.eu o tramite l’app. Per un adolescente, il Telefono Azzurro è il 19696, gratuito, tutto il giorno, anche in chat su azzurro.it. Per un contatto urgente con le forze dell’ordine, la Polizia postale indica il 112 o il 113."
+      "answer": "Il 1522, del Dipartimento per le pari opportunità, è gratuito e attivo 24 ore su 24. Accoglie, con operatrici specializzate, richieste di aiuto per violenza e stalking, anche solo per un consiglio. Si può chattare su www.1522.eu o tramite l’app. Per un adolescente, Telefono Azzurro è il 19696, gratuito, 24 ore su 24, tutti i giorni, da telefonia fissa e mobile, anche in chat. Se il pericolo è immediato, la pagina di Telefono Azzurro per i 13-18 anni indica il 114 Emergenza Infanzia."
     },
     {
-      "question": "Un genitore che guarda il telefono fa la stessa cosa?",
-      "answer": "Un accordo in famiglia sulla posizione del rientro si può spegnere o ridiscutere: è il tema della guida su proteggere senza spiare. Un partner che pretende la password, o che si arrabbia se la posizione è spenta, chiede un accesso continuo. La differenza è chi decide, e che cosa succede se dici di no."
+      "question": "Un genitore che chiede la posizione fa la stessa cosa?",
+      "answer": "Un accordo in famiglia sulla posizione del rientro si può spegnere o ridiscutere: chi decide, e che cosa succede a un no, sono diversi. Un partner che pretende la password, o che si arrabbia se la posizione è spenta, chiede un accesso continuo. Il 7 dicembre 2023 Guido Scorza, componente del Garante, chiama la posizione in tempo reale chiesta come prova d’amore «una forma di insostenibile limitazione della nostra libertà». La Polizia postale, sulla pagina dei social, scrive «Evita di condividere la tua posizione in tempo reale» e indica un motivo diverso: qualcuno potrebbe approfittare dell’assenza per entrare in casa. Nella coppia, la prova concreta resta questa: puoi dire di no e la conversazione continua."
+    },
+    {
+      "question": "Queste richieste capitano solo alle ragazze?",
+      "answer": "Nel dossier Save the Children, sul campione intero, la geolocalizzazione almeno una volta è al 28% tra le ragazze e al 36% tra i ragazzi. La richiesta sulle password dei social e/o del telefono, nella stessa voce del controllo dei dispositivi e dei profili, è al 27% tra le ragazze e al 31% tra i ragazzi. Nell’Istat 2023, considera accettabile il controllo abituale del cellulare o dei social network della ragazza il 43,7% dei ragazzi e il 27,7% delle ragazze: è un’opinione, e la domanda è formulata in un solo verso. Il CDC, sugli studenti statunitensi che avevano avuto un dating nei 12 mesi prima della Youth Risk Behavior Survey 2021, scrive che le studentesse hanno avuto tassi più alti di violenza fisica e sessuale nel dating rispetto agli studenti. Quel confronto è statunitense."
+    },
+    {
+      "question": "I numeri dell’Istat e quelli di Save the Children si possono sommare?",
+      "answer": "Le basi restano separate. L’Istat 2023 misura opinioni: per il controllo abituale del cellulare o dei social network, risponde positivamente il 36% dei giovani, nella figura sui 14-19enni. Save the Children misura racconti di almeno un episodio su 1000 persone di 14-18 anni; il riquadro sul 2023 ricalcola solo chi ha o ha avuto una relazione, esclusi i «non sa». L’Istat del 21 novembre 2025 misura violenza fisica o sessuale nelle donne, non il telefono: nel prospetto dei cinque anni, per 100 donne italiane di 16-70 anni, la fascia 16-24 è al 37,6%. Domande, età e calcoli sono diversi. Affiancarli descrive più scene. Non produce una percentuale nuova."
     }
   ],
-  "readingTime": 10,
+  "readingTime": 14,
   "content": {
     "root": {
       "type": "root",
@@ -89,18 +93,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Mercoledì 25 novembre 2026 è la Giornata internazionale per l’eliminazione della violenza contro le donne. L’Assemblea generale delle Nazioni Unite l’ha designata il 7 febbraio 2000, con la risoluzione 54/134, e ogni anno invita governi, organizzazioni e associazioni a parlarne in pubblico. In una chat la giornata può arrivare in un’altra forma: una posizione sempre accesa, una password in comune, una frase detta come affetto. «Fammi vedere il telefono.»",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Questo pezzo è per chi sta in una prima relazione, per chi vive con un adolescente e per chi in classe ha venti minuti. Il controllo del telefono è un punto in cui si vede se la relazione lascia uno spazio. I numeri misurano opinioni e racconti, con campione e anno. Non dicono che cosa succederà a una coppia.",
+              "text": "Questo pezzo esce mercoledì 25 novembre 2026. È per chi sta in una prima relazione, per chi vive con un adolescente e per chi in classe ha venti minuti. Il punto è uno spazio concreto: la posizione, la password, la frase «fammi vedere il telefono». I numeri misurano opinioni o racconti, con campione e anno. Descrivono frequenze e associazioni. Una quota non dice che cosa succederà a una coppia.",
               "version": 1
             }
           ]
@@ -134,7 +127,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il controllo è una condizione per restare. La password diventa la prova che «non hai niente da nascondere». La posizione resta accesa per sapere con chi sei. Un like o un contatto nuovo diventano un interrogatorio. Ti chiedono di cancellare una chat, di non uscire con qualcuno, di non metterti un vestito. Se rifiuti, arrivano rabbia, silenzio, o la minaccia di chiudere — o di farsi del male.",
+              "text": "Il controllo è una condizione per restare. La password diventa la prova che non hai niente da nascondere. La posizione resta accesa per sapere con chi sei. Un like o un contatto nuovo diventano un interrogatorio. Ti chiedono di cancellare una chat, di non uscire con qualcuno, di non metterti un vestito. Se rifiuti, arrivano rabbia, silenzio, o la minaccia di chiudere, o di farsi del male.",
               "version": 1
             }
           ]
@@ -145,35 +138,52 @@
           "children": [
             {
               "type": "text",
-              "text": "Gelosia e attenzione usano parole vicine. L’attenzione chiede come stai. La gelosia che controlla chiede conto di dove sei. Una posizione per un rientro, decisa da te e spegnibile, è una scelta. La stessa posizione pretesa per verificare una compagnia è un controllo.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Lo stesso gesto pesa in modo diverso in un’altra relazione. Un accordo in famiglia sulla posizione del rientro è una regola tra un adulto e un ragazzo: ne parliamo nella guida su ",
+              "text": "Gelosia e attenzione usano parole vicine. L’attenzione chiede come stai. La gelosia che controlla chiede conto di dove sei. Una posizione per un rientro, decisa da te e spegnibile, è una scelta. La stessa posizione pretesa per verificare una compagnia è un controllo. I permessi con cui un’app legge fotocamera, microfono e posizione sono un’altra leva, spiegata nella guida sui ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
+              "url": "/articoli/permessi-app-fotocamera-microfono-posizione",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "proteggere senza spiare",
+                  "text": "permessi di fotocamera, microfono e posizione",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ". Un partner della tua età che pretende lo stesso strumento chiede un accesso che non gli spetta per ruolo.",
+              "text": ". Accendere la posizione per una sera, e poterla spegnere, resta una scelta tua. Lasciarla sempre disponibile a un’altra persona è un accesso continuo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La password resta una chiave dell’account. Come sceglierla, e perché non si consegna, è il tema di ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/password-passkey-una-chiave-per-account",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "password e passkey",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Qui il punto è la richiesta: chiederla «per fidarsi» sposta il telefono di mano.",
               "version": 1
             }
           ]
@@ -196,7 +206,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Nel 2023 l’Istat ha inserito un modulo sugli stereotipi di genere e sull’immagine della violenza nell’indagine «Bambini e ragazzi». Hanno risposto 39.214 residenti in Italia di 11-19 anni, dal 1° ottobre al 20 dicembre 2023. Le domande sulla coppia sono rivolte ai 14-19enni.",
+              "text": "Nel 2023 l’Istat ha inserito un modulo sugli stereotipi di genere e sull’immagine della violenza nell’indagine «Bambini e ragazzi: comportamenti, atteggiamenti e progetti futuri». L’indagine riguarda ragazzi e ragazze tra gli 11 e i 19 anni residenti in Italia. Hanno risposto 39.214 giovani. La rilevazione si è svolta dal 1° ottobre al 20 dicembre 2023. Le affermazioni sulla coppia, nel rapporto, sono poste ai giovani di 14-19 anni.",
               "version": 1
             }
           ]
@@ -207,7 +217,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il 29,1% dei 14-19enni è d’accordo con «la gelosia è un modo per dimostrare amore». La quota arriva al 41,3% tra i ragazzi di 14-16 anni ed è al 15,4% tra le ragazze di 17 anni e più.",
+              "text": "Tra quelle affermazioni c’è «la gelosia è un modo per dimostrare amore». L’Istat scrive che riguarda poco meno di un terzo dei giovanissimi (29,1%), raggiunge il massimo per i ragazzi di 14-16 anni (41,3%) ed è minima (15,4%) per le ragazze di 17 anni e più. «Poco meno di un terzo» è la frase dell’Istituto, scritta accanto al 29,1%. È una quota di accordo, nel passaggio in cui le domande sulla coppia sono rivolte ai giovani di 14-19 anni.",
               "version": 1
             }
           ]
@@ -218,7 +228,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Considera accettabile, sempre o in certe circostanze, che un ragazzo controlli abitualmente il cellulare o i social della propria ragazza il 36% dei 14-19enni: 43,7% dei ragazzi e 27,7% delle ragazze. Chi ha più di 16 anni è al 32,6%; i 14-16enni al 39,5%. La domanda va in un solo verso, dal ragazzo verso la ragazza. Misura un’opinione, non quante coppie lo facciano.",
+              "text": "Sullo stesso rapporto, l’Istat scrive che è molto elevata la percentuale di chi considera accettabile, sempre o in certe circostanze, che un ragazzo controlli abitualmente il cellulare o i social network della propria ragazza: risponde positivamente il 36% dei giovani, dato che raggiunge il 43,7% tra i ragazzi e il 27,7% tra le ragazze. I giovani con più di 16 anni mostrano livelli più bassi di accettabilità rispetto al controllo, 32,6% contro il 39,5% dei 14-16enni. La figura è intitolata ai ragazzi e alle ragazze di 14-19 anni. La domanda va in un solo verso, dal ragazzo verso la ragazza. Misura un’opinione. Quante coppie lo facciano, in questa indagine, resta fuori dal conteggio.",
               "version": 1
             }
           ]
@@ -229,7 +239,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L’Istat descrive quel controllo come «una forma di violenza psicologica spesso di poco antecedente lo stalking e la violenza fisica». È il giudizio dell’Istituto sul significato del comportamento, dentro un’indagine sulle opinioni. Non è una previsione sul singolo pomeriggio.",
+              "text": "Nella stessa pagina l’Istat collega quel controllo a una lettura precisa: il controllo nella relazione di coppia «è una forma di violenza psicologica spesso di poco antecedente lo stalking e la violenza fisica». È il giudizio dell’Istituto sul significato del comportamento, dentro un’indagine sulle opinioni. Resta una descrizione dell’Istituto. Un pomeriggio, in una chat, ha bisogno di fatti suoi, non di questa frase come previsione.",
               "version": 1
             }
           ]
@@ -240,7 +250,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sulla violenza fisica le quote sono più basse. L’11,1% dei 14-19enni considera accettabile che in una coppia «sia normale che ci scappi uno schiaffo ogni tanto». Il 7,3% considera accettabile che un ragazzo schiaffeggi la fidanzata perché ha flirtato con un altro. Accettare il controllo del telefono, in questa indagine, è più diffuso che accettare lo schiaffo.",
+              "text": "Sulla violenza fisica l’Istat scrive che i gradi di accettabilità sono «meno elevati rispetto a quelli del controllo, ma comunque preoccupanti»: l’11,1% dei 14-19enni considera accettabile che in una relazione di coppia sia «normale che ci scappi uno schiaffo ogni tanto» e il 7,3% che «un ragazzo schiaffeggi la sua fidanzata perché ha flirtato con un altro ragazzo». Le due quote stanno nella stessa indagine del 36%. Il confronto «meno elevati» è la frase dell’Istat.",
               "version": 1
             }
           ]
@@ -263,7 +273,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un’altra fonte, più vicina ai gesti, è il dossier Save the Children «Stavo solo scherzando», pubblicato a febbraio 2026, costruito su un’indagine Ipsos. Mille adolescenti di 14-18 anni residenti in Italia, rappresentativi per genere, età e area geografica, intervistati online dal 23 settembre al 2 ottobre 2025. Il livello di rappresentatività dichiarato è del 95% e l’errore di campionamento è compreso tra ±0,6% e ±3,1%.",
+              "text": "Un’altra fonte, più vicina ai gesti, è il dossier Save the Children «Stavo solo scherzando», febbraio 2026, codice ISBN 979-12-985796-2-0. La nota metodologica descrive l’indagine «Adolescenti e violenza di genere», realizzata da Ipsos Srl per Save the Children: 1000 interviste con sistema CAWI, persone residenti in Italia dai 14 ai 18 anni, rappresentative dell’universo di riferimento per genere, età e area geografica di residenza, tra il 23 settembre e il 2 ottobre 2025. Il livello di rappresentatività del campione è del 95% e l’errore statistico di campionamento è compreso tra +/- 0,6% e +/- 3,1%.",
               "version": 1
             }
           ]
@@ -274,7 +284,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Le percentuali sono sul campione intero di mille. La domanda riguarda la persona della relazione, attuale o passata. Almeno una volta, al 44% è stato chiesto di non uscire con alcune persone, al 43% di non accettare contatti sui social, al 42% di fare una videochiamata per mostrare dove si trovava e con chi, al 40% di non vestirsi in un certo modo, al 39% di cancellare contenuti. Il 32% dice di essere stato geolocalizzato o controllato con un’app. Il 29% dice che è stato creato un profilo falso per controllarlo. Il 29% dice che gli hanno chiesto la password, o di far controllare dispositivi e profili.",
+              "text": "Nel capitolo sulla teen dating violence il dossier scrive che al campione intervistato è capitato, almeno una volta, che la persona con cui ha o ha avuto una relazione chiedesse di non uscire con alcune persone (44%, 41% le ragazze, 46% i ragazzi), di non accettare contatti sui social (43%, 41% le ragazze, 45% i ragazzi), di cancellare contenuti sui social o sul telefono (39%, 37% le ragazze, 40% i ragazzi). Al 32% è capitato di essere geolocalizzato, o che venissero usate app per controllare la posizione (28% le ragazze, 36% i ragazzi). Al 42% è capitata la richiesta di videochiamate per verificare dove si trovava e con chi (39% le ragazze, 45% i ragazzi). Al 40%, senza differenze di genere, è stato chiesto di non vestirsi in un certo modo. Al 29% è capitato di essere controllato tramite un profilo social (24% le ragazze, 33% i ragazzi). Al 29% è capitata la richiesta di condivisione delle password dei social e/o del telefono, nella stessa voce in cui il dossier mette il controllo dei dispositivi e dei profili social (27% le ragazze, 31% i ragazzi).",
               "version": 1
             }
           ]
@@ -285,7 +295,29 @@
           "children": [
             {
               "type": "text",
-              "text": "Sono racconti di almeno un episodio, non di una relazione fatta solo di quello. Il dossier ha anche un confronto, solo su chi ha o ha avuto una relazione ed escludendo i «non so», con un’indagine Ipsos del 2023. In quel sottocampione diverse condotte di controllo risultano più frequenti nel 2025. Il dettaglio sta nel dossier. Le opinioni Istat e questi racconti non si sommano: domande, età e calcolo sono diversi.",
+              "text": "Sono racconti di almeno un episodio. Le percentuali di questo paragrafo sono sul campione intervistato. Una persona può aver risposto su un episodio solo, dentro una relazione che ha anche altro.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Più avanti il dossier misura un accordo, non un episodio. La geolocalizzazione risulta accettabile per il 18% del campione intervistato (19% i ragazzi, 18% le ragazze): sono molto o abbastanza d’accordo sul fatto che in una relazione possa capitare di geolocalizzare gli spostamenti dell’altro o dell’altra. Il 12% (14% i ragazzi, 10% le ragazze) pensa che la condivisione di password di dispositivi e social sia una prova d’amore. Il 18% e il 12% sono opinioni. Il 32% e il 29% sono racconti di almeno un episodio. Restano domande diverse.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Un riquadro confronta il 2025 con un’indagine Ipsos del 2023, solo su chi dichiara di avere o aver avuto una relazione. La nota dice che il dato è ricalcolato sulle risposte valide, esclusi i «non sa», per isolare chi ha o ha avuto una relazione e consentire il confronto con il 2023. Su quel sottocampione il dossier scrive che i risultati mostrano un aumento, rispetto al 2023, di alcuni comportamenti. Per chi è stato geolocalizzato dal partner o dall’ex partner, o per cui è stata usata un’app per controllare la posizione, indica il 34% (39% i ragazzi, 30% le ragazze), a fronte del 31% nel 2023. Per la richiesta di condividere le password dei social e/o del telefono, o di controllare i dispositivi e i profili social, indica il 31% (33% i ragazzi, 29% le ragazze), a fronte del 26% nel 2023. Il 34% e il 31% di questo riquadro hanno una base diversa dal 32% e dal 29% del campione intero. L’aumento è la descrizione del dossier su quel sottocampione. È un confronto tra due rilevazioni, sulla stessa domanda ristretta. Una chat di questa settimana sta fuori da quel confronto.",
               "version": 1
             }
           ]
@@ -308,7 +340,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L’indagine Istat sulla sicurezza delle donne, primi risultati diffusi il 21 novembre 2025, misura un’altra cosa: violenze fisiche o sessuali subite dalle donne. Non misura il controllo del telefono tra adolescenti. Le cittadine italiane, circa 17.500 persone di 16-75 anni, sono state intervistate al telefono tra marzo e agosto 2025. Nel comunicato, la parte sulle donne straniere era ancora in corso: sono stime preliminari. Alcuni confronti con il 2014 usano la fascia 16-70 anni.",
+              "text": "L’indagine Istat «La violenza contro le donne, dentro e fuori la famiglia», primi risultati diffusi il 21 novembre 2025, misura violenze fisiche o sessuali subite dalle donne. Il controllo del telefono tra adolescenti sta fuori da quelle domande. La terza edizione è ancora in corso per la parte sulle donne straniere. Le cittadine italiane, circa 17.500 persone di 16-75 anni, sono state intervistate telefonicamente tra marzo e agosto 2025. Il report le presenta come stime preliminari. Per i confronti con l’indagine del 2014, alcuni dati fanno riferimento alla fascia di età 16-70 anni.",
               "version": 1
             }
           ]
@@ -319,7 +351,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Tra le donne di 16-24 anni, il 37,6% ha subìto violenza fisica o sessuale nei cinque anni precedenti l’intervista. Nel 2014 era il 28,4%. La violenza sessuale passa dal 17,7% al 30,8%; la violenza fisica dal 17,2% al 18,8%. Sono percentuali per 100 donne di quella età, nella tavola dei cinque anni. Non misurano il controllo del cellulare e non si sommano alle cifre Ipsos. Tengono lo sfondo del 25 novembre: nelle stime preliminari, sulle più giovani, la violenza fisica o sessuale pesa più che nel 2014.",
+              "text": "Nel prospetto sulle donne italiane dai 16 ai 70 anni che nei cinque anni precedenti l’intervista hanno subìto violenza, per 100 donne con le stesse caratteristiche, la fascia 16-24 anni è al 37,6% nel 2025 per la violenza fisica o sessuale, ed era al 28,4% nel 2014. Nel testo l’Istat scrive che le violenze di natura sessuale, per le giovanissime, crescono dal 17,7% al 30,8%, mentre le violenze fisiche mostrano variazioni più contenute. Nella stessa riga del prospetto la violenza fisica è 17,2% nel 2014 e 18,8% nel 2025. Sono celle di quella tavola. Il cellulare, la password e la posizione stanno in un’altra indagine. Le due serie descrivono popolazioni e domande diverse, e restano affiancate come sfondo del 25 novembre: nelle stime preliminari, sulle più giovani, la violenza fisica o sessuale nei cinque anni è più alta che nel 2014.",
               "version": 1
             }
           ]
@@ -331,7 +363,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Fuori dall’Italia, che cosa descrivono gli studi",
+              "text": "Fuori dall’Italia: la pagina del CDC",
               "version": 1
             }
           ]
@@ -342,7 +374,29 @@
           "children": [
             {
               "type": "text",
-              "text": "Una scoping review su Trauma, Violence, & Abuse (Løkkeberg, Ihlebæk, Brottveit e Del Busso, 11 ottobre 2023) ha selezionato 18 studi empirici su adolescenti fino a 18 anni. Descrive, tra le esperienze digitali nella coppia, il controllo del partner — telefono e social compresi — e pressioni sessuali. Non dà una percentuale unica per l’Italia: gli studi misurano gesti diversi, in paesi diversi.",
+              "text": "La pagina dei Centers for Disease Control and Prevention sulla teen dating violence, con data in pagina Jan. 14, 2025, scrive che la dating violence può avvenire di persona, online o attraverso la tecnologia. La frase in pagina è «Dating violence can take place in person, online, or through technology». Tra i comportamenti include la psychological aggression: «the use of verbal and non-verbal communication with the intent to harm a partner mentally or emotionally and exert control over a partner». È una definizione scritta per gli Stati Uniti. In questo pezzo dà un nome al controllo fatto di parole e di accesso al telefono. Resta una definizione, senza una percentuale italiana.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sulla stessa pagina, i dati della Youth Risk Behavior Survey del 2021 riguardano gli U.S. high school students che hanno dichiarato un dating durante i 12 mesi precedenti l’indagine. Il CDC scrive due frasi, e le riporto come stanno: «About 1 in 12 experienced physical dating violence» e «About 1 in 10 experienced sexual dating violence». Il «About» e la forma «1 in 12» e «1 in 10» sono quelli della pagina: qui non diventano una percentuale. La pagina aggiunge che female students experienced higher rates of physical and sexual dating violence than male students. Il campione è statunitense. La geolocalizzazione e la password, in quella scheda, non hanno una quota.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sugli esiti, la pagina scrive: «Youth who are victims of teen dating violence are more likely to». Il primo punto dell’elenco è «Experience depression and anxiety symptoms». La formula «are more likely to» è un’associazione, agganciata agli studi citati in calce. Quegli studi non sono un campione di adolescenti italiani. Una posizione condivisa in una chat ha i fatti di quella chat.",
               "version": 1
             }
           ]
@@ -365,7 +419,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un segnale è un fatto che toglie una libertà. Si nomina senza farne un’etichetta clinica.",
+              "text": "Un segnale è un fatto che toglie una libertà. Si nomina con il gesto, senza un’etichetta clinica. I punti qui sotto riprendono comportamenti che le fonti già descrivono.",
               "version": 1
             }
           ]
@@ -382,7 +436,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Password, telefono in mano altrui, chat aperta davanti all’altra persona: un no non viene accettato.",
+                  "text": "Password, telefono in mano altrui, chat aperta davanti all’altra persona, e un no che non viene accettato.",
                   "version": 1
                 }
               ]
@@ -393,7 +447,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "La posizione resta visibile, o una videochiamata deve mostrare la stanza e la compagnia.",
+                  "text": "La posizione resta visibile, oppure una videochiamata deve mostrare la stanza e la compagnia.",
                   "version": 1
                 }
               ]
@@ -437,7 +491,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Una foto privata diventa una minaccia.",
+                  "text": "Una foto privata diventa una minaccia di diffusione.",
                   "version": 1
                 }
               ]
@@ -450,7 +504,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Un episodio di gelosia detto e poi discusso è un conflitto. La stessa richiesta che torna, e che riduce amici, orari e telefono, è un controllo. Il confine si vede da una prova concreta: puoi dire di no e restare al sicuro, in quella relazione, nel pomeriggio stesso?",
+              "text": "Un episodio di gelosia detto e poi discusso è un conflitto. La stessa richiesta che torna, e che riduce amici, orari e telefono, è un controllo. Il confine si vede da una prova concreta: puoi dire di no e restare al sicuro, in quella relazione, nel pomeriggio stesso? Se la minaccia riguarda una foto intima, il passo è raccolto nella guida su ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/sextortion-foto-intime-primi-minuti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "foto intime e i primi minuti",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
               "version": 1
             }
           ]
@@ -473,7 +544,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se la richiesta arriva a te, bastano poche frasi. «La password non la condivido. Il telefono resta mio.» «La posizione la accendo per il rientro, non come regola della coppia.» «Se mi chiedi di non vedere una persona, dimmi il fatto.» Poi esci dalla chat: una discussione a mezzanotte è già un modo per tenerti lì.",
+              "text": "Se la richiesta arriva a te, bastano poche frasi. «La password non la condivido. Il telefono resta mio.» «La posizione la accendo per il rientro, non come regola della coppia.» «Se mi chiedi di non vedere una persona, dimmi il fatto.» Poi esci dalla chat: una discussione a mezzanotte è già un modo per tenerti lì. Telefono Azzurro, nei consigli ai ragazzi e alle ragazze sulla dating violence, invita a dire ciò che si sente e, se non basta, a coinvolgere adulti di cui ci si fida.",
               "version": 1
             }
           ]
@@ -484,35 +555,86 @@
           "children": [
             {
               "type": "text",
-              "text": "Se sei un genitore, chiedi della regola, non il telefono. «Chi può guardare i messaggi?» «La posizione è accesa perché lo hai deciso tu?» Prendere il dispositivo per vedere chi c’è dall’altra parte ripete il gesto da fermare. Il racconto si ascolta senza platea. Se c’è paura o una minaccia, il passo è un servizio, non un confronto che organizzi tu con l’altro ragazzo.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "In classe una regola si dice a tutti, senza il nome di una coppia: si può dire di no a una password, a una posizione sempre accesa, a un controllo su vestiti e amici. Chi riceve una minaccia lo dice a un adulto, invece di inoltrare lo screenshot. Se il contenuto gira già, vale la guida sul ",
+              "text": "Se sei un genitore, chiedi della regola, non il telefono. «Chi può guardare i messaggi?» «La posizione è accesa perché lo hai deciso tu?» Prendere il dispositivo per vedere chi c’è dall’altra parte ripete il gesto da fermare. Il racconto si ascolta senza platea. Se c’è paura o una minaccia, il passo è un servizio, non un confronto organizzato da te con l’altro ragazzo. Le regole si possono dire prima, quando arriva il ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "/articoli/cyberbullismo-a-scuola-oltre-la-denuncia",
+              "url": "/articoli/primo-smartphone-eta-e-regole",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "cyberbullismo a scuola",
+                  "text": "primo smartphone",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ": fermare la circolazione, referente, dirigente. Il regolamento dell’istituto resta la procedura.",
+              "text": ", così una relazione non è il momento in cui si scopre chi tiene la password.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "In classe una regola si dice a tutti, senza il nome di una coppia: si può dire di no a una password, a una posizione sempre accesa, a un controllo su vestiti e amici. Chi riceve una minaccia lo dice a un adulto. Lo screenshot non si inoltra nella ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "chat di classe",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Password e posizione: Polizia postale e Garante",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il Commissariato di PS online, della Polizia di Stato, nella pagina «Consigli» sull’uso dei social, scrive due indicazioni generali. Sulla password: utilizzarne una alfanumerica complessa, evitare riferimenti alla sfera privata, custodirla in modo sicuro, «evitando di divulgarla o condividerla con altri utenti». Sulla posizione: «Evita di condividere la tua posizione in tempo reale: i malintenzionati potrebbero approfittare della tua assenza per entrare a casa tua!» Il motivo scritto in pagina è l’assenza da casa. La pagina parla di social e di account, non di un’indagine sulle coppie. Il divieto di condividere, però, è detto in chiaro, e vale anche quando a chiedere è una persona vicina.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il 7 dicembre 2023, sulla Gazzetta del Sud, Guido Scorza, componente del Garante per la protezione dei dati personali, ha scritto delle «prove d’amore digitali» che, «sempre più spesso», ci si chiede tra adolescenti. Scrive che hanno una costante: non provano l’amore ma, al massimo, la sua mancanza, e che sono pericolose o, almeno, possono diventarlo. Una richiesta che descrive è la password dei social, presentata come condizione per fidarsi. Un’altra è la posizione in tempo reale, o un’app che segue gli spostamenti. Per la posizione già condivisa in continuo, la chiama «una forma di insostenibile limitazione della nostra libertà» e scrive una risposta possibile: disinstallare l’app e, quando ci si vuole vedere, condividere la posizione istantanea e non in tempo reale. Se la password è già stata data, il passo che indica è cambiarla. È un intervento firmato da un componente del Garante. Non è una percentuale.",
               "version": 1
             }
           ]
@@ -535,7 +657,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il 1522 è promosso dal Dipartimento per le pari opportunità. È gratuito, attivo 24 ore su 24, da fisso e da mobile, con anonimato. Le operatrici rispondono su violenza di genere e stalking e orientano ai centri antiviolenza della mappatura ufficiale. Al telefono: italiano, inglese, francese, spagnolo, arabo e tedesco; altre lingue su appuntamento. Il Dipartimento dice che si può chiamare anche solo per un consiglio, e chattare su www.1522.eu o tramite l’app. I casi che il servizio tratta come emergenza seguono una procedura con le Forze dell’ordine.",
+              "text": "Il 1522 è un servizio pubblico promosso dal Dipartimento per le pari opportunità della Presidenza del Consiglio dei Ministri. Il numero è gratuito, attivo 24 ore su 24, e accoglie con operatrici specializzate le richieste di aiuto e sostegno delle vittime di violenza e stalking. Per avere aiuto o anche solo un consiglio si può chiamare il 1522, oppure chattare con un’operatrice su www.1522.eu o via app. L’accoglienza è disponibile in italiano, inglese, francese, spagnolo, arabo, tedesco, e su appuntamento in albanese, persiano, algerino, siriano, siro-libanese, marocchino, egiziano, berbero e cinese: è l’elenco della pagina del Dipartimento.",
               "version": 1
             }
           ]
@@ -546,29 +668,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il 112 e il 113 sono i numeri che la Polizia postale indica, sulla pagina Segnala online, quando serve un contatto urgente con le forze dell’ordine. Il modulo di segnalazione non li sostituisce.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Per un adolescente, il Telefono Azzurro indica il 19696 (anche 1.96.96): gratuito, 24 ore su 24, da fisso e da cellulare, per bambini, adolescenti e adulti, anche in chat su azzurro.it. È un ascolto. Non è una denuncia.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se la minaccia è di diffondere una foto, la sequenza pratica è un’altra: non pagare, non cancellare, conservare le prove, bloccare e segnalare alla Polizia postale.",
+              "text": "Per un adolescente, Telefono Azzurro indica il 19696, scritto in pagina anche 1.96.96, e la chat. Il servizio è gratuito, attivo 24 ore su 24, tutti i giorni dell’anno, accessibile da telefonia fissa e mobile. Nella pagina per i ragazzi di 13-18 anni, la teen dating violence è descritta con tre volti: fisico, quando il partner subisce aggressioni corporee (calci, schiaffi, strattoni); psicologico, quando il partner è minacciato o la sua autostima è danneggiata; sessuale, quando un partner cerca di avere rapporti senza il consenso dell’altro. La stessa pagina cita messaggi inviati continuamente, telefonate insistenti e condivisioni online di immagini intime, e scrive: «Queste situazioni non sono normali e creano grande imbarazzo e timore». Se c’è un’emergenza e un pericolo immediato, indica il numero gratuito 114 Emergenza Infanzia, gestito da Telefono Azzurro.",
               "version": 1
             }
           ]
@@ -592,110 +692,6 @@
             {
               "type": "text",
               "text": "Detta una regola a casa o in classe, senza un caso da giudicare. La password non è una prova d’amore. La posizione si accende per un motivo e si può spegnere. Un no su un’uscita o su un contatto non si paga con un insulto. Se la regola non tiene, il 1522 e il 19696 sono aperti anche di sera.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Condividere la posizione è sempre un controllo?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Una posizione accesa per il rientro, decisa da te e spegnibile, è una scelta. È controllo quando serve a verificare con chi sei, o quando un no fa litigare. Nell’indagine Ipsos per Save the Children (1.000 adolescenti di 14-18 anni in Italia, 23 settembre–2 ottobre 2025) il 32% del campione dice di essere stato geolocalizzato almeno una volta dalla persona con cui ha o ha avuto una relazione. Il 42% riferisce una videochiamata per mostrare dove era e con chi.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se mi chiedono la password, che cosa posso rispondere?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La password non si condivide: il telefono resta tuo, un dubbio si dice a parole. Nell’indagine Istat del 2023 il 36% dei 14-19enni considera accettabile, sempre o in certe circostanze, che un ragazzo controlli abitualmente il cellulare o i social della propria ragazza (43,7% dei ragazzi, 27,7% delle ragazze). Base: indagine Bambini e ragazzi, 39.214 risposte di 11-19enni dal 1° ottobre al 20 dicembre 2023; le domande sulla coppia sono dei 14-19enni. È un’opinione misurata, non una regola.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "A chi posso rivolgermi se ho paura?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il 1522, del Dipartimento per le pari opportunità, è gratuito e attivo 24 ore su 24, anche solo per un consiglio: violenza e stalking, anonimato, orientamento ai centri antiviolenza. Si può chattare su www.1522.eu o tramite l’app. Per un adolescente, il Telefono Azzurro è il 19696, gratuito, tutto il giorno, anche in chat su azzurro.it. Per un contatto urgente con le forze dell’ordine, la Polizia postale indica il 112 o il 113.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un genitore che guarda il telefono fa la stessa cosa?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un accordo in famiglia sulla posizione del rientro si può spegnere o ridiscutere: è il tema della guida su proteggere senza spiare. Un partner che pretende la password, o che si arrabbia se la posizione è spenta, chiede un accesso continuo. La differenza è chi decide, e che cosa succede se dici di no.",
               "version": 1
             }
           ]
