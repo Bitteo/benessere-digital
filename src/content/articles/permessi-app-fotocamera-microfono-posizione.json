@@ -5,56 +5,85 @@
   "cover": "/images/covers/permessi-app-fotocamera-microfono-posizione.png",
   "coverAlt": "Illustrazione a linee: una mano tiene uno smartphone circondato da piccoli interruttori e dalle icone di posizione e contatti.",
   "publishedAt": "2026-11-06T09:00:00.000+01:00",
-  "authorSlugs": ["matteo-foroni"],
-  "categorySlugs": ["sicurezza-online", "genitori-e-scuola"],
+  "updatedAt": "2026-12-15T09:00:00+01:00",
+  "authorSlugs": [
+    "matteo-foroni"
+  ],
+  "categorySlugs": [
+    "sicurezza-online",
+    "genitori-e-scuola"
+  ],
   "status": "published",
   "seo": {
-    "metaTitle": "Permessi delle app: camera, microfono, posizione",
-    "metaDescription": "Come rivedere fotocamera, microfono, posizione e contatti su iPhone e Android, e che cosa è la sezione Sicurezza dei dati di Google Play."
+    "metaTitle": "Permessi delle app: fotocamera, microfono, posizione",
+    "metaDescription": "Dove rivedere fotocamera, microfono, posizione e contatti su iPhone e Android, il permesso una tantum e le app della scuola."
   },
   "sources": [
     {
       "title": "Apple — Controllare l’accesso alle funzionalità hardware su iPhone",
       "url": "https://support.apple.com/it-it/guide/iphone/iph168c4bbd5/ios",
-      "note": "Le app chiedono prima di usare fotocamera e microfono. Indicatore verde per la fotocamera, arancione per il solo microfono. Elenco in Impostazioni > Privacy e sicurezza."
+      "note": "Le app devono chiedere l’autorizzazione prima di usare fotocamera o microfono, e spiegare il motivo. Indicatore verde quando usano la fotocamera, anche insieme al microfono; arancione quando usano il microfono senza la fotocamera. Elenco in Impostazioni > Privacy e sicurezza."
     },
     {
       "title": "Apple — Privacy e Localizzazione in iOS, iPadOS e watchOS",
       "url": "https://support.apple.com/it-it/102515",
-      "note": "Pagina pubblicata il 25 maggio 2026. «Consenti una volta» da iOS 13. In emergenza la posizione può essere usata anche con i servizi di localizzazione disattivati."
+      "note": "In calce: «Data di pubblicazione: 25 maggio 2026». «Consenti una volta» con iOS 13, iPadOS 13 e watchOS 6, solo per una sessione. In una chiamata di emergenza la posizione dell’iPhone può essere usata per i soccorsi anche con i servizi di localizzazione disattivati."
     },
     {
       "title": "Android — Modificare le autorizzazioni app",
       "url": "https://support.google.com/android/answer/9431959?hl=it",
-      "note": "Su Pixel alcuni passaggi solo da Android 11. Per posizione, fotocamera e microfono: Sempre (solo posizione), mentre l’app è in uso, chiedi ogni volta, non consentire."
+      "note": "Su smartphone Pixel, alcuni passaggi funzionano soltanto su Android 11 e versioni successive. Per posizione, fotocamera e microfono: Sempre (solo per la posizione), mentre l’app è in uso, chiedi ogni volta, non consentire."
     },
     {
       "title": "Android — Controllare se fotocamera o microfono sono accesi",
       "url": "https://support.google.com/android/answer/13532937?hl=it",
-      "note": "Indicatore verde da Android 12. Un tocco mostra l’app. L’accesso si può disattivare anche dalle impostazioni rapide, se il riquadro c’è."
+      "note": "Alcuni passaggi funzionano soltanto su Android 12 e versioni successive. Indicatore verde in alto a destra. Un tocco mostra l’app o il servizio. L’accesso si può disattivare anche dalle impostazioni rapide, se il riquadro c’è."
     },
     {
       "title": "Google Play — Sezione Sicurezza dei dati",
       "url": "https://support.google.com/googleplay/answer/11416267?hl=it&co=GENIE.Platform%3DAndroid",
-      "note": "Dichiarazione degli sviluppatori, da Android 5, diversa dall’elenco dei permessi. La revisione indipendente non verifica che la dichiarazione sia completa. Il badge Verificato, al momento, è per le app VPN."
+      "note": "Dichiarazione degli sviluppatori, solo per le app distribuite su Google Play, «disponibile solo su Android 5 e versioni successive». Diversa dall’elenco dei permessi. La revisione indipendente non verifica che l’informativa sia accurata e completa. Il badge «Verificato», al momento, è solo per le app VPN: tra i criteri, un test MASA di livello 2, presenza da almeno 90 giorni, almeno 10.000 installazioni e 250 recensioni."
+    },
+    {
+      "title": "Garante privacy — Smartphone: spegni il microfono, accendi la privacy",
+      "url": "https://www.garanteprivacy.it/temi/smartphone/microfoni",
+      "note": "I sensori, e in particolare i microfoni, possono rimanere attivi anche quando non si usa il dispositivo e potrebbero essere usati per raccogliere informazioni, anche da terzi, per esempio per il marketing. Un’app può chiedere fotocamera, microfono, geolocalizzazione, archivio immagini, rubrica e calendario. Il permesso già dato si può disattivare."
+    },
+    {
+      "title": "Garante privacy — Vademecum «La scuola a prova di privacy»",
+      "url": "https://www.garanteprivacy.it/documents/10160/0/Vademecum+-+La+scuola+a+prova+di+privacy+2025.pdf/f1d98c71-9f9d-faaa-9126-478d4bb4f2ad?version=4.0",
+      "note": "Didattica a distanza nelle finalità istituzionali: le scuole non devono chiedere il consenso al trattamento dei dati di studenti, genitori e docenti; le finalità restano l’erogazione della didattica. Non è ammessa la videoregistrazione delle dinamiche di classe. Audio, foto e video non si diffondono senza informazione e consenso esplicito delle persone coinvolte."
+    },
+    {
+      "title": "Commissione europea — Better Internet for Kids, impostazioni dell’account",
+      "url": "https://better-internet-for-kids.europa.eu/en/dsaforyouth-toolkit/account-settings-privacy-and-safety-you-can-control",
+      "note": "Tra le impostazioni predefinite che le piattaforme dovrebbero includere, la pagina elenca lo spegnimento di Geolocation, Microphone and camera e Contact syncing. Riguarda il disegno delle piattaforme, non il menu del singolo telefono."
     }
   ],
   "faq": [
     {
-      "question": "Il puntino verde significa che mi stanno spiando?",
-      "answer": "No. Su iPhone, la pagina Apple sull’accesso all’hardware dice che l’indicatore verde compare quando un’app usa la fotocamera, anche insieme al microfono. L’arancione compare quando usa il microfono senza la fotocamera. Su Android 12 e successivi, la guida dice che un indicatore verde in alto a destra compare quando un’app usa fotocamera o microfono: si scorre verso il basso e si tocca per vedere quale app è. È un segnale che l’accesso è in corso, non la prova di un’app nascosta."
-    },
-    {
-      "question": "«Solo mentre è in uso» basta per la posizione?",
-      "answer": "Dipende da che cosa deve fare l’app in quel momento. Su iPhone, da iOS 13, puoi scegliere «Consenti una volta»: vale per quella sessione, e alla riapertura l’app chiede di nuovo. Se consenti l’uso mentre l’app è in primo piano, può chiederti anche lo sfondo: il telefono, di tanto in tanto, ti mostra che la posizione è in uso e ti chiede se continuare. Su Android, «Sempre» esiste solo per la posizione. «Consenti solo mentre l’app è in uso» e «Chiedi ogni volta» sono le alternative. Una mappa durante il percorso ha una ragione. Un gioco che vuole la posizione sempre, no, finché non sai dirla."
-    },
-    {
-      "question": "La sezione Sicurezza dei dati su Google Play è un controllo pubblico?",
-      "answer": "No. Google scrive che quella sezione è compilata dagli sviluppatori e vale per le app distribuite su Google Play, da Android 5 in poi. È diversa dall’elenco tecnico dei permessi. Una revisione di sicurezza indipendente, sulla stessa pagina, non verifica che la dichiarazione sia accurata e completa. Il badge «Verificato», sempre su quella pagina, al momento è solo per le app VPN e ha criteri suoi, tra cui un test MASA di livello 2. Non è un timbro su tutte le app."
+      "question": "La fotocamera resta accesa anche se non pubblico la foto?",
+      "answer": "Il permesso e la pubblicazione non sono lo stesso gesto. Apple scrive che, prima di usare fotocamera o microfono, le app devono chiedere l’autorizzazione e spiegare il motivo. L’esempio della guida è un social che chiede la fotocamera per scattare e caricare. La guida Android, alla voce Fotocamera, scrive che concederla «consente di scattare foto e registrare video». Quando un’app usa la fotocamera, anche insieme al microfono, su iPhone compare un indicatore verde. Pubblicare la foto, se ritrae un’altra persona, è una decisione successiva: il vademecum del Garante scrive che studenti e altri membri della comunità scolastica non possono diffondere audio, foto e video senza avere prima informato e ottenuto l’esplicito consenso delle persone coinvolte."
     },
     {
       "question": "Se tolgo il microfono, l’app smette di funzionare?",
-      "answer": "Smette la funzione che usa il microfono. Il resto dipende dall’app: la guida Android non promette che ogni app resti intera. Puoi negare il permesso e vedere che cosa si ferma. Se si ferma solo una funzione che non usi, il permesso può restare spento. Se l’app non ti serve senza quel sensore, la scelta è se tenerla. Togliere il permesso non cancella i dati già raccolti: la pagina di Google Play dice che, se dall’app non puoi chiedere la cancellazione, puoi contattare lo sviluppatore."
+      "answer": "Smette la funzione che registra l’audio. La guida Android, alla voce Microfono, scrive che concederlo «consente di registrare l’audio», e che «Non consentire» significa che l’app non può usare quell’impostazione, neanche mentre è in uso. Non promette che il resto dell’app resti intero: si nega il permesso e si vede che cosa si ferma. Il Garante scrive che un permesso già dato si può disattivare, lasciandolo acceso solo dove è indispensabile o quasi, per esempio il microfono della messaggistica se si vogliono inviare messaggi vocali. Togliere il permesso non cancella i dati già raccolti: la pagina di Google Play dice che, se non puoi richiedere l’eliminazione dall’interno dell’app, puoi contattare lo sviluppatore."
+    },
+    {
+      "question": "«Solo mentre è in uso» basta per la posizione?",
+      "answer": "Dipende da che cosa deve fare l’app in quel momento. Su Android, «Sempre» è indicato «solo per la posizione»: l’app può usarla anche quando non è in uso. Le altre voci, sulla stessa guida, sono «Consenti solo mentre l’app è in uso», «Chiedi ogni volta» e «Non consentire». Su iPhone, se consenti l’uso mentre l’app è in uso, l’app può poi chiedere lo sfondo: di tanto in tanto il telefono mostra che la posizione è in uso e chiede se continuare. Una mappa durante il percorso ha una ragione che si può dire. Un’app che vuole la posizione sempre, no, finché non sai dirla. Resta un caso che la pagina Apple separa: in una chiamata di emergenza la posizione dell’iPhone può essere usata per i soccorsi anche se i servizi di localizzazione sono disattivati."
+    },
+    {
+      "question": "«Consenti una volta» e «Chiedi ogni volta» sono la stessa cosa?",
+      "answer": "No. Sono formule di sistemi diversi. Apple, sulla pagina della Localizzazione: «Con iOS 13 o versioni successive, iPadOS 13 o versioni successive e watchOS 6 o versioni successive, puoi toccare Consenti una volta» per l’accesso «solo per una sessione (Solo una volta)». Se chiudi l’app e la riapri, chiede di nuovo. Android, per posizione, fotocamera e microfono: «Chiedi ogni volta: ogni volta che la apri, l’app ti chiederà di usare l’autorizzazione e potrà usarla finché l’operazione con l’app non sarà completata.»"
+    },
+    {
+      "question": "Il puntino verde significa che mi stanno spiando?",
+      "answer": "No. Su iPhone, l’indicatore verde compare quando un’app usa la fotocamera, anche insieme al microfono. L’arancione compare quando usa il microfono senza la fotocamera. Su Android, la guida dice che un indicatore verde in alto a destra compare quando un’app usa fotocamera o microfono, e che «alcuni di questi passaggi funzionano soltanto su Android 12 e versioni successive»: si scorre verso il basso e si tocca per vedere quale app o servizio è. È il segnale che il sistema mostra un accesso in corso, non la prova di un’app nascosta. Il Garante, a parte, scrive che i microfoni possono rimanere attivi anche quando non stiamo usando il dispositivo e che potrebbero essere usati per raccogliere informazioni, anche da terzi. Il puntino non sostituisce la rilettura dei permessi."
+    },
+    {
+      "question": "L’app della scuola può chiedere fotocamera, microfono e posizione?",
+      "answer": "Fotocamera e microfono servono a una videolezione. La guida Android scrive che la fotocamera «consente di scattare foto e registrare video» e che il microfono «consente di registrare l’audio». Il vademecum del Garante scrive che le scuole, per la didattica a distanza nelle finalità istituzionali, non devono chiedere il consenso al trattamento dei dati di studenti, genitori e docenti, e che devono informare con un linguaggio comprensibile anche dai minori. Le finalità, sulla stessa scheda, restano limitate all’erogazione della didattica a distanza. Non è ammessa la videoregistrazione della lezione in cui si manifestano le dinamiche di classe, neanche sulle piattaforme. La posizione non è descritta dal vademecum come parte della lezione. Se l’app la chiede, insieme ai contatti, è una richiesta da leggere a parte e, sul telefono, da tenere su «Chiedi ogni volta» o «Non consentire» finché la scuola non dice a che cosa serve."
     }
   ],
   "content": {
@@ -67,7 +96,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Venerdì 6 novembre 2026. Un’app appena scaricata chiede la fotocamera, poi i contatti, poi la posizione. I pulsanti sono «Consenti» e «Non consentire», e il testo è lungo due righe. Si tocca Consenti perché si vuole usare l’app, non perché si è letto che cosa resta acceso domani. Non è una distrazione da rimproverare. È il modo in cui la richiesta è disegnata: arriva nel momento in cui vuoi entrare.",
+              "text": "Un’app appena scaricata chiede la fotocamera, poi i contatti, poi la posizione. I pulsanti sono «Consenti» e «Non consentire», e il testo è corto. Si tocca Consenti perché si vuole usare l’app, non perché si è letto che cosa resta acceso domani. Non è una distrazione da rimproverare. È il modo in cui la richiesta è disegnata: arriva nel momento in cui vuoi entrare.",
               "version": 1
             }
           ]
@@ -78,7 +107,24 @@
           "children": [
             {
               "type": "text",
-              "text": "Questo pezzo è per chi ha un telefono, per chi ne ha comprato uno a un figlio e per chi in classe fa installare uno strumento. Quattro permessi tornano quasi sempre: fotocamera, microfono, posizione, contatti. Si possono rivedere dopo, a telefono fermo. Le strade dei menu cambiano con la versione del sistema. Qui stanno le pagine ufficiali, con i limiti che quelle pagine dichiarano.",
+              "text": "Questo pezzo è per chi ha un telefono, per chi ne ha comprato uno a un figlio e per chi in classe fa installare uno strumento. Fotocamera, microfono, posizione e contatti tornano quasi sempre. Si possono rivedere dopo, a telefono fermo. Le strade dei menu cambiano con la versione del sistema. Qui stanno le pagine ufficiali, con i limiti che quelle pagine dichiarano. Per età e regole del primo telefono, prima ancora dei permessi, c’è il pezzo sul ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/primo-smartphone-eta-e-regole",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "primo smartphone",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
               "version": 1
             }
           ]
@@ -101,7 +147,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Apple, nella guida per controllare l’accesso all’hardware su iPhone, scrive che le app devono chiedere l’autorizzazione prima di usare fotocamera o microfono, e devono spiegare perché. Lo stesso vale per Bluetooth, sensori di movimento e dispositivi sulla rete locale. L’elenco delle app che hanno chiesto l’accesso sta in Impostazioni, poi Privacy e sicurezza, poi la voce del sensore: Fotocamera, Microfono, e le altre. Si può spegnere l’accesso di una singola app.",
+              "text": "Apple, nella guida per controllare l’accesso all’hardware su iPhone, scrive: «Prima di poter utilizzare la fotocamera o il microfono su iPhone, le app devono chiedere la tua autorizzazione e spiegare il motivo per cui la stanno chiedendo.» L’esempio della guida è l’app di un social network che chiede la fotocamera per scattare e caricare foto. Lo stesso obbligo di chiedere vale, sulla stessa pagina, per la connessione Bluetooth, i sensori di movimento e per il fitness e i dispositivi sulla rete locale.",
               "version": 1
             }
           ]
@@ -112,7 +158,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sulla stessa pagina c’è il segnale visivo. Quando un’app usa la fotocamera, anche insieme al microfono, compare un indicatore verde. Quando usa il microfono senza la fotocamera, l’indicatore è arancione. In alto nel Centro di Controllo compare anche un avviso se un’app ha usato di recente fotocamera o microfono. Non è un diario completo. È un modo per accorgersi dell’uso mentre avviene, o subito dopo.",
+              "text": "L’elenco delle app che hanno chiesto l’accesso sta in Impostazioni, poi Privacy e sicurezza, poi la voce del sensore: Fotocamera, Microfono, e le altre. Si può attivare o disattivare l’accesso di una singola app. Sulla stessa pagina c’è il segnale visivo: «quando un’app utilizza la fotocamera (compreso quando la fotocamera e il microfono vengono usati insieme) viene visualizzato un indicatore verde. Quando un’app utilizza il microfono senza la fotocamera, viene visualizzato un indicatore arancione.» In alto nel Centro di Controllo compare un messaggio che indica se un’app è stata utilizzata di recente.",
               "version": 1
             }
           ]
@@ -123,7 +169,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Su Android la guida «Modificare le autorizzazioni app» avvisa che, sugli smartphone Pixel, alcuni passaggi funzionano solo da Android 11 in poi. Il percorso indicato è Impostazioni, App, l’app, Autorizzazioni. Per posizione, fotocamera e microfono le scelte sono quattro. «Sempre» esiste solo per la posizione: l’app può usarla anche quando non è aperta. «Consenti solo mentre l’app è in uso». «Chiedi ogni volta». «Non consentire». Da Impostazioni, Sicurezza e privacy, Privacy, Gestione autorizzazioni si vede lo stesso permesso su tutte le app, non una app alla volta.",
+              "text": "Su Android, la guida «Modificare le autorizzazioni app» avverte: «su smartphone Pixel, alcuni di questi passaggi funzionano soltanto su Android 11 e versioni successive.» Il percorso indicato è Impostazioni, App, l’app, Autorizzazioni. Per posizione, fotocamera e microfono la guida elenca queste scelte. «Sempre: solo per la posizione. L’app può usare l’autorizzazione in qualsiasi momento, anche quando non è in uso.» «Consenti solo mentre l’app è in uso: l’app può usare l’autorizzazione soltanto mentre è in uso.» «Chiedi ogni volta: ogni volta che la apri, l’app ti chiederà di usare l’autorizzazione e potrà usarla finché l’operazione con l’app non sarà completata.» «Non consentire: l’app non può utilizzare l’impostazione, neanche mentre è in uso.» Da Impostazioni, Sicurezza e privacy, Privacy, Gestione autorizzazioni si vede lo stesso permesso su tutte le app.",
               "version": 1
             }
           ]
@@ -134,7 +180,18 @@
           "children": [
             {
               "type": "text",
-              "text": "La guida elenca che cosa comporta concedere. Fotocamera: scattare foto e registrare video. Microfono: registrare l’audio. Contatti: accedere ai contatti. Posizione: accedere alla posizione del dispositivo. Foto e video, su una voce a parte: accedere a foto e video sul dispositivo. Sono descrizioni della guida, non una promessa che ogni app usi il permesso solo per la funzione che vedi sullo schermo.",
+              "text": "La guida dice che cosa comporta concedere. «Fotocamera: consente di scattare foto e registrare video.» «Microfono: consente di registrare l’audio.» «Contatti: consente di accedere ai tuoi contatti.» «Posizione: consente di accedere alla posizione del dispositivo.» «Foto e video», su una voce a parte: «consente di accedere a foto e video sul dispositivo.» Sono descrizioni della guida, non una promessa che ogni app usi il permesso solo per la funzione che vedi sullo schermo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il Garante, nella pagina sul microfono dello smartphone, scrive che un’app può chiedere l’accesso a sensori e funzionalità — fotocamera, microfono, geolocalizzazione — e a dati come l’archivio immagini, la rubrica e il calendario. Prima di accettare, la stessa pagina invita a chiedersi se quell’accesso è utile e indispensabile per l’uso che se ne farà, oppure se è meglio evitarlo. Se si concede, va letta prima l’informativa, per capire quali dati potranno essere raccolti, come, per quali fini e da chi.",
               "version": 1
             }
           ]
@@ -157,7 +214,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Su Android 12 e versioni successive, la guida per controllare se fotocamera e microfono sono accesi dice che un indicatore verde compare nell’angolo in alto a destra quando un’app li usa. Si scorre verso il basso e si tocca l’indicatore: un tocco mostra quale app o servizio, un altro apre la gestione delle autorizzazioni. La stessa guida avvisa che lo scorrimento può non funzionare su tutti i dispositivi. Dalle impostazioni rapide si può anche disattivare l’accesso alla fotocamera o al microfono per l’intero telefono, se il riquadro è presente.",
+              "text": "La guida per controllare se fotocamera e microfono sono accesi avverte: «alcuni di questi passaggi funzionano soltanto su Android 12 e versioni successive.» «Quando le app utilizzano la fotocamera o il microfono, nell’angolo in alto a destra dello schermo viene visualizzato un indicatore verde.» Si scorre verso il basso e si tocca l’indicatore: un tocco mostra quale app o servizio, un altro apre la gestione delle autorizzazioni. La stessa guida avvisa che lo scorrimento verso il basso potrebbe non funzionare su tutti i dispositivi. Dalle impostazioni rapide si può disattivare l’accesso alla fotocamera o al microfono, se il riquadro c’è.",
               "version": 1
             }
           ]
@@ -168,7 +225,7 @@
           "children": [
             {
               "type": "text",
-              "text": "C’è un interruttore più largo, nella guida delle autorizzazioni: Impostazioni, Sicurezza e privacy, Privacy, Controlli per la privacy, e lì si disattiva l’accesso alla fotocamera o al microfono. È diverso dal negare il permesso a una sola app. Spento lì, il sensore non è disponibile finché non lo riaccendi. Utile se presti il telefono per un pomeriggio. Da ricordare quando una videochiamata, dopo, non trova la camera.",
+              "text": "C’è un interruttore più largo, nella guida delle autorizzazioni. Il percorso è Impostazioni, Sicurezza e privacy, Privacy, Controlli per la privacy: lì si disattiva Accesso alla fotocamera o Accesso al microfono. È diverso dal negare il permesso a una sola app. Spento lì, il sensore non è disponibile finché non lo riaccendi. Utile se presti il telefono per un pomeriggio. Da ricordare quando una videochiamata, dopo, non trova la camera.",
               "version": 1
             }
           ]
@@ -179,7 +236,18 @@
           "children": [
             {
               "type": "text",
-              "text": "Per le app che non apri da un po’, la stessa guida indica, dentro l’app, la voce «Sospendi attività app se inutilizzata». La pagina di Google Play sulla Sicurezza dei dati, dal canto suo, dice che puoi permettere al telefono di rimuovere in automatico le autorizzazioni delle app inutilizzate. I nomi dei menu non coincidono parola per parola, e dipendono dalla versione. Il gesto è lo stesso: un’app ferma non tiene per sempre i permessi che le hai dato il giorno dell’installazione, se quella opzione è accesa.",
+              "text": "Il Garante, sulla stessa pagina, scrive che i sensori degli smartphone, e in particolare i microfoni, possono rimanere attivi anche quando non stiamo utilizzando il dispositivo. In questo modo, scrive, potrebbero essere utilizzati per raccogliere informazioni utilizzabili per diverse finalità anche da terzi, per esempio per attività di marketing. Non descrive una singola app. Descrive un motivo per rivedere un permesso già dato: si può disattivare, e lasciarlo acceso solo dove è indispensabile o quasi, come il microfono della messaggistica se si vogliono inviare messaggi vocali.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Per le app che non apri da un po’, la guida delle autorizzazioni indica, dentro l’app, la sezione «Impostazioni app inutilizzate» e l’opzione «Sospendi attività app se inutilizzata». La pagina di Google Play sulla Sicurezza dei dati dice che puoi consentire al telefono di rimuovere automaticamente le autorizzazioni per le app inutilizzate. I nomi dei menu non coincidono parola per parola, e dipendono dalla versione. Il gesto è lo stesso: un’app ferma non tiene per sempre i permessi dati il giorno dell’installazione, se quella opzione è accesa.",
               "version": 1
             }
           ]
@@ -202,7 +270,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Apple, nella pagina sulla privacy e sulla funzione Localizzazione pubblicata il 25 maggio 2026, scrive che la prima volta un’app deve chiedere l’autorizzazione e mostrare il motivo indicato dallo sviluppatore. Da iOS 13, iPadOS 13 e watchOS 6 puoi toccare «Consenti una volta»: l’accesso vale per quella sessione. Se chiudi e riapri, la domanda torna. Le app non usano la posizione finché non l’hanno chiesta e non l’hai data.",
+              "text": "Apple, nella pagina sulla privacy e sulla funzione Localizzazione, indica in calce: «Data di pubblicazione: 25 maggio 2026». La prima volta un’app deve chiedere l’autorizzazione e mostrare il motivo indicato dallo sviluppatore. La pagina scrive: «Con iOS 13 o versioni successive, iPadOS 13 o versioni successive e watchOS 6 o versioni successive, puoi toccare Consenti una volta per consentire a un’app di accedere ai dati di localizzazione solo per una sessione (Solo una volta).» Se chiudi e riapri, la domanda torna. «Le app non useranno la tua posizione finché non avranno chiesto e ricevuto la tua autorizzazione.»",
               "version": 1
             }
           ]
@@ -213,7 +281,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se consenti l’uso mentre l’app è in uso, l’app può poi chiedere lo sfondo. Quando lo sfondo è consentito, il dispositivo di tanto in tanto ti ricorda che l’app sta usando la posizione e te la mostra su una mappa, e ti chiede se continuare. Si cambia idea da Impostazioni, Privacy e sicurezza, Localizzazione. Con la funzione spenta, le app non possono usare la posizione dei servizi di localizzazione, né in primo piano né in background: diverse app, di Apple e di altri, rendono di meno. Un caso resta fuori, e la pagina lo dice per la sicurezza: in una chiamata di emergenza la posizione dell’iPhone può essere usata per i soccorsi anche se i servizi di localizzazione sono disattivati.",
+              "text": "Se consenti l’uso mentre l’app è in uso, l’app può poi chiedere lo sfondo. Quando lo sfondo è consentito, il dispositivo di tanto in tanto ti ricorda che l’app sta usando la posizione, te la mostra su una mappa e ti chiede se continuare. Si cambia idea da Impostazioni, Privacy e sicurezza, Localizzazione. Con la funzione spenta, le app non possono usare la posizione dei servizi di localizzazione, né in primo piano né in background. La pagina scrive che questo limiterà le prestazioni di diverse app Apple o di terze parti. Un caso resta fuori, e la pagina lo dice per la sicurezza: «Per scopi di sicurezza, le informazioni sulla posizione del tuo iPhone possono essere utilizzate in caso di chiamate di emergenza per facilitare i soccorsi, indipendentemente dall’attivazione dei servizi di localizzazione.»",
               "version": 1
             }
           ]
@@ -224,7 +292,35 @@
           "children": [
             {
               "type": "text",
-              "text": "Se consenti a un’app o a un sito di terzi di usare dati o posizione, accetti anche la loro informativa. Apple consiglia di leggerla, per capire come usano la posizione. Non è un adempimento da avvocato. È il motivo per cui «Consenti» su una mappa e «Consenti» su un gioco non sono la stessa frase: il testo che spiega il perché sta nella richiesta, ed è scritto dallo sviluppatore.",
+              "text": "Se consenti a un’app o a un sito di terzi di usare dati o la posizione attuale, accetti i termini e le procedure della loro politica sulla privacy. Apple consiglia di leggerla, per capire come usano la posizione. «Consenti» su una mappa e «Consenti» su un gioco passano dallo stesso pulsante: il testo che spiega il perché sta nella richiesta, ed è scritto dallo sviluppatore. Chiedere la posizione in continuazione, o chiedere la password del telefono, è il tema del pezzo sul ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/controllo-prime-relazioni-adolescenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "controllo nelle prime relazioni",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La pagina della Commissione europea sul portale Better Internet for Kids elenca, tra le impostazioni predefinite che le piattaforme dovrebbero includere, lo spegnimento di funzioni scritte così: «Geolocation», «Microphone and camera», «Contact syncing». Riguarda il disegno delle piattaforme. Sul telefono che hai in mano la scelta resta quella che compare alla richiesta, e si può cambiare dopo.",
               "version": 1
             }
           ]
@@ -247,7 +343,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Prima di installare da Google Play puoi aprire la sezione Sicurezza dei dati. Google scrive che gli sviluppatori la compilano per dire come l’app raccoglie, condivide e gestisce i dati. Vale per le app su Google Play, su Android 5 e successivi. Non vale, da sola, per un’app installata fuori dallo store. La sezione descrive la raccolta su tutte le versioni distribuite lì. Privacy e sicurezza possono variare per uso, regione ed età: per il dettaglio di una versione, la pagina rimanda al testo «Informazioni su questa app», all’informativa o ad altra documentazione.",
+              "text": "Prima di installare da Google Play puoi aprire la sezione Sicurezza dei dati. Google scrive che gli sviluppatori la usano per condividere informazioni sul modo in cui l’app gestisce i dati. «Le informazioni nella sezione Sicurezza dei dati si applicano solo alle app distribuite su Google Play. La sezione Sicurezza dei dati è disponibile solo su Android 5 e versioni successive.» Un’app installata fuori da Google Play resta fuori da quella sezione. La sezione descrive raccolta e condivisione su tutte le versioni distribuite lì. Privacy e sicurezza possono variare per uso, regione ed età: per il dettaglio di una versione, la pagina rimanda a «Informazioni su questa app», alle norme sulla privacy o ad altra documentazione.",
               "version": 1
             }
           ]
@@ -258,7 +354,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L’elenco dei permessi è un’altra cosa. È tecnico: che cosa l’app può chiedere, per esempio la rete o la fotocamera. Google scrive che può non coincidere con la Sicurezza dei dati. Tre ragioni, sulla stessa pagina: l’app tratta i dati sul dispositivo e non li raccoglie né li condivide; li raccoglie in un modo che non passa dai permessi; il tipo di dato non è tra quelli della sezione. Per questo le due schermate si leggono insieme, non una al posto dell’altra.",
+              "text": "L’elenco dei permessi è un’altra schermata. Google scrive che è basato su informazioni tecniche e che «È diverso dalla sezione Sicurezza dei dati». A volte le informazioni non coincidono. La pagina introduce «alcuni dei possibili motivi»: l’app accede ai dati per elaborarli sul dispositivo, ma non li raccoglie né li condivide; l’app raccoglie i dati con una modalità non gestita tramite le autorizzazioni; il tipo di servizio o di dati nell’elenco delle autorizzazioni non è incluso nella sezione Sicurezza dei dati. Si leggono insieme.",
               "version": 1
             }
           ]
@@ -269,7 +365,18 @@
           "children": [
             {
               "type": "text",
-              "text": "Una revisione di sicurezza indipendente, ancora su quella pagina, controlla le misure rispetto a uno standard globale. La fanno terze parti per conto degli sviluppatori. Non verifica che la dichiarazione nella Sicurezza dei dati sia accurata e completa. Il badge «Verificato» è un segnale ulteriore, e la pagina dice che al momento riguarda solo le app VPN. Tra i criteri ci sono le linee guida di sicurezza di Google Play, un test MASA di livello 2, almeno 90 giorni sullo store, almeno 10.000 installazioni e 250 recensioni. Un’app qualsiasi senza quel badge non è «non verificata» nel senso di pericolosa. Il badge non è il controllo generale di tutte le schede.",
+              "text": "Sulla revisione indipendente, la stessa pagina scrive: «Questa revisione indipendente convalida le misure di sicurezza dell’app a fronte di uno standard globale. Le organizzazioni di terze parti che effettuano la revisione lo fanno per conto degli sviluppatori. Questa revisione non verifica l’accuratezza e la completezza dell’informativa nella sezione Sicurezza dei dati dello sviluppatore.»",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il badge «Verificato», sempre lì: «Al momento, questo badge è disponibile solo per le app VPN.» La pagina premette: «l’elenco dei criteri non è esaustivo e non rappresenta tutti i criteri utilizzati per mostrare il badge.» Tra i criteri, con queste parole: «Completare un test di valutazione MASA (Mobile Application Security Assessment) di livello 2.» «Essere presente su Google Play da almeno 90 giorni.» «Avere almeno 10.000 installazioni e 250 recensioni.»",
               "version": 1
             }
           ]
@@ -292,7 +399,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La pagina Apple sulla privacy elenca, tra gli accessi che puoi rivedere in Impostazioni, anche contatti e foto. L’esempio della guida è un’app di messaggi che chiede i contatti per trovare chi usa la stessa app, e un social che chiede la fotocamera per scattare e caricare. Il permesso della fotocamera fa fare lo scatto dentro l’app. Pubblicare la foto, e soprattutto pubblicare la foto di un figlio, è una decisione successiva: ne parliamo nello ",
+              "text": "La pagina Apple sulla privacy elenca, tra gli accessi che puoi rivedere in Impostazioni, anche contatti e foto. L’esempio è un’app di messaggi che chiede i contatti per trovare chi usa la stessa app, e un social che chiede la fotocamera per scattare e caricare. Il permesso della fotocamera fa fare lo scatto dentro l’app. Pubblicare la foto di un figlio è una decisione successiva: ne parliamo nello ",
               "version": 1
             },
             {
@@ -303,6 +410,34 @@
                 {
                   "type": "text",
                   "text": "sharenting",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il vademecum del Garante «La scuola a prova di privacy» scrive che gli studenti e gli altri membri della comunità scolastica non possono diffondere audio, foto e video, per esempio pubblicandoli su Internet, senza avere prima informato adeguatamente e aver ottenuto l’esplicito consenso delle persone coinvolte. Il confine, in una chat di classe, tra messaggi dei privati e attività della scuola sta nel pezzo sulle ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "chat di classe",
                   "version": 1
                 }
               ]
@@ -337,7 +472,52 @@
             },
             {
               "type": "text",
-              "text": ". Un permesso rivisto il sabato non è un’app che legge i messaggi di nascosto. Se il telefono è di un ragazzo, la revisione si fa con lui davanti, sullo schermo che è suo. Il menu non è un segreto da conoscere al posto suo.",
+              "text": ". Un permesso rivisto insieme non è la lettura nascosta dei messaggi. Se il telefono è di un ragazzo, la revisione si fa con lui davanti, sullo schermo che è suo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "L’app che chiede la scuola",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il vademecum scrive: «Le scuole che utilizzano sistemi di didattica a distanza nell’ambito delle proprie finalità istituzionali non devono chiedere il consenso al trattamento dei dati di studenti, genitori e docenti.» Devono però informare, con un linguaggio comprensibile anche dai minori. Le finalità, sulla stessa scheda, restano limitate all’erogazione della didattica a distanza. Se la piattaforma tratta dati per conto della scuola, il rapporto con il fornitore va regolato e i dati usati solo per finalità didattiche.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sulle videolezioni: «Non è invece ammessa la videoregistrazione della lezione in cui si manifestano le dinamiche di classe, neanche qualora si utilizzino piattaforme per la didattica a distanza.» Gli istituti, nell’autonomia scolastica, possono regolamentare o anche inibire l’utilizzo di telefonini e altri strumenti in grado di registrare immagini e voci. Sul registro elettronico la stessa pagina scrive che le funzionalità, adeguatamente configurate, possono consentire la condivisione di materiali didattici, la realizzazione e consultazione di webinar o videolezioni e il dialogo tra docenti, studenti e famiglie, «limitando il ricorso a piattaforme che offrono anche molteplici ulteriori servizi, non sempre specificamente rivolti alla didattica.»",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sul telefono, fotocamera e microfono sono i sensori di una videolezione: la guida Android li descrive come lo scatto, il video e la registrazione dell’audio. Posizione e contatti sono voci distinte sulla stessa guida. Il vademecum lega le finalità della piattaforma alla didattica. Se l’app della scuola chiede anche posizione o contatti, la domanda da fare a scuola è a che cosa servono. Sul telefono, finché la risposta non c’è, si può lasciare «Chiedi ogni volta» o «Non consentire».",
               "version": 1
             }
           ]
@@ -360,7 +540,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un solo permesso, non tutti. Su iPhone: Impostazioni, Privacy e sicurezza, e una voce tra Microfono, Fotocamera, Localizzazione, Contatti. Su Android: Gestione autorizzazioni, stessa voce. Per ogni app in elenco, una domanda.",
+              "text": "Un solo permesso. Su iPhone: Impostazioni, Privacy e sicurezza, e una voce tra Microfono, Fotocamera, Localizzazione, Contatti. Su Android: Gestione autorizzazioni, stessa voce. Per ogni app in elenco, una domanda.",
               "version": 1
             }
           ]
@@ -412,111 +592,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se la risposta alla prima è no, spegni quel permesso. Se non sai dirlo, lascia «Chiedi ogni volta» dove il sistema lo offre, e alla prossima richiesta leggi la riga del perché prima del pulsante. Non è una pulizia di un pomeriggio. È un permesso a settimana, finché l’elenco non è più una sorpresa.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il puntino verde significa che mi stanno spiando?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. Su iPhone, la pagina Apple sull’accesso all’hardware dice che l’indicatore verde compare quando un’app usa la fotocamera, anche insieme al microfono. L’arancione compare quando usa il microfono senza la fotocamera. Su Android 12 e successivi, la guida dice che un indicatore verde in alto a destra compare quando un’app usa fotocamera o microfono: si scorre verso il basso e si tocca per vedere quale app è. È un segnale che l’accesso è in corso, non la prova di un’app nascosta.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "«Solo mentre è in uso» basta per la posizione?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Dipende da che cosa deve fare l’app in quel momento. Su iPhone, da iOS 13, puoi scegliere «Consenti una volta»: vale per quella sessione, e alla riapertura l’app chiede di nuovo. Se consenti l’uso mentre l’app è in primo piano, può chiederti anche lo sfondo: il telefono, di tanto in tanto, ti mostra che la posizione è in uso e ti chiede se continuare. Su Android, «Sempre» esiste solo per la posizione. «Consenti solo mentre l’app è in uso» e «Chiedi ogni volta» sono le alternative. Una mappa durante il percorso ha una ragione. Un gioco che vuole la posizione sempre, no, finché non sai dirla.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La sezione Sicurezza dei dati su Google Play è un controllo pubblico?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. Google scrive che quella sezione è compilata dagli sviluppatori e vale per le app distribuite su Google Play, da Android 5 in poi. È diversa dall’elenco tecnico dei permessi. Una revisione di sicurezza indipendente, sulla stessa pagina, non verifica che la dichiarazione sia accurata e completa. Il badge «Verificato», sempre su quella pagina, al momento è solo per le app VPN e ha criteri suoi, tra cui un test MASA di livello 2. Non è un timbro su tutte le app.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se tolgo il microfono, l’app smette di funzionare?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Smette la funzione che usa il microfono. Il resto dipende dall’app: la guida Android non promette che ogni app resti intera. Puoi negare il permesso e vedere che cosa si ferma. Se si ferma solo una funzione che non usi, il permesso può restare spento. Se l’app non ti serve senza quel sensore, la scelta è se tenerla. Togliere il permesso non cancella i dati già raccolti: la pagina di Google Play dice che, se dall’app non puoi chiedere la cancellazione, puoi contattare lo sviluppatore.",
+              "text": "Se la risposta alla prima è no, spegni quel permesso. Se non sai dirlo, lascia «Chiedi ogni volta» dove il sistema lo offre, e alla prossima richiesta leggi la riga del perché prima del pulsante. Non è la pulizia di un pomeriggio. È un permesso a settimana, finché l’elenco non è più una sorpresa.",
               "version": 1
             }
           ]
@@ -528,5 +604,5 @@
       "version": 1
     }
   },
-  "readingTime": 10
+  "readingTime": 11
 }
