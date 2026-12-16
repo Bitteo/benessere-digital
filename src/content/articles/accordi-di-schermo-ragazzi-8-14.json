@@ -5,7 +5,7 @@
   "cover": "/images/covers/accordi-di-schermo-ragazzi-8-14.png",
   "coverAlt": "Illustrazione editoriale a linee: riunione di famiglia al tavolo con bambini, foglietti adesivi e telefono spento.",
   "publishedAt": "2026-09-30T09:00:00.000+02:00",
-  "updatedAt": "2026-10-12T09:00:00.000+02:00",
+  "updatedAt": "2026-12-16T09:00:00+01:00",
   "authorSlugs": [
     "matteo-foroni"
   ],
@@ -17,71 +17,74 @@
   "status": "published",
   "seo": {
     "metaTitle": "Accordi di schermo 8–14: regole che reggono",
-    "metaDescription": "Accordi di schermo per ragazzi 8–14 anni: orari, camera e conseguenze senza vergogna. Un metodo da co-progettare, non da imporre."
+    "metaDescription": "Come scrivere accordi di schermo in famiglia: zone senza telefono, tempi di intrattenimento e cosa fare se il foglio non regge."
   },
   "sources": [
     {
       "title": "Munzer, Parga-Belinkie, Milkovich e colleghi — Digital Ecosystems, Children, and Adolescents (2026)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122503/",
-      "note": "Pediatrics, 157(2), e2025075320. Febbraio 2026, pubblicato online il 20 gennaio 2026. DOI 10.1542/peds.2025-075320. Policy statement dell’American Academy of Pediatrics, Council on Communications and Media. Per le famiglie: un Family Media Plan discusso con tutta la famiglia; zone senza telefono ai pasti, in camera, nell’ora prima di dormire e durante i compiti; un solo schermo alla volta. Se si vuole un numero, lo si discute sulla routine: per i bambini in età scolare e gli adolescenti indica da 1 a 2 ore al giorno o di più di media di intrattenimento, non scolastici. Contano di più la qualità dei contenuti e sonno, gioco, movimento, lettura. Controlli genitoriali nel piano. Niente schermi nell’ora prima del sonno, niente dispositivi in camera, Non disturbare di notte. Sul primo telefono: la ricerca non indica un’età unica. Nel riassumere gli studi usa 6–12 anni e 13–18. Il corpo dello statement dice che la ricerca è in gran parte osservazionale. Non è un trial sugli accordi di casa e non misura se pochi limiti tengono. Scade dopo 5 anni se non viene riconfermato."
-    },
-    {
-      "title": "HealthyChildren — Helping Kids Thrive in a Digital World (3 giugno 2026)",
-      "url": "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx",
-      "note": "Pagina di Tiffany Munzer per le famiglie, sullo stesso policy del 2026. Aggiornata il 3 giugno 2026. Oltre i minuti: qualità, contesto, conversazione. Zone senza schermo: camera e pasti, soprattutto nell’ora prima di dormire. Posare il proprio telefono a tavola e prima di dormire. I controlli genitoriali stanno insieme al Family Media Plan. Sul primo telefono: gli studi non indicano un’età sicura. Non è il testo del policy e non aggiunge un’età per l’accordo scritto."
+      "note": "Pediatrics. 2026 Feb 1;157(2):e2025075320. DOI 10.1542/peds.2025-075320. Policy statement dell’AAP. Family Media Plan per discutere i confini con tutta la famiglia. Zone senza telefono ai pasti, in camera, un’ora prima di dormire e durante i compiti; un solo schermo alla volta. Controlli genitoriali su tempo, download, contatti e acquisti. Niente schermi nell’ora prima del sonno, niente dispositivi in camera, Non disturbare di notte. Se si vuole un numero: da meno di 1 ora al giorno per toddlers e preschoolers fino a 1–2 ore al giorno, o anche di più, di media di intrattenimento non legati alla scuola, per bambini in età scolare e adolescenti. Il tempo può variare da bambino a bambino, tra famiglia, bisogni, sere di scuola e weekend. La ricerca non indica un’età specifica per il primo smartphone. Nel testo, school-aged children sono i 6–12 anni e teenagers i 13–18. La scienza del campo è in gran parte osservazionale: le associazioni sono correlazionali. Gli statement AAP scadono dopo 5 anni se non sono riconfermati, rivisti o ritirati."
     },
     {
       "title": "HealthyChildren — How to Make a Family Media Plan (20 gennaio 2026)",
       "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
-      "note": "Pagina aggiornata il 20 gennaio 2026. Regole che stanno nella famiglia, discusse con i ragazzi. Esempi: zone senza schermo a tavola, durante i compiti e prima di dormire; un solo schermo; spegnere autoplay e notifiche; contenuti di qualità; controlli genitoriali; spazio per sonno e gioco. Il piano include ogni membro, adulti compresi. Si rivede spesso, all’inizio della scuola, d’estate e nelle vacanze, e cambia con l’età. Non dice che un regolamento imposto crolla in una settimana."
+      "note": "Pagina aggiornata il 20 gennaio 2026 (Last Updated 1/20/2026). Discutere le regole con i ragazzi. Zone senza schermo a tavola, durante i compiti e prima di dormire. Regola di un solo schermo alla volta. Spegnere autoplay e notifiche. Un piano per ogni membro, compreso chi lo scrive, che è un modello delle abitudini digitali. Rivedere all’inizio della scuola, d’estate e nelle vacanze. Il piano evolve con la crescita. Non confronta un regolamento imposto con un piano discusso."
     },
     {
       "title": "AAP Center of Excellence — How to Use the 5 Cs of Media Use (26 aprile 2024)",
       "url": "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/how-to-use-the-5-cs-of-media-use-tips-for-pediatric-clinicians/",
-      "note": "Promemoria per parlare di schermi: Child, Content, Calm, Crowding Out, Communication. Pagina del 26 aprile 2024. Content: la pagina scrive che la ricerca sulla qualità dei contenuti orienta il rapporto con i media; questo articolo non riapre quegli studi. Calm: se il media è l’unica strategia per emozioni forti o per addormentarsi, proporre altro. Crowding Out: invece delle ore, chiedere che cosa lo schermo sta togliendo, come sonno, tempo fuori, tempo insieme. Communication: parlarne spesso, con domande, non in un discorso unico. Moreno e colleghi 2024 scrivono che sul tool serve ancora ricerca. Non è un intervento già valutato."
+      "note": "Last Updated 04/26/2024. I 5 C: Child, Content, Calm, Crowding Out, Communication. Al posto di chiedere quante ore, chiedere se lo schermo sta togliendo tempo insieme, sonno o tempo fuori. Se il media è l’unica strategia per emozioni forti o per addormentarsi, proporre altro. Content: la pagina scrive che la qualità dei contenuti orienta il rapporto con i media; questo articolo non riapre quegli studi. La valutazione dello strumento non è in questa pagina."
     },
     {
       "title": "Moreno, Binger, Zhao e Eickhoff — Effect of a Family Media Use Plan (2021)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7835954/",
-      "note": "JAMA Pediatrics, 2021, volume 175, numero 4. Pubblicato online il 25 gennaio 2021. DOI 10.1001/jamapediatrics.2020.5629. Trial randomizzato. 1520 coppie genitore-adolescente; età media dei ragazzi 14,5 anni (deviazione standard 1,6), arruolati fra i 12 e i 17 anni. Follow-up a circa due mesi. Rispetto delle regole riferito dagli adolescenti: differenza tra i gruppi −0,1 (intervallo di confidenza al 95% da −1,1 a 0,9). Nessuna differenza su sonno, attività fisica e depressione. L’importanza percepita della tecnologia era più bassa nel gruppo che aveva compilato il piano (scala ADTI, differenza −2,2; intervallo di confidenza al 95% da −4,2 a −0,2): non è il rispetto delle regole. Perdite al follow-up vicine alla metà del campione. Questionari, pannello online. Non è la fascia 8–11 anni. Non dimostra che un accordo negoziato regga di più."
+      "note": "JAMA Pediatr. 2021 Jan 25;175(4):1–9. DOI 10.1001/jamapediatrics.2020.5629. Trial randomizzato sul piano del 2016. 1520 coppie genitore-adolescente; età media 14,5 anni (deviazione standard 1,6); arruolati fra i 12 e i 17 anni. Il gruppo di controllo è stato ricontattato 2 mesi dopo. Rispetto delle regole riferito dagli adolescenti: differenza tra i gruppi −0,1 (intervallo di confidenza al 95% da −1,1 a 0,9). Nessuna differenza statisticamente significativa su sonno, attività fisica e depressione. Scala ADTI: differenza −2,2 (intervallo di confidenza al 95% da −4,2 a −0,2). Le perdite al follow-up si avvicinavano al 50%. Questionari, pannello online. Non dimostra che un accordo negoziato regga di più."
     },
     {
       "title": "Moreno, Radesky, Walsh e Tomopoulos — The Family Media Plan (2024)",
       "url": "https://reachoutandread.org/wp-content/uploads/2025/06/Moreno_2024.pdf",
-      "note": "Pediatrics, 154(6), e2024067417. DOI 10.1542/peds.2024-067417. PDF aperto di Reach Out and Read dello stesso articolo, segnato Free su Pediatrics. Racconta il piano del 2016 e la riedizione del 2022. Sul trial del 2021: non ha aumentato il rispetto delle regole. Tra le spiegazioni possibili, famiglie che sceglievano troppe regole, difficili da ricordare e da far rispettare. Per questo il piano rivisto chiede poche aree per volta e si può riaprire. Dal 2022 gli adulti sono nel piano: i confini valgono anche per i genitori. Gli autori scrivono che la ricerca sull’efficacia è ancora indietro, e che i 5 C vanno ancora valutati. Non è un trial nuovo."
+      "note": "Pediatrics. 2024;154(6):e2024067417. DOI 10.1542/peds.2024-067417. PDF aperto di Reach Out and Read dello stesso articolo. Sul trial del 2021: non ha aumentato il rispetto delle regole. Tra le spiegazioni possibili, famiglie che sceglievano così tante regole da rendere difficile ricordarle, controllarle e farle rispettare. Per questo dal 2022 il piano chiede poche aree per volta e si può riaprire. Dal 2022 gli adulti sono nel piano: obiettivi e confini valgono anche per genitori e caregiver. Ciascun membro può inserire la propria età, dai più piccoli agli adulti. Gli autori scrivono che sull’efficacia del piano, e sui 5 C, serve ancora ricerca."
     },
     {
       "title": "Bull e colleghi — WHO guidelines on physical activity and sedentary behaviour (2020)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/",
-      "note": "British Journal of Sports Medicine, 2020, 54, 1451–1462. DOI 10.1136/bjsports-2020-102955. Linee guida OMS. Per i 5–17 anni: limitare il tempo sedentario, in particolare lo schermo ricreativo. Le prove non bastano per una soglia precisa di minuti. Raccomandazione forte, certezza bassa. Più tempo sedentario è associato, in questa sintesi, a esiti peggiori su fitness, salute cardiometabolica, adiposità, comportamento e durata del sonno: sono associazioni, non un tetto di ore per gli accordi di casa. L’attività fisica (in media almeno 60 minuti al giorno di intensità moderata-vigorosa) non è il tema di questo articolo."
+      "note": "Br J Sports Med. 2020 Nov 23;54(24):1451–1462. DOI 10.1136/bjsports-2020-102955. Per i bambini e gli adolescenti di 5–17 anni: limitare il tempo sedentario, in particolare lo schermo ricreativo. Le prove non bastano per una soglia precisa. La raccomandazione sul comportamento sedentario è forte, su prove a certezza bassa. Quantità più alte di sedentarietà sono associate, in questa sintesi, a esiti peggiori su fitness, salute cardiometabolica, adiposità, condotta e comportamento prosociale, e durata del sonno. Sono associazioni, non un tetto di ore per gli accordi di casa."
     },
     {
       "title": "ISS — FAQ di benessereinrete",
       "url": "https://benessereinrete.iss.it/faq",
-      "note": "Pagine del Centro Nazionale Dipendenze e Doping dell’Istituto Superiore di Sanità. Tre risposte usate qui. «È utile togliere telefono o computer come punizione?»: di solito no, se è improvviso e senza accordo; può aumentare il conflitto e i comportamenti nascosti; meglio regole chiare, condivise e spiegate; una sospensione può essere utile se interferisce con sonno, scuola, relazioni o sicurezza, ed è proporzionata, prevedibile, dentro un accompagnamento. «Come posso parlare con mio figlio dell’uso di Internet senza creare conflitto?»: momento tranquillo, senza giudizi né frasi colpevolizzanti; coinvolgerlo in regole chiare e realistiche può ridurre il conflitto. «Come si può prevenire una dipendenza da Internet?»: regole condivise, coerenti e spiegate sono più utili di divieti rigidi; il solo controllo del tempo è meno promettente senza educazione, dialogo e autoregolazione. Sono sintesi dell’ISS, che cita review: non sono un trial sugli accordi 8–14. Le altre FAQ della pagina (sonno, IA, FOMO) non sono riprese nell’articolo."
+      "note": "Pagine del Centro Nazionale Dipendenze e Doping dell’Istituto Superiore di Sanità. «È utile togliere telefono o computer come punizione?»: di solito no, se è improvviso e senza spiegazioni né accordo; può aumentare il conflitto e i comportamenti nascosti; meglio regole chiare, condivise e spiegate; una sospensione può essere utile se interferisce con sonno, scuola, relazioni o sicurezza, ed è proporzionata, prevedibile, dentro un accompagnamento. «Come posso parlare con mio figlio dell’uso di Internet senza creare conflitto?»: momento tranquillo, senza giudizi né frasi colpevolizzanti; coinvolgerlo in regole chiare e realistiche può ridurre il conflitto. «Come si può prevenire una dipendenza da Internet?»: regole condivise, coerenti e spiegate sono più utili di divieti rigidi; il solo controllo del tempo è meno promettente senza educazione, dialogo e autoregolazione. Non sono un trial sugli accordi di casa."
     },
     {
       "title": "Bozzola e colleghi — Digital media exposure and pediatric health (2026)",
-      "url": "https://ijponline.biomedcentral.com/articles/10.1186/s13052-026-02198-6",
-      "note": "Italian Journal of Pediatrics, 52, 30. Pubblicato il 23 gennaio 2026. DOI 10.1186/s13052-026-02198-6. Revisione della Commissione Dipendenze Digitali della Società Italiana di Pediatria, aperta. Raccomandazioni usate qui: rinviare lo smartphone personale almeno fino ai 13 anni; evitare l’accesso a Internet senza supervisione prima dei 13 e abilitare i controlli genitoriali dopo; niente dispositivi durante i pasti, prima di dormire e in camera. La conclusione indica anche l’ora prima del sonno. Il resto della revisione (obesità, miopia, neuroimaging, cyberbullismo) non è ripreso nell’articolo. Sono raccomandazioni della commissione su una letteratura in gran parte associativa, non un trial su un foglio firmato in cucina."
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910747/",
+      "note": "Ital J Pediatr. 2026 Jan 23;52:30. DOI 10.1186/s13052-026-02198-6. Testo aperto su PMC della revisione della Commissione Dipendenze Digitali della Società Italiana di Pediatria. Raccomandazioni usate qui: rinviare lo smartphone personale almeno fino ai 13 anni e usare modelli semplificati fino ai 18; evitare Internet senza supervisione prima dei 13 e abilitare i controlli genitoriali dopo; rimandare i social idealmente fino ai 18 anni, e non prima dei 14; niente dispositivi durante i pasti, prima di dormire e in camera. La conclusione precisa anche l’ora prima del sonno. Le parti della revisione sugli esiti di salute non sono riprese nell’articolo. Sono raccomandazioni della commissione, non un trial su un foglio firmato in cucina."
     }
   ],
   "faq": [
     {
-      "question": "A che età ha senso un accordo scritto?",
-      "answer": "L’AAP non fissa un’età per il foglio firmato. Nel policy del 2026 scrive che la ricerca non indica neppure un’età unica per il primo smartphone: dipende dal ragazzo. La Società Italiana di Pediatria, nella revisione pubblicata nel 2026, raccomanda invece di rinviare lo smartphone personale almeno fino ai 13 anni e di evitare un accesso a Internet senza supervisione prima di quell’età. Sono due indicazioni diverse, non una soglia degli 8 anni. Verso gli 8, se lo schermo è quotidiano, un foglio corto può rendere visibile una routine: è un modo di casa. Dopo i 14 può accorciarsi, se pasti, camera e l’ora prima del sonno restano. Il piano si rivede quando il ragazzo cambia."
+      "question": "Come si scrive un accordo di schermo che la famiglia possa rileggere?",
+      "answer": "L’AAP, nel policy del 1° febbraio 2026, chiede un Family Media Plan discusso con tutta la famiglia: zone senza telefono ai pasti, in camera, nell’ora prima di dormire e durante i compiti, un solo schermo alla volta. La pagina aggiornata il 20 gennaio 2026 aggiunge di parlarne con i ragazzi, di includere anche gli adulti e di rivedere il piano all’inizio della scuola, d’estate e nelle vacanze. Moreno e colleghi, nel 2024, ricordano che la revisione del 2022 invita a scegliere poche aree per volta. Nel trial del 2021, compilare il piano del 2016 non ha aumentato il rispetto delle regole riferito dai ragazzi."
     },
     {
-      "question": "Funziona anche se i genitori usano il telefono a tavola?",
-      "answer": "L’AAP scrive zone senza telefono ai pasti per tutta la famiglia. La pagina per i genitori chiede di posare il proprio telefono a tavola e prima di dormire. Non misura che cosa succede se l’adulto resta connesso. Il Family Media Plan rivisto nel 2022 include anche gli adulti, così il confine vale per chi lo scrive. Un’eccezione, il lavoro o un familiare, va detta e scritta. Due regole diverse e non dette non sono nel piano."
+      "question": "Quante ore ha senso scrivere?",
+      "answer": "L’OMS, per i bambini e gli adolescenti di 5–17 anni, chiede di limitare il tempo sedentario, soprattutto lo schermo ricreativo, e scrive che le prove non bastano per una soglia precisa. La raccomandazione è forte, la certezza delle prove è bassa. L’AAP, se la famiglia vuole un numero, parla di limiti che possono andare da meno di 1 ora al giorno per toddlers e preschoolers fino a 1–2 ore al giorno, o anche di più, di media di intrattenimento non legati alla scuola, per bambini in età scolare e adolescenti. La quantità può cambiare da bambino a bambino e tra sere di scuola e weekend. Contano di più i contenuti di qualità e sonno, gioco, movimento, lettura. «Meno di 1 ora» non è, in quella frase, la soglia dei 6–12 anni né dei 13–18."
     },
     {
-      "question": "Cosa fare se il ragazzo non vuole firmare?",
-      "answer": "Non è un rogito, e non c’è uno studio sulla firma. Il piano dell’AAP è una conversazione sui confini. Potete scrivere: «Queste tre regole le teniamo in casa. Tu aggiungi un pezzo tuo entro venerdì.» Il bordo che le pagine pubbliche indicano è sonno, pasti, camera, compiti. Il come può essere suo. Se rifiuta tutto, è un conflitto di relazione, non di font del PDF."
+      "question": "Compiti e scuola sono un’eccezione al tetto di ore?",
+      "answer": "Nel senso stretto della frase dell’AAP, sì: il tratto di 1–2 ore al giorno, o anche di più, riguarda i media di intrattenimento, non quelli legati alla scuola. I compiti restano però una zona senza telefono, con un solo schermo alla volta. La chat di classe non è, in quelle pagine, un’eccezione automatica: va scritta a parte, se in casa serve. L’orario di spegnimento non è fissato: la soglia scritta è l’ora prima di dormire."
     },
     {
-      "question": "I filtri e il controllo genitori sostituiscono l’accordo?",
-      "answer": "No. L’AAP li mette nel piano, insieme alle zone senza schermo. La Società Italiana di Pediatria li indica dopo i 13 anni, insieme a un uso accompagnato prima. Non c’è, nelle fonti di questo pezzo, una misura di quanto in fretta si aggirano. Se usate un controllo, ditelo: una regola nascosta non è una regola condivisa."
+      "question": "Che cosa fare se l’accordo salta?",
+      "answer": "Prima si riapre, non si alza la pena a caldo. Il trial del 2021, su 1520 coppie con ragazzi dai 12 ai 17 anni, non ha trovato differenze significative nel rispetto delle regole: il gruppo di controllo è stato ricontattato 2 mesi dopo e la differenza tra i gruppi è stata −0,1 (intervallo di confidenza al 95% da −1,1 a 0,9). Gli autori del 2024 mettono tra le spiegazioni possibili un elenco di regole troppo lungo. L’ISS scrive che togliere il dispositivo di colpo, senza spiegazioni e senza un accordo, di solito non è la strada più utile e può aumentare conflitto e comportamenti nascosti. Una sospensione può essere utile se lo schermo interferisce con sonno, scuola, relazioni o sicurezza, se è proporzionata, prevedibile e dentro un accompagnamento."
+    },
+    {
+      "question": "Se i fratelli hanno età diverse, l’accordo è uno solo?",
+      "answer": "Il piano può avere una voce per persona. Moreno e colleghi, nel 2024, descrivono un piano in cui ciascun membro inserisce la propria età, dai più piccoli agli adulti. L’AAP scrive che il tempo di schermo può variare da bambino a bambino, e nel testo distingue i 6–12 anni dai 13–18. La ricerca, nello stesso statement, non indica un’età specifica per il primo smartphone. La SIP raccomanda di rinviare lo smartphone personale almeno fino ai 13 anni, di usare modelli semplificati fino ai 18, di evitare Internet senza supervisione prima dei 13, di abilitare i controlli genitoriali dopo, e di rimandare i social idealmente fino ai 18 anni e non prima dei 14. I confini di pasti, camera e ora prima del sonno restano per tutti."
+    },
+    {
+      "question": "Le regole valgono anche per gli adulti?",
+      "answer": "Sì, nel disegno del piano. Dal 2022 gli adulti sono membri del Family Media Plan perché obiettivi e confini tecnologici valgono anche per genitori e caregiver. La pagina del 20 gennaio 2026 chiede un piano per ogni membro, compreso chi lo scrive, e ricorda che l’adulto è un modello. Le zone senza telefono ai pasti, nello statement del 2026, sono per tutta la famiglia. Non c’è, in queste fonti, una misura di che cosa succede se a tavola il telefono resta solo in mano all’adulto. Un’eccezione, il lavoro o un familiare, va detta mentre si scrive."
     }
   ],
   "content": {
@@ -94,7 +97,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sabato avete stampato un «regolamento famiglia». Orari, app vietate, niente telefono a tavola. Lunedì è sul frigo. Mercoledì è già un’arma: «Ma tu hai detto…». Venerdì il ragazzo di dodici anni ha tre eccezioni e voi siete stanchi di fare i poliziotti. Le regole non sono stupide. Un regolamento imposto dura quanto la vostra energia serale.",
+              "text": "Sabato avete stampato un regolamento di famiglia. Orari, app vietate, niente telefono a tavola. Lunedì è sul frigo. Mercoledì è già un’arma: «Ma tu hai detto…». Il ragazzo ha già delle eccezioni e voi siete stanchi di fare i poliziotti. Le regole non sono stupide. Un regolamento imposto dura quanto la vostra energia serale.",
               "version": 1
             }
           ]
@@ -105,7 +108,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se vi riconoscete, non siete «genitori deboli». Tra gli 8 e i 14 anni lo schermo è compiti, chat di classe, calcio, e a volte l’unico posto in cui un preadolescente si sente al passo. Un accordo di schermo serve se regge un martedì, non se vince una riunione.",
+              "text": "Se vi riconoscete, non siete «genitori deboli». A quest’età lo schermo è compiti, chat di classe, sport, e a volte l’unico posto in cui un preadolescente si sente al passo. Un accordo di schermo serve se regge un martedì, non se vince una riunione.",
               "version": 1
             }
           ]
@@ -128,7 +131,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L’American Academy of Pediatrics, nel policy statement di febbraio 2026, chiede un Family Media Plan discusso con tutta la famiglia. Le zone senza telefono che indica sono i pasti, la camera, i compiti e l’ora prima di dormire, con un solo schermo alla volta. I controlli genitoriali stanno nel piano. La pagina per costruire il piano, aggiornata il 20 gennaio 2026, aggiunge di parlarne con i ragazzi, di includere anche gli adulti e di rivederlo all’inizio della scuola o nelle vacanze. Quelle pagine non dicono che pochi limiti negoziati «tengono».",
+              "text": "L’American Academy of Pediatrics, nel policy statement uscito su Pediatrics il 1° febbraio 2026, chiede di creare un Family Media Plan per discutere i confini sui media digitali con tutta la famiglia. Le zone senza telefono che indica sono i pasti, la camera, l’ora prima di dormire e i compiti, con un solo schermo alla volta. I controlli genitoriali stanno nel piano: tempo, download, contatti, acquisti. Lo stesso testo dice che la ricerca in questo campo è in gran parte osservazionale e che le associazioni trovate negli studi sono correlazionali: questo limita la possibilità di trarre conclusioni causali.",
               "version": 1
             }
           ]
@@ -139,7 +142,18 @@
           "children": [
             {
               "type": "text",
-              "text": "I regolamenti «da frigo» falliscono per motivi banali, non morali:",
+              "text": "La pagina per costruire il piano, aggiornata il 20 gennaio 2026, chiede di discuterne con i ragazzi, di scrivere un piano per ogni membro della famiglia, chi lo scrive compreso, e di rivederlo all’inizio dell’anno scolastico, d’estate e nelle vacanze. Quelle pagine non dicono che pochi limiti negoziati «tengono».",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "I regolamenti «da frigo» si inceppano per motivi pratici, non morali:",
               "version": 1
             }
           ]
@@ -162,7 +176,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Voi siete su WhatsApp a tavola «perché è la nonna». Il ragazzo vede la regola, non l’eccezione. Serve la stessa regola, o una differenza detta ad alta voce.",
+                  "text": "Voi siete su WhatsApp a tavola «perché è la nonna». Il ragazzo vede la regola, non l’eccezione. Il piano dell’AAP è per tutta la famiglia. La pagina del 20 gennaio 2026 chiede che ci sia anche chi lo scrive, e ricorda che l’adulto è un modello delle abitudini digitali.",
                   "version": 1
                 }
               ]
@@ -173,13 +187,13 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Troppe regole, nessuna verificabile. ",
+                  "text": "Troppe regole. ",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": "«Niente social, niente YouTube dopo le 21, niente chat ai compiti, massimo un’ora, solo il weekend.» Non è un accordo. È un lavoro a tempo pieno.",
+                  "text": "Moreno e colleghi, nel pezzo del 2024 sul Family Media Plan, mettono tra le spiegazioni possibili del trial del 2021 il fatto che le famiglie avessero scelto così tante regole da rendere difficile ricordarle, controllarle e farle rispettare. Per questo la revisione del 2022 invita a scegliere poche aree per volta e a tornare sul piano.",
                   "version": 1
                 }
               ]
@@ -196,24 +210,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "«Sei dipendente», in cucina o davanti a un fratello, chiude la trattativa. Il ragazzo difende lo schermo perché sta difendendo sé stesso.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Il «perché l’ho detto io» nudo. ",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": "L’AAP non dice che a 8 anni un limite rassicura e a 13 diventa una sfida. Chiede di seguire l’età e di parlarne. Senza un perché e senza un pezzo suo, la regola resta un ordine. Non è, nelle fonti, la prova che sia sviluppo o maleducazione.",
+                  "text": "«Sei dipendente», in cucina o davanti a un fratello, chiude la trattativa. L’Istituto Superiore di Sanità, nelle FAQ di benessereinrete, chiede di evitare giudizi, accuse e frasi colpevolizzanti, e di scegliere un momento tranquillo.",
                   "version": 1
                 }
               ]
@@ -226,7 +223,18 @@
           "children": [
             {
               "type": "text",
-              "text": "Una certezza, qui, non c’è. Un trial del 2021 ha fatto compilare il Family Media Plan del 2016 a 1520 coppie genitore-adolescente, ragazzi dai 12 ai 17 anni. Circa due mesi dopo, il rispetto delle regole riferito dai ragazzi non era diverso da chi il piano non lo aveva compilato. Gli autori del pezzo del 2024, che raccontano la revisione del piano, mettono tra le spiegazioni possibili un elenco di regole troppo lungo, difficile da ricordare e da far rispettare. Per questo dal 2022 il piano chiede poche aree per volta, si può riaprire, e include gli adulti. È una scelta di disegno: la ricerca sull’efficacia, scrivono, è ancora indietro. L’Istituto Superiore di Sanità, nelle FAQ di benessereinrete, parla della casa. Regole condivise, coerenti e spiegate sono più utili di divieti rigidi. Togliere il telefono di colpo, senza spiegazione e senza un accordo, di solito non è la strada più utile: può aumentare il conflitto e i comportamenti nascosti. Il solo controllo dei minuti, scrive, è meno promettente se manca il dialogo. Coinvolgere il ragazzo in regole chiare e realistiche può ridurre il conflitto. È un può: non la prova che un accordo negoziato regga di più, e non una misura di quanta energia costi fare i poliziotti.",
+              "text": "Una certezza, qui, non c’è. Un trial del 2021 ha fatto compilare il Family Media Plan del 2016 a 1520 coppie genitore-adolescente. I ragazzi avevano da 12 a 17 anni, età media 14,5 anni (deviazione standard 1,6). Il gruppo di controllo è stato ricontattato 2 mesi dopo. Sul rispetto delle regole riferito dai ragazzi, la differenza tra i gruppi è stata −0,1 (intervallo di confidenza al 95% da −1,1 a 0,9). Su sonno, attività fisica e depressione non ci sono state differenze statisticamente significative tra i gruppi, né nel campione intero né nei sottogruppi. Le perdite al follow-up si avvicinavano al 50%. Questionari, pannello online. Non dimostra che un accordo negoziato regga di più. Sull’importanza percepita della tecnologia, la scala ADTI era più bassa nel gruppo che aveva compilato il piano: differenza −2,2 (intervallo di confidenza al 95% da −4,2 a −0,2). Non è il rispetto delle regole.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "L’ISS, nelle stesse FAQ, parla della casa. Regole condivise, coerenti e spiegate sono più utili di divieti rigidi. Togliere di colpo telefono o computer, senza spiegazioni e senza un accordo, di solito non è la strategia più utile: può aumentare il conflitto e i comportamenti nascosti. Gli interventi basati solo sul controllo del tempo online risultano meno promettenti se non sono accompagnati da educazione, dialogo e autoregolazione. Coinvolgere il ragazzo nella definizione di regole chiare e realistiche può ridurre il conflitto. È un può: non la prova che un accordo negoziato regga di più.",
               "version": 1
             }
           ]
@@ -238,7 +246,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Cosa sono (davvero) gli accordi di schermo",
+              "text": "Che cos’è un accordo di schermo",
               "version": 1
             }
           ]
@@ -249,17 +257,73 @@
           "children": [
             {
               "type": "text",
-              "text": "Un accordo di schermo non è un contratto e non è un detox eroico. È un foglio corto, riscrivibile: quando, dove, con chi, cosa succede se si sfora. Il resto nessuno lo rilegge. Per il clima di casa, non solo per i minuti, serve lo stesso sguardo del ",
+              "text": "Un accordo di schermo non è un contratto. È un foglio corto, riscrivibile: quando, dove, con chi, che cosa succede se si sfora. Assomiglia al Family Media Plan. Si parte da sonno, movimento, compiti e pasti, non da un numero copiato da un reel. La pagina del 20 gennaio 2026 aggiunge di spegnere autoplay e notifiche, perché quelle funzioni sono disegnate per tenere i ragazzi più a lungo, e di scegliere contenuti di qualità.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "L’Organizzazione mondiale della sanità, nelle linee guida del 2020 per bambini e adolescenti di 5–17 anni, raccomanda di limitare il tempo trascorso in sedentarietà, in particolare lo schermo ricreativo. Scrive che le prove non bastano per fissare una soglia precisa sulla quantità di tempo sedentario o di schermo ricreativo. La raccomandazione sul comportamento sedentario è stata valutata come forte, su prove a certezza bassa. Nello stesso testo, quantità più alte di comportamento sedentario sono associate a effetti sfavorevoli su fitness, salute cardiometabolica, adiposità, condotta e comportamento prosociale, e durata del sonno. Sono associazioni. Non sono una causa, e non sono un tetto di ore da copiare in cucina.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "L’AAP, nel 2026, non dà un tetto unico. Se una famiglia vuole un numero, se ne può discutere uno adatto alla sua routine. I limiti di cui parla lo statement possono andare da meno di 1 ora al giorno, per i toddlers e i preschoolers, fino a 1–2 ore al giorno, o anche di più, di media di intrattenimento non legati alla scuola, per i bambini in età scolare e gli adolescenti. In quella frase non ci sono gli anni dei toddlers e dei preschoolers. In altre parti dello stesso statement i bambini in età scolare sono i 6–12 anni e gli adolescenti i 13–18. La soglia di meno di 1 ora al giorno, in quella frase, non è la loro. La quantità può cambiare da bambino a bambino, in base alla famiglia e ai suoi bisogni, e tra sere di scuola e weekend. Davanti al numero mette i contenuti di qualità e il resto della giornata: sonno, gioco, attività fisica, lettura.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Come si scrive, se le età in casa non coincidono",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Non è un consiglio di amministrazione. Serve un momento in cui nessuno urla. L’AAP chiede di discutere i confini con tutta la famiglia. Domande di casa, non di uno studio: che cosa gli serve in una settimana normale, e dove si inceppa. Spesso la mappa è già sua: a letto, dopo i compiti, quando è annoiato.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sul primo telefono, lo stesso statement del 2026 scrive che la ricerca non indica un’età specifica di prontezza, e che varia da ragazzo a ragazzo. La Società Italiana di Pediatria, nella revisione della Commissione Dipendenze Digitali pubblicata sull’Italian Journal of Pediatrics il 23 gennaio 2026, raccomanda altro: rinviare lo smartphone personale almeno fino ai 13 anni e usare modelli semplificati fino ai 18; evitare l’accesso a Internet senza supervisione prima dei 13 anni e abilitare i controlli genitoriali dopo; rimandare i social idealmente fino ai 18 anni, e non prima dei 14. Sono indicazioni diverse da «non c’è un’età unica». Una non cancella l’altra. Il quadro sul primo telefono, con queste soglie e con che cosa si può fare prima, è nel pezzo sul ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "/articoli/digital-detox-in-famiglia-consigli-per-ridurre-luso-della-tecnologia-a-casa",
+              "url": "/articoli/primo-smartphone-eta-e-regole",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "detox digitale in famiglia",
+                  "text": "primo smartphone",
                   "version": 1
                 }
               ]
@@ -277,7 +341,35 @@
           "children": [
             {
               "type": "text",
-              "text": "Assomiglia al Family Media Plan: si parte da sonno, movimento, compiti e pasti, non da un numero copiato da un reel. L’Organizzazione mondiale della sanità, nelle linee guida del 2020 per i 5–17 anni, chiede di limitare il tempo sedentario, soprattutto lo schermo ricreativo, e scrive che le prove non bastano per una soglia precisa di minuti. La raccomandazione è forte, la certezza è bassa. L’AAP, nel 2026, non dà un tetto unico. Se una famiglia vuole un numero, se ne può discutere uno adatto alla sua giornata. I limiti di cui parla lo statement possono andare da meno di un’ora al giorno per i più piccoli fino a una o due ore, o anche di più, di solo intrattenimento e non di scuola, per chi è in età scolare o adolescente. Davanti al numero mette la qualità dei contenuti e il resto della giornata, sonno, gioco, movimento, lettura. Una videochiamata con un cugino non è lo scroll a letto: è un esempio, non una misura in cui «pesano quanto». Tre pezzi, sul foglio di casa, bastano come lunghezza: orari e zone, camera, conseguenze corte. Non perché uno studio abbia contato fino a tre. Lista di 27 app e giuramenti sul «mai più TikTok» restano fuori. Si rivede a settembre e a gennaio, non ogni domenica dopo una lite: la pagina dell’AAP indica proprio l’inizio della scuola e le vacanze.",
+              "text": "Se i fratelli non hanno la stessa età, il foglio può avere una voce per persona. Moreno e colleghi, nel 2024, descrivono un piano in cui ciascun membro inserisce la propria età, dai più piccoli agli adulti, e le indicazioni si allineano. L’AAP scrive che il tempo di schermo può variare da bambino a bambino. Le etichette che lo statement usa, quando organizza il testo, sono 6–12 anni e 13–18. La SIP, nella lista appena citata, chiede di rinviare lo smartphone personale almeno fino ai 13 anni e di usare modelli semplificati fino ai 18. Un fratello più piccolo e uno più grande non ereditano la stessa voce. Ereditano gli stessi confini di pasti, camera e ora prima del sonno.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Dal 2022 gli adulti sono nel Family Media Plan perché obiettivi e confini tecnologici valgono anche per genitori e caregiver. Se un genitore deve rispondere per lavoro, va detto mentre si scrive: regole diverse e non dette non sono nel piano. La chat di classe, se il foglio la ignora, per lui può restare un pezzo di vita non detto. Che cosa gli serve per non restare fuori non è un dato di queste fonti: è la domanda da fargli. Come scriverla con docenti e genitori sta nel pezzo sulle ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "chat di classe",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
               "version": 1
             }
           ]
@@ -289,7 +381,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Come co-progettare le regole con un ragazzo di 8–14 anni",
+              "text": "Orari, camera e compiti: che cosa vale la pena scrivere",
               "version": 1
             }
           ]
@@ -300,87 +392,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Non è un consiglio di amministrazione: venti minuti, a tavola o in macchina, quando nessuno urla. Aprite con un fatto: «In casa lo schermo decide gli orari. Vorrei tre regole che teniamo tutti, anche noi.» Poi due domande, e ascoltate la seconda: «Cosa ti serve in una settimana normale?» e «Dove si inceppa?» Spesso sa già: a letto, dopo i compiti, quando è annoiato. Quella mappa vale più della vostra ansia.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La divisione fra 8–10 e 11–14 è un modo per parlare in casa. Quando l’AAP riassume gli studi usa altre fasce: 6–12 anni e 13–18. Non sono le stesse, e non sono un’età per firmare un foglio.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Tra gli 8 e i 10 anni",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Regole corte e visibili: spegnimento, dove si ricarica, cosa si fa a tavola. Il ragazzo sceglie un pezzo — l’ordine delle regole o «sabato un’ora in più se la settimana ha tenuto». È il pezzo suo sul foglio, non un risultato di studio.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Tra gli 11 e i 14 anni",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Qui entra il gruppo. Se il foglio ignora la chat di classe, per lui può restare un pezzo di vita non detto. Chiedete il minimo per non restare fuori: in casa, spesso, è una fascia o un controllo a un orario detto, non tutto il feed. Non è un dato di ricerca, è la domanda da fargli. Sonno e pasti sono tra le zone che l’AAP indica senza telefono; sul «quale app» quelle pagine guardano il contenuto, non un elenco di marche. Scrivete insieme, e nel piano ci sono anche gli adulti: dal 2022 il Family Media Plan li include perché il confine valga per chi lo scrive. Se un genitore deve rispondere per lavoro, stia scritto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Orari, camera e zone morte: cosa vale la pena scrivere",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non serve coprire tutta la vita digitale. L’AAP indica quattro zone senza telefono: pasti, camera, compiti e l’ora prima del sonno. Il tempo, scrive, può cambiare tra giorni di scuola e weekend. Il resto può restare più elastico, così resta un pezzo di giornata che non è già una regola infranta. Non è la prova che l’elasticità faccia rispettare il foglio.",
+              "text": "Non serve coprire tutta la vita digitale. L’AAP indica zone senza telefono ai pasti, in camera, nell’ora prima di dormire e durante i compiti, e chiede un solo schermo alla volta. Il tempo, scrive, può cambiare tra sere di scuola e weekend. Il resto può restare più elastico. Non è la prova che l’elasticità faccia rispettare il foglio.",
               "version": 1
             }
           ]
@@ -403,7 +415,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Telefoni nel cesto, adulti compresi. Una chiamata di lavoro: si esce dalla tavola, non si «controlla due secondi» sul piatto.",
+                  "text": "Telefoni via, adulti compresi: il piano è per tutta la famiglia. Una chiamata di lavoro si fa fuori dalla tavola, non sul piatto.",
                   "version": 1
                 }
               ]
@@ -420,7 +432,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "L’AAP chiede un solo schermo alla volta e i compiti tra le zone senza telefono. La chat di classe in silenzioso, per un blocco, è un esempio di casa: i 40 minuti non sono una durata studiata. Se i compiti sono sul tablet, il telefono non è la seconda finestra.",
+                  "text": "I compiti sono tra le zone senza telefono, con un solo schermo alla volta. Il tratto di 1–2 ore al giorno, o anche di più, di cui parla l’AAP riguarda media di intrattenimento non legati alla scuola: i compiti non stanno in quel conteggio. Se i compiti sono sul tablet, il telefono non è la seconda finestra. La chat di classe non è, in quelle pagine, un’eccezione automatica.",
                   "version": 1
                 }
               ]
@@ -431,13 +443,13 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Camera da letto. ",
+                  "text": "Camera. ",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": "L’AAP la indica senza telefono, insieme ai pasti, ai compiti e all’ora prima del sonno. La Società Italiana di Pediatria, nella revisione del 2026, indica lo stesso per pasti, camera e il momento prima di dormire. Non è «il pezzo che più spesso tiene»: quella classifica non c’è. Ricarica fuori, sveglia che non è il feed. Non è una punizione: è un confine di ambiente, lo stesso del ",
+                  "text": "L’AAP chiede di evitare gli schermi nell’ora prima di dormire e i dispositivi in camera, e di attivare la modalità non disturbare di notte. L’elenco SIP vieta i dispositivi durante i pasti, prima di dormire e in camera. La conclusione dello stesso articolo precisa i pasti, la camera e l’ora prima di dormire. Non è una classifica di «ciò che tiene di più». Ricarica fuori. È lo stesso confine del ",
                   "version": 1
                 },
                 {
@@ -471,7 +483,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "L’orario sul foglio è un esempio di casa. L’AAP chiede di evitare gli schermi nell’ora prima di dormire, e la conclusione della revisione SIP del 2026 indica la stessa ora. 21:00 o 21:45 dipendono da quando suona la sveglia, non da un reel e non da una soglia di 20–40 minuti.",
+                  "text": "L’orario sul foglio lo sceglie la casa, in base a quando si dorme. La soglia che AAP e conclusione SIP scrivono è l’ora prima di dormire, non un orario fisso.",
                   "version": 1
                 }
               ]
@@ -484,7 +496,7 @@
           "children": [
             {
               "type": "text",
-              "text": "I minuti possono essere un termometro di casa. Una soglia unica, nelle fonti, non c’è: l’OMS scrive che le prove non bastano a fissarla, l’AAP scrive che il numero, se serve, deve stare nella giornata di quella famiglia. «Oggi hai fatto 3 ore», detto come bilancio morale, sposta la lite sul numero. I 5 C dell’AAP chiedono un’altra domanda, al posto delle sole ore: che cosa lo schermo sta togliendo, sonno, fuori, tempo insieme. «I compiti sono slittati tre sere. Spostiamo il gioco o accorciamo la fascia?» sta su quella domanda. Il promemoria dei 5 C non è un intervento già valutato.",
+              "text": "I minuti possono essere un termometro di casa. Una soglia unica, nelle fonti, non c’è. «Oggi hai fatto tante ore», detto come bilancio morale, sposta la lite sul numero. I 5 C dell’AAP, nella pagina per i clinici aggiornata il 26 aprile 2024, sono Child, Content, Calm, Crowding Out e Communication. Al posto di chiedere quante ore, quella pagina chiede se lo schermo sta togliendo altro a cui la famiglia tiene: tempo insieme, sonno, tempo fuori. Se il media è l’unica strategia per emozioni forti o per addormentarsi, propone altre strade. Moreno e colleghi, nel 2024, scrivono che su questo strumento serve ancora ricerca, per valutarlo e per capire se può diventare un intervento. Non è un intervento già valutato.",
               "version": 1
             }
           ]
@@ -496,7 +508,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Conseguenze senza vergogna",
+              "text": "Se l’accordo salta",
               "version": 1
             }
           ]
@@ -507,7 +519,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Una conseguenza che si può scrivere prima è corta, prevedibile, legata a quello che è successo. «Ieri il telefono a letto: stasera ricarica in cucina.» L’ISS dice che togliere il dispositivo di colpo, senza spiegazione e senza un accordo, di solito non è la strada più utile: può aumentare il conflitto e i comportamenti nascosti. Una sospensione può essere utile se lo schermo interferisce con sonno, scuola, relazioni o sicurezza, e resta proporzionata, prevedibile, dentro un accompagnamento. «Sei dipendente, due settimane senza telefono» non è in quelle pagine.",
+              "text": "L’ISS scrive che togliere improvvisamente telefono o computer come punizione, senza spiegazioni e senza un accordo educativo, di solito non è la strategia più utile. Può aumentare il conflitto, favorire comportamenti nascosti e rendere più difficile il dialogo. Una sospensione temporanea può essere utile se l’uso interferisce con sonno, scuola, relazioni o sicurezza. Dovrebbe essere proporzionata, prevedibile e inserita in un accompagnamento. «Sei dipendente» e una sottrazione inventata sul momento non sono in quelle pagine.",
               "version": 1
             }
           ]
@@ -518,7 +530,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Tre criteri da scrivere prima:",
+              "text": "Criteri da scrivere prima, non da trovare a caldo:",
               "version": 1
             }
           ]
@@ -541,7 +553,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Scritta sull’accordo, non inventata a caldo. Il ragazzo deve poterlo anticipare. Se la trovate voi sul momento, è rabbia, non regola.",
+                  "text": "Scritta sull’accordo. L’ISS chiede che la sospensione sia prevedibile. Se la trovate voi sul momento, è rabbia, non regola.",
                   "version": 1
                 }
               ]
@@ -558,7 +570,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Un ritardo di venti minuti non è, nel criterio dell’ISS, una settimana senza dispositivo: la sospensione va proporzionata a quello che è successo. I comportamenti nascosti, nelle stesse FAQ, sono legati alla punizione improvvisa e non spiegata, non a una cifra di minuti.",
+                  "text": "L’ISS chiede che sia proporzionata a quello che è successo. Non indica un rapporto tra minuti di ritardo e giorni senza dispositivo.",
                   "version": 1
                 }
               ]
@@ -575,7 +587,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "Niente show davanti a fratelli, nonni o nel gruppo genitori. L’ISS non misura la vergogna pubblica: chiede di evitare giudizi, accuse e frasi colpevolizzanti, e di scegliere un momento tranquillo. Lo spettacolo resta un criterio di casa.",
+                  "text": "L’ISS non misura la vergogna pubblica. Chiede di evitare giudizi, accuse e frasi colpevolizzanti, e di scegliere un momento tranquillo. Niente show davanti a fratelli o nel gruppo dei genitori: è un criterio di casa, non un risultato di studio.",
                   "version": 1
                 }
               ]
@@ -588,7 +600,52 @@
           "children": [
             {
               "type": "text",
-              "text": "Se sfora spesso, prima di alzare la pena riaprite l’accordo: l’AAP chiede di rivedere il piano. Forse l’orario è irrealistico, forse un gruppo parte tardi. I 5 C chiedono se lo schermo è l’unico modo per calmare emozioni forti o per addormentarsi: in quel caso propongono altre strade. Non è la prova che a 12–14 anni il telefono sia un riparo. Se non è solo schermo, il pezzo da muovere è una conversazione. Se interferisce con sonno, scuola o sicurezza, l’ISS prevede anche una sospensione, proporzionata. Se serve, un adulto di fiducia.",
+              "text": "Se sfora spesso, prima di alzare la pena si riapre il piano. La pagina dell’AAP chiede di rivederlo spesso, all’inizio della scuola, d’estate e nelle vacanze, e di farlo evolvere quando il ragazzo cresce. I 5 C chiedono se lo schermo è l’unico modo per calmarsi o per addormentarsi. Se interferisce con sonno, scuola o sicurezza, l’ISS prevede anche una sospensione, proporzionata, prevedibile e dentro un accompagnamento. Se serve, un adulto di fiducia. Non è una diagnosi.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "I controlli genitoriali non sostituiscono l’accordo. L’AAP li mette nel piano, insieme alle zone senza schermo: tempo, download, contatti, acquisti. La SIP li indica dopo i 13 anni, insieme a un uso di Internet accompagnato prima. Non c’è, in queste fonti, una misura di quanto in fretta si aggirano. Se usate un controllo, ditelo: una regola nascosta non è una regola condivisa. Proteggere senza leggere di nascosto sta nel pezzo sul ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "controllo dei genitori",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Gli acquisti dentro le app, che quei controlli possono limitare, stanno nel pezzo sugli ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/acquisti-in-app-microtransazioni-loot-box",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "acquisti in-app",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ".",
               "version": 1
             }
           ]
@@ -600,7 +657,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un esempio di accordo (non un contratto)",
+              "text": "Un esempio di accordo, da adattare",
               "version": 1
             }
           ]
@@ -611,7 +668,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Adattatelo. Gli orari qui sotto sono un esempio di casa, non le soglie dell’AAP o della SIP. L’utile è la lunghezza, non la solennità.",
+              "text": "Adattatelo. Gli orari sul quadrante non sono scritti qui: né l’AAP né la SIP fissano un orario di spegnimento. Fissano l’ora prima di dormire, la camera e i pasti. L’utile è la lunghezza, non la solennità.",
               "version": 1
             }
           ]
@@ -628,7 +685,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "In settimana lo schermo extra-compiti sta in soggiorno. Nel weekend la fascia è più lunga, e resta fuori dalla camera: poi ricarica in cucina.",
+                  "text": "In settimana lo schermo di intrattenimento sta in soggiorno. Nel weekend la fascia può essere diversa, come scrive l’AAP tra sere di scuola e weekend, e resta fuori dalla camera. Poi ricarica fuori.",
                   "version": 1
                 }
               ]
@@ -639,7 +696,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "A tavola i telefoni nel cesto, adulti compresi. Una chiamata di lavoro o della nonna: si esce dalla stanza.",
+                  "text": "A tavola i telefoni via, adulti compresi. Una chiamata di lavoro o di un familiare: si esce dalla stanza, e l’eccezione è scritta.",
                   "version": 1
                 }
               ]
@@ -650,7 +707,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Compiti: un dispositivo solo, come chiede l’AAP. Chat di classe in silenzioso per un blocco: la durata la sceglie la casa.",
+                  "text": "Compiti: un solo dispositivo, come chiede l’AAP. La chat di classe si scrive a parte, se in casa serve. Non entra da sola nel conteggio dell’intrattenimento.",
                   "version": 1
                 }
               ]
@@ -661,7 +718,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Esempio di spegnimento, da adattare alla sveglia: 21:00 (8–11) o 21:45 (12–14), con almeno un’ora senza schermo prima di dormire e il telefono fuori dalla camera.",
+                  "text": "Nell’ora prima di dormire niente schermi, e il telefono fuori dalla camera. La modalità non disturbare di notte sta nella stessa indicazione dell’AAP sul sonno.",
                   "version": 1
                 }
               ]
@@ -672,7 +729,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Se si sfora: la sera dopo si perde la fascia extra. Domenica, dieci minuti, si riparla senza processo.",
+                  "text": "Se si sfora: la conseguenza è quella già scritta, proporzionata e prevedibile, come chiede l’ISS. Poi si riparla, senza processo.",
                   "version": 1
                 }
               ]
@@ -685,111 +742,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Firmate in tre (o in due). La data del prossimo aggiornamento la sceglie la casa: per esempio tra sei settimane, non «quando scoppia di nuovo». L’AAP indica anche l’inizio della scuola e le vacanze. Un accordo che non si rivede è un regolamento morto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "A che età ha senso un accordo scritto?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "L’AAP non fissa un’età per il foglio firmato. Nel policy del 2026 scrive che la ricerca non indica neppure un’età unica per il primo smartphone: dipende dal ragazzo. La Società Italiana di Pediatria, nella revisione pubblicata nel 2026, raccomanda invece di rinviare lo smartphone personale almeno fino ai 13 anni e di evitare un accesso a Internet senza supervisione prima di quell’età. Sono due indicazioni diverse, non una soglia degli 8 anni. Verso gli 8, se lo schermo è quotidiano, un foglio corto può rendere visibile una routine: è un modo di casa. Dopo i 14 può accorciarsi, se pasti, camera e l’ora prima del sonno restano. Il piano si rivede quando il ragazzo cambia.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Funziona anche se i genitori usano il telefono a tavola?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "L’AAP scrive zone senza telefono ai pasti per tutta la famiglia. La pagina per i genitori chiede di posare il proprio telefono a tavola e prima di dormire. Non misura che cosa succede se l’adulto resta connesso. Il Family Media Plan rivisto nel 2022 include anche gli adulti, così il confine vale per chi lo scrive. Un’eccezione, il lavoro o un familiare, va detta e scritta. Due regole diverse e non dette non sono nel piano.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Cosa fare se il ragazzo non vuole firmare?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non è un rogito, e non c’è uno studio sulla firma. Il piano dell’AAP è una conversazione sui confini. Potete scrivere: «Queste tre regole le teniamo in casa. Tu aggiungi un pezzo tuo entro venerdì.» Il bordo che le pagine pubbliche indicano è sonno, pasti, camera, compiti. Il come può essere suo. Se rifiuta tutto, è un conflitto di relazione, non di font del PDF.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "I filtri e il controllo genitori sostituiscono l’accordo?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. L’AAP li mette nel piano, insieme alle zone senza schermo. La Società Italiana di Pediatria li indica dopo i 13 anni, insieme a un uso accompagnato prima. Non c’è, nelle fonti di questo pezzo, una misura di quanto in fretta si aggirano. Se usate un controllo, ditelo: una regola nascosta non è una regola condivisa.",
+              "text": "La data del prossimo aggiornamento la indica la pagina dell’AAP: l’inizio della scuola, l’estate e le vacanze. Un accordo che non si rivede diventa un regolamento morto.",
               "version": 1
             }
           ]
@@ -812,7 +765,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un accordo che si può rileggere è noioso: poche righe, stesse regole per gli adulti, conseguenze corte, una data in cui si rivede. Non è una cura, e non è un risultato già misurato. Toglie allo schermo il ruolo di giudice delle sere. Se stasera l’unico cambiamento è la ricarica fuori dalla camera e tre righe insieme, è già un tentativo di casa. La settimana non va vinta: serve una regola che mercoledì prossimo è ancora vera.",
+              "text": "Un accordo che si può rileggere è noioso: poche righe, stesse regole per gli adulti, conseguenze corte, una data in cui si rivede. Non è una cura, e non è un risultato già misurato. Il trial del 2021 non ha trovato un aumento del rispetto delle regole. Toglie allo schermo il ruolo di giudice delle sere. Se stasera l’unico cambiamento è la ricarica fuori dalla camera e poche righe scritte insieme, è un tentativo di casa. La settimana non va vinta: serve una regola che mercoledì prossimo è ancora vera.",
               "version": 1
             }
           ]
