@@ -5,152 +5,86 @@
   "cover": "/images/covers/primo-regalo-tech-natale.png",
   "coverAlt": "Illustrazione a linee: un genitore e una bambina a tavola accanto all’albero di Natale, con un pacchetto regalo, un tablet, una console e uno smartwatch.",
   "publishedAt": "2026-12-02T09:00:00.000+01:00",
-  "authorSlugs": ["matteo-foroni"],
-  "categorySlugs": ["genitori-e-scuola", "schermo-e-tempo"],
+  "updatedAt": "2026-12-17T09:00:00+01:00",
+  "authorSlugs": [
+    "matteo-foroni"
+  ],
+  "categorySlugs": [
+    "genitori-e-scuola",
+    "schermo-e-tempo"
+  ],
   "status": "published",
   "seo": {
-    "metaTitle": "Primo regalo tech: cosa attivare prima del pacco",
-    "metaDescription": "Console, tablet, orologio, cuffie o lettore a Natale: età, PEGI, controlli prima di incartare, regole di casa e checklist.",
+    "metaTitle": "Primo regalo tech a Natale: prima del pacco",
+    "metaDescription": "Prima di incartare console, tablet, orologio o smartphone: account del bambino, Family Link o In famiglia, PEGI, acquisti e accordi di casa.",
     "noIndex": false
   },
   "sources": [
     {
-      "title": "SIP — Digitale e bambini: le nuove raccomandazioni",
-      "url": "https://sip.it/2026/01/27/digitale-e-bambini-le-nuove-raccomandazioni-sip/",
-      "note": "Smartphone personale non prima dei 13 anni; niente Internet non supervisionato prima; tempi di schermo; pasti e sonno senza dispositivi."
+      "title": "Bozzola e colleghi — Digital media exposure and pediatric health (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910747/",
+      "note": "Ital J Pediatr. 2026 Jan 23;52:30. DOI 10.1186/s13052-026-02198-6. Testo aperto della commissione Dipendenze digitali della Società Italiana di Pediatria. Raccomandazioni usate qui: «Delay introduction of personal smartphones until at least 13 years of age; use simplified models until 18.» «Avoid unsupervised Internet access before age 13; enable parental controls thereafter.» «Postpone social media access ideally until 18, but not earlier than 14 years.» «Prohibit device use during meals, before bedtime, and within bedrooms.» Gli esiti di salute della revisione non sono ripresi nell’articolo. Sono raccomandazioni della commissione, non un trial sul pacco di Natale."
     },
     {
-      "title": "AAP / HealthyChildren — Your Child’s First Phone: Are They Ready?",
-      "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Cell-Phones-Whats-the-Right-Age-to-Start.aspx",
-      "note": "Nessuna età unica. Il telefono è mobile. Alternative: telefono essenziale, orologio, tablet, gioco su invito."
+      "title": "Munzer, Parga-Belinkie, Milkovich e colleghi — Digital Ecosystems, Children, and Adolescents (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122503/",
+      "note": "Pediatrics. 2026 Feb 1;157(2):e2025075320. DOI 10.1542/peds.2025-075320. Policy statement dell’AAP. «Research does not point to a specific age for teen smartphone readiness, and it varies by teen.» «Various smartphones, flip phones, or watches can minimize access to apps teens may not be ready for.» Nel testo, «School-Aged Children (6-12 Years)» e «Teenagers (13-18 Years)». «Time limits might range from <1 hour/day for toddlers and preschoolers to 1 to 2 hours/day or more of entertainment (not school-related) media for school-aged children and teens.» «The amount of screen media time spent per child might vary based on each family, their needs, and school nights versus weekends.» Zone senza telefono «during mealtimes, in bedrooms, an hour before bed, and during homework». «the science in this field is primarily observational» e «associations identified in existing studies are correlational». Controlli parentali su tempo, download, contatti e acquisti, anche su console."
     },
     {
-      "title": "AAP / HealthyChildren — How to Make a Family Media Plan",
+      "title": "HealthyChildren — How to Make a Family Media Plan (20 gennaio 2026)",
       "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
-      "note": "Guida pratica al piano media di famiglia richiamato nella pagina sul primo telefono."
+      "note": "Last Updated 1/20/2026. Discutere le regole con i ragazzi. Zone senza schermo, come la tavola, durante i compiti e prima di dormire. Regola di un solo schermo alla volta. Controlli parentali su tempo, download, contatti e acquisti, anche su gaming consoles. Un piano per ogni membro, compreso chi lo scrive. Rileggere all’inizio della scuola, d’estate e nelle vacanze."
     },
     {
       "title": "PEGI — What do the labels mean?",
       "url": "https://pegi.info/what-do-the-labels-mean/",
-      "note": "Etichette 3, 7, 12, 16 e 18. Dal giugno 2026, oggetti casuali a pagamento e offerte a tempo pesano sull’età dei titoli presentati da allora."
+      "note": "Etichette PEGI 3, PEGI 7, PEGI 12, PEGI 16 e PEGI 18. «The content of games with a PEGI 3 rating is considered suitable for all age groups.» «Video games with paid random items that are submitted to PEGI since June 2026, will be PEGI 16 or PEGI 18 (for social casino games).» Le offerte a tempo o in quantità limitate «will be rated PEGI 12»; con controlli parentali integrati e spesa disattivata di default «it can be a PEGI 7»."
     },
     {
       "title": "Apple — Tempo di utilizzo per iPhone e iPad del bambino",
       "url": "https://support.apple.com/it-it/108806",
-      "note": "Pagina in italiano, 25 settembre 2026. Impostazioni, Famiglia, Tempo di utilizzo; codice impostato dal dispositivo del genitore. Chiedi di navigare sotto i 13 anni e «Limita i siti web per adulti» sotto i 18, con età variabile per area."
+      "note": "Pagina in italiano. Account proprio, non condiviso. Il codice di Tempo di utilizzo, se si usa In famiglia, si imposta sul dispositivo del genitore. «Chiedi di navigare» è attivo di default sotto i 13 anni; «Limita i siti web per adulti» sotto i 18. «L’età varia in base allo stato, al Paese o all’area geografica.» Dove previsto dalla legge, un Apple Account di una persona minore di 18 anni sta in un gruppo In famiglia. Controlli nuovi in iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS 27; se un dispositivo non si aggiorna, resta la versione precedente."
     },
     {
       "title": "Apple — Chiedi di acquistare",
       "url": "https://support.apple.com/it-it/105055",
-      "note": "Conferma per app e acquisti in-app. I codici di riscatto non generano la richiesta."
-    },
-    {
-      "title": "Apple — Apple Watch per un familiare",
-      "url": "https://support.apple.com/en-us/109036",
-      "note": "Pagina pubblicata il 14 settembre 2026: Apple Watch For Your Kids non è disponibile in Italia."
-    },
-    {
-      "title": "Apple — Notifiche delle cuffie",
-      "url": "https://support.apple.com/it-it/108968",
-      "note": "Pagina in italiano, 18 settembre 2026. Esempio: oltre 80 dB per 40 ore in 7 giorni sull’audio dei media. Le telefonate non contano. In alcuni Paesi la notifica non si disattiva."
-    },
-    {
-      "title": "Apple — Livello audio delle cuffie su iPhone",
-      "url": "https://support.apple.com/it-it/guide/iphone/iph0596a9152/ios",
-      "note": "Suoni e feedback aptico, Salute dell’udito, Riduci audio intenso. Con Tempo di utilizzo: Restrizioni contenuti e privacy, Riduci audio suoni intensi, Non consentire."
+      "note": "Pagina in italiano, data di pubblicazione 30 ottobre 2026. Autorizzazione per scaricare o acquistare un’app e per un acquisto in-app, indipendentemente dalla classificazione per età. Sotto i 18 anni, a seconda dell’area, è attivo di default e non si disattiva. «utilizza un codice di riscatto, non riceverai una richiesta di approvazione o rifiuto.» Se la richiesta si ignora o non si approva «entro 24 ore», va reinviata. Account proprio, non condiviso."
     },
     {
       "title": "Google For Families — Iniziare a usare Family Link",
       "url": "https://support.google.com/families/answer/7101025?hl=it",
-      "note": "Non supervisiona iPhone e iPad. Il limite giornaliero vale per ciascun dispositivo. Genitore almeno 18 anni, o l’età locale, stesso Paese."
-    },
-    {
-      "title": "Google For Families — Approvazioni degli acquisti su Google Play",
-      "url": "https://support.google.com/families/answer/7039872?hl=it",
-      "note": "Approvazione nel gruppo Famiglia, anche solo per gli acquisti in-app, sulla fatturazione Play."
-    },
-    {
-      "title": "Garante privacy — Smart toys",
-      "url": "https://garanteprivacy.it/temi/iot/smarttoys",
-      "note": "Informativa, dati minimi, geolocalizzazione disattivabile se non indispensabile, password, spegnere quando non si usa."
-    },
-    {
-      "title": "Decisione 2009/490/CE — requisiti di sicurezza per i lettori musicali personali",
-      "url": "https://www.legislation.gov.uk/eudn/2009/490",
-      "note": "Testo della decisione del 23 giugno 2009. Articolo 3: 80 dB(A) per 40 ore a settimana, 89 dB(A) per 5 ore. Considerando 6: parere SCENIHR del 13 ottobre 2008."
-    },
-    {
-      "title": "OMS — Safe listening devices and systems: a WHO-ITU standard",
-      "url": "https://www.who.int/publications/i/item/9789241515276",
-      "note": "Scheda del 18 settembre 2019. Modalità adulti 80 dB per 40 ore a settimana; modalità bambini 75 dB per 40 ore. Controllo del volume per i genitori, con password."
+      "note": "Account del figlio se è «minore di 13 anni o dell’età minima richiesta nel tuo paese». Genitore «almeno 18 anni (o l’età prevista nel tuo paese)», stesso Paese. App del genitore: Android 6.0 e versioni successive, iPhone o iPad con iOS 16 e versioni successive. Dispositivo supervisionato: Android 6.0 o versioni successive, Chromebook ChromeOS 71 o versioni successive, Fitbit compatibile. «Gli iPhone, gli iPad e i computer diversi da Chromebook non possono essere supervisionati con Family Link.» Esempio: un limite «di due ore» vale «su ciascun dispositivo». Le approvazioni acquisti «si applicano solo agli acquisti effettuati tramite il sistema di fatturazione di Google Play»."
     },
     {
       "title": "PlayStation — controlli parentali e limite di spesa",
       "url": "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/",
-      "note": "Limite mensile di default a 0. Preset con comunicazione ristretta. VR e VR2 non per l’uso sotto i 12 anni, come avvertenza di prodotto sulla pagina."
-    },
-    {
-      "title": "Nintendo — restrizioni dell’eShop",
-      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22444",
-      "note": "Spending Restrictions disattiva acquisti e rinnovi su Switch, Switch 2 e Nintendo Store, compresi gli ordini fisici. Filtro dei contenuti per età."
-    },
-    {
-      "title": "Nintendo — impostare i controlli parentali su Switch",
-      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/22447",
-      "note": "Comunicazione aperta su Restricted o meno, per tutti i software o per titolo. Limiti di tempo nell’app. Età dei giochi da console o app."
-    },
-    {
-      "title": "Microsoft — limiti di spesa in Family Safety",
-      "url": "https://support.microsoft.com/en-us/family-safety/spending-limits-in-family-safety",
-      "note": "Credito caricato, conto che non va in rosso, approvazione a credito esaurito o sopra il limite di età."
-    },
-    {
-      "title": "Microsoft — tempo di schermo su più dispositivi",
-      "url": "https://support.microsoft.com/en-us/family-safety/set-screen-time-limits-across-devices",
-      "note": "Windows, Xbox e, per il mobile, solo Android. Su Xbox il tempo conta finché l’account resta connesso."
-    },
-    {
-      "title": "Microsoft — filtri di app e giochi",
-      "url": "https://support.microsoft.com/en-us/family-safety/filter-apps-and-games-with-microsoft-edge",
-      "note": "I filtri di app e giochi valgono su Windows e Xbox."
-    },
-    {
-      "title": "Microsoft — filtri di siti e ricerche",
-      "url": "https://support.microsoft.com/en-us/family-safety/filter-websites-and-searches-using-microsoft-family-safety",
-      "note": "Funzionano nel browser supportato (Edge). Con il filtro acceso, gli altri browser sono bloccati. Siti per adulti bloccati di default in quella guida."
-    },
-    {
-      "title": "Amazon — profilo bambino su Kindle",
-      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G27XUUGLQ5TG84XC",
-      "note": "Percorso Menu, Controlli parentali, Amazon Kids. Kindle Scribe non supporta i profili bambino; resta il PIN su browser, negozi, cloud e Goodreads."
-    },
-    {
-      "title": "Amazon — che cosa sono i controlli parentali su Fire",
-      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G93XLZGRK98PQ9M4",
-      "note": "Pensati per un profilo adulto, 13 anni e oltre. Non rimuovono i contenuti maturi già sul dispositivo. Sotto i 13 anni: profilo bambino."
-    },
-    {
-      "title": "Amazon — impostare i controlli parentali su Fire",
-      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TM4ymHvtgq4vu11dcp",
-      "note": "Impostazioni, Profilo e controlli parentali. Password diversa da quella di blocco. Se si perde, ripristino di fabbrica."
+      "note": "Prima dei controlli: creare una famiglia e aggiungere il bambino. Email verificata e accesso in console. «payment is taken from the family manager's wallet.» «By default, the monthly spending limit is set to 0.» Nei preset Child, Early Teens e Late Teens or Older: Communication and User-Generated Content Restrict e Monthly Spending Limit 0. Con Restrict, messaggi di testo e chat vocale disattivati; i messaggi precompilati restano. «PlayStation VR and PlayStation VR2 are not for use by children under 12 years.» Su PS5, in quei preset, il gioco si avvia se l’età in etichetta è uguale o inferiore a quella del bambino."
     }
   ],
   "faq": [
     {
-      "question": "Una console è più sicura di uno smartphone?",
-      "answer": "È un oggetto diverso, non un lasciapassare. Lo smartphone personale, per la SIP, si rinvia almeno fino ai 13 anni perché sta in tasca ed è una porta su Internet e sui social. Una console sta in una stanza, ma ha shop, chat e acquisti. Sui preset PlayStation pubblicati, anche il livello più alto parte con la comunicazione ristretta e il tetto mensile a 0. Si giudica dal PEGI del gioco che accenderete, dall’account e da quel tetto, non dalla marca della scatola."
+      "question": "Devo configurare console, tablet o orologio prima di incartarli?",
+      "answer": "Sì. Su Apple, se usate In famiglia, il codice di Tempo di utilizzo lo imposta il genitore sul proprio dispositivo, non su quello di chi riceve. «Chiedi di navigare» è attivo di default sotto i 13 anni e «Limita i siti web per adulti» sotto i 18: Apple scrive che l’età varia per Stato, Paese o area. I controlli nuovi sono descritti per iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS 27; se un dispositivo non si aggiorna, resta la versione precedente di Tempo di utilizzo. Su PlayStation si crea prima la famiglia, l’email va verificata e l’accesso va fatto in console: il limite mensile di spesa, di default, è 0. Family Link non supervisiona iPhone e iPad, quindi un iPad si prepara con In famiglia. Il giorno dello scarto è tardi per scoprire che la carta è già dentro."
     },
     {
-      "question": "I controlli si attivano dopo Natale, con calma?",
-      "answer": "No. Il giorno in cui si scarta è tardi per inventarli. Account di chi riceve, approvazione degli acquisti o tetto a zero, filtro di età e chat chiusa si provano prima del nastro. Su PlayStation il limite mensile parte da 0. Un codice regalo, su Apple, non passa da Chiedi di acquistare: va contato prima. Su Fire la password dei controlli non è quella della schermata di blocco: se si perde, la guida Amazon indica il ripristino di fabbrica."
+      "question": "A che età è pronto per smartphone, tablet, console o smartwatch?",
+      "answer": "L’AAP, nello statement del 1° febbraio 2026, scrive che la ricerca non indica un’età specifica per la prontezza allo smartphone di un adolescente, e che varia da ragazzo a ragazzo. Orologi, telefoni a conchiglia o smartphone possono ridurre l’accesso alle app per cui non è pronto. La commissione SIP, nel paper del 23 gennaio 2026, raccomanda di rinviare lo smartphone personale almeno fino ai 13 anni, di usare modelli semplificati fino ai 18, di evitare Internet senza supervisione prima dei 13 e di rimandare i social idealmente fino ai 18 anni e non prima dei 14. Non è l’età di una console: il PEGI è del gioco. Lo statement precisa che la scienza è in gran parte osservazionale e che le associazioni sono correlazionali."
     },
     {
-      "question": "Lo smartwatch sostituisce il primo smartphone?",
-      "answer": "Può essere l’alternativa di cui parla la guida AAP: comunicare senza il telefono pieno. Non è automaticamente più innocuo. La pagina Apple pubblicata il 14 settembre 2026 dice che Apple Watch For Your Kids non è disponibile in Italia, quindi quel percorso non si segue qui. Un orologio che chiama e localizza si tratta come un dispositivo connesso: informativa letta, geolocalizzazione spenta se non serve, password, spesa chiusa sull’account a cui è legato. L’età dello smartphone personale resta la guida dedicata."
+      "question": "L’account deve essere del bambino? Family Link e In famiglia sono la stessa cosa?",
+      "answer": "L’account è di chi riceve. In famiglia e Family Link non sono la stessa cosa. Su Apple serve un Apple Account proprio, non condiviso. Dove la legge lo prevede, un Apple Account di una persona minore di 18 anni deve stare in un gruppo In famiglia. Family Link serve a creare un Account Google se il figlio è minore di 13 anni o dell’età minima richiesta nel Paese, e non supervisiona iPhone e iPad. Chi gestisce Family Link deve avere almeno 18 anni, o l’età prevista nel Paese, e risiedere nello stesso Paese del figlio. L’app del genitore sta anche su iPhone o iPad con iOS 16 e versioni successive: supervisionare il telefono del figlio è un’altra cosa, e su iPhone non si fa con Family Link."
     },
     {
-      "question": "Che cosa faccio se il regalo arriva dai nonni già scelto?",
-      "answer": "Si ringrazia, e non si accende l’account in salotto se i controlli non ci sono. Si può dire che si apre il giorno dopo, con mezz’ora insieme. Se è già configurato con un account adulto e una carta, si toglie il pagamento e si passa all’account di chi riceve prima del primo gioco. Se il PEGI è sopra l’età, il gioco resta nella scatola fino alla data di revisione. Se è uno smartphone, si legge la guida dedicata prima di inserire la SIM."
+      "question": "Come chiudo acquisti in-app, carte e codici regalo?",
+      "answer": "Su Apple, Chiedi di acquistare chiede l’autorizzazione per scaricare o comprare un’app e per un acquisto in-app, indipendentemente dalla classificazione per età. Se il minore ha meno di 18 anni, a seconda dello Stato, del Paese o dell’area, la funzione è attiva di default e non si disattiva. Un codice di riscatto non genera la richiesta: i codici nel pacco si contano prima. Se la richiesta resta senza risposta entro 24 ore, va reinviata. Su Google le approvazioni di Family Link valgono solo per la fatturazione di Google Play. Su PlayStation la spesa esce dal portafoglio di chi gestisce la famiglia e il tetto mensile di default è 0."
+    },
+    {
+      "question": "Basta la marca della console o conta il PEGI del gioco?",
+      "answer": "Conta il gioco. Le etichette PEGI sono 3, 7, 12, 16 e 18. PEGI 3, scrive PEGI, è considerato adatto a tutte le fasce d’età. I videogiochi con oggetti casuali a pagamento presentati da giugno 2026 sono PEGI 16, oppure PEGI 18 se sono social casino. Un’offerta disponibile solo per un periodo o in quantità limitate, così da creare urgenza, porta a PEGI 12; se il gioco ha controlli parentali integrati e la spesa disattivata di default, può essere PEGI 7. Sui preset PlayStation Child, Early Teens e Late Teens or Older la comunicazione parte su Restrict e il limite di spesa mensile è 0. PlayStation VR e PlayStation VR2 non sono per l’uso sotto i 12 anni: è un’avvertenza di prodotto."
+    },
+    {
+      "question": "Gli accordi di casa partono dal giorno in cui si scarta?",
+      "answer": "Sì, e si rileggono. La pagina del Family Media Plan, aggiornata il 20 gennaio 2026, chiede di discuterli con i ragazzi, con zone senza schermo a tavola, durante i compiti e prima di dormire, un solo schermo alla volta, e un piano anche per chi lo scrive. Lo statement del 1° febbraio 2026 aggiunge la camera e un’ora prima di dormire. La commissione SIP raccomanda di escludere i dispositivi durante i pasti, prima di dormire e in camera. Se volete un numero di ore, l’AAP parla di meno di 1 ora al giorno per toddlers e preschoolers, fino a 1-2 ore al giorno o anche di più di intrattenimento non scolastico per bambini in età scolare e adolescenti. Nel testo, school-aged children sono i 6-12 anni e teenagers i 13-18. «Meno di 1 ora» non è, in quella frase, la soglia dei 6-12 anni."
     }
   ],
   "content": {
@@ -163,7 +97,7 @@
           "children": [
             {
               "type": "text",
-              "text": "«Che cosa gli regaliamo?» a dicembre non è solo la console, il tablet o l’orologio che chiama. Ci sono anche le cuffie, un lettore, a volte un computer. Lo smartphone ha già una guida: ",
+              "text": "«Che cosa gli regaliamo?» a dicembre non è solo la scatola. Può essere una console, un tablet, un orologio, un lettore e, in alcune case, il primo smartphone. Lo smartphone ha già una guida: ",
               "version": 1
             },
             {
@@ -180,18 +114,7 @@
             },
             {
               "type": "text",
-              "text": ". Questa è per le altre, e per non incartare un account adulto. È per chi compra, per chi scarterà e per chi a scuola spiega la stessa scatola. Le regole si leggono in due, prima del nastro.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non c’è, in queste fonti, un’età giusta per «il tablet» o «la console». Ci sono bordi pubblici sul tempo e sullo smartphone, etichette sul singolo gioco, e menu che si possono provare. Il resto è una scelta di casa, con una data in cui si rivede.",
+              "text": ". Qui si prepara il pacco prima del nastro: account di chi riceve, spesa chiusa, etichetta del gioco, accordi di casa. Le regole si leggono in due, non si improvvisano quando la carta è già nel salotto.",
               "version": 1
             }
           ]
@@ -203,7 +126,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Cosa dicono SIP, AAP e PEGI",
+              "text": "Età e prontezza, senza un’età per ogni scatola",
               "version": 1
             }
           ]
@@ -214,7 +137,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La Società italiana di pediatria, nella pagina «Digitale e bambini: le nuove raccomandazioni», invita a rinviare lo smartphone personale almeno fino ai 13 anni, a evitare l’accesso a Internet non supervisionato prima di quell’età, e a ritardare i social il più possibile anche quando la piattaforma li consente. Sui tempi, in continuità con le indicazioni del 2018: nessun dispositivo sotto i 2 anni, meno di un’ora al giorno tra i 2 e i 5, meno di due ore al giorno dopo i 5, sempre con un adulto. Pasti e momento prima di dormire senza dispositivi. Supervisione e dialogo in tutte le età. Non è l’età magica di una console. È un bordo sul dispositivo personale connesso, e sul tempo.",
+              "text": "L’American Academy of Pediatrics, nello statement pubblicato su Pediatrics il 1° febbraio 2026, scrive che la ricerca non indica un’età specifica per la prontezza allo smartphone di un adolescente, e che varia da ragazzo a ragazzo. Fra i modi per ridurre l’accesso alle app per cui non è pronto indica smartphone, telefoni a conchiglia o orologi. Non è una soglia unica del tablet, della console o del lettore.",
               "version": 1
             }
           ]
@@ -225,24 +148,69 @@
           "children": [
             {
               "type": "text",
-              "text": "L’American Academy of Pediatrics, nella guida HealthyChildren sul primo telefono, non fissa un’età unica. Il telefono è mobile: a tavola, in macchina, sul comodino. Quando lo smartphone pieno è presto, indica un telefono essenziale, un orologio che comunica, la videochiamata su un tablet, il gioco con amici solo su invito. Il primo dispositivo è un esperimento: i controlli si spiegano insieme e si scrive un ",
+              "text": "La commissione Dipendenze digitali della Società Italiana di Pediatria, nel lavoro di Bozzola e colleghi pubblicato sull’Italian Journal of Pediatrics il 23 gennaio 2026, raccomanda di rinviare lo smartphone personale almeno fino ai 13 anni e di usare modelli semplificati fino ai 18. Raccomanda di evitare Internet senza supervisione prima dei 13 anni e di abilitare i controlli genitoriali dopo. Raccomanda di rimandare i social idealmente fino ai 18 anni, e non prima dei 14. Raccomanda anche di escludere i dispositivi durante i pasti, prima di dormire e in camera. Sono raccomandazioni della commissione. Non sono una diagnosi e non sono l’età di una scatola.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Lo stesso statement AAP scrive che la scienza del campo è in gran parte osservazionale e che le associazioni trovate negli studi sono correlazionali: questo limita le conclusioni causali. Un orario di casa non dimostra un esito di salute. Si sceglie un oggetto, un account e una data in cui si rivede.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Quando organizza il testo, lo statement chiama school-aged children i 6-12 anni e teenagers i 13-18. Se la famiglia vuole un numero di ore, parla di limiti che possono andare da meno di 1 ora al giorno per toddlers e preschoolers fino a 1-2 ore al giorno, o anche di più, di media di intrattenimento non legati alla scuola, per bambini in età scolare e adolescenti. «Meno di 1 ora» non è, in quella frase, la soglia dei 6-12 anni né dei 13-18. La quantità di tempo per bambino può variare in base alla famiglia, ai bisogni, alle sere di scuola e al weekend.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Prima di chiudere il nastro",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Si crea l’account di chi riceve. Non si lascia il vostro, con la carta dentro. Poi si prova un no: un acquisto, un sito o una chat. Se il no non arriva, il pacco aspetta. Il controllo si dice, come nell’articolo sul ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
+              "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "piano media di famiglia",
+                  "text": "controllo genitori",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ".",
+              "text": ". Il menu non si trasferisce da una marca all’altra.",
               "version": 1
             }
           ]
@@ -253,7 +221,130 @@
           "children": [
             {
               "type": "text",
-              "text": "Il PEGI non classifica il regalo. Classifica il gioco: 3, 7, 12, 16 e 18, più i descrittori. Dalla revisione del giugno 2026, sui titoli presentati da allora, un’offerta d’acquisto a tempo o quantità limitati pesa sull’età, e gli oggetti casuali a pagamento portano almeno a PEGI 16. Una console può far girare un PEGI 3 e un PEGI 18. Si sceglie il gioco, poi si chiude il resto. Il denaro dentro il gioco è l’articolo su ",
+              "text": "Su iPhone e iPad, Apple chiede un gruppo «In famiglia» e un Apple Account proprio, non condiviso con un altro familiare. Se usate In famiglia per gestire quell’account, il codice di Tempo di utilizzo lo imposta la persona responsabile o il genitore sul proprio dispositivo, non su quello di chi riceve. Il percorso sulla guida è Impostazioni, Famiglia, il suo nome, Tempo di utilizzo. «Chiedi di navigare» è attivo di default per i bambini e le bambine con meno di 13 anni, e «Limita i siti web per adulti» è attivo di default sotto i 18 anni. Apple scrive che l’età varia in base allo Stato, al Paese o all’area geografica. Dove previsto dalla legge, un Apple Account creato per una persona minore di 18 anni deve far parte di un gruppo In famiglia.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "I controlli nuovi descritti da Apple sono quelli di iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS 27. Se non riuscite ad aggiornare alcuni dispositivi del gruppo, la stessa guida dice che si può continuare a usare la versione precedente di Tempo di utilizzo e dei controlli parentali. Non si aspetta l’aggiornamento per lasciare la carta aperta.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Family Link non è quel menu. Google scrive che potete creare un Account Google per vostro figlio se è minore di 13 anni o dell’età minima richiesta nel Paese, e che potete anche aggiungere la supervisione a un account già esistente. Chi gestisce deve avere almeno 18 anni, o l’età prevista nel Paese, un proprio Account Google, e risiedere nello stesso Paese del figlio. L’app del genitore, sulla stessa pagina, sta su un Android 6.0 e versioni successive, su iPhone o iPad con iOS 16 e versioni successive, o su un Chromebook che supporti le app Android. Il dispositivo del figlio che si può supervisionare è un Android 6.0 o versioni successive, un Chromebook con ChromeOS 71 o versioni successive, o un Fitbit compatibile. iPhone, iPad e computer diversi dal Chromebook non si supervisionano con Family Link.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "I limiti giornalieri di Family Link valgono per ogni dispositivo Android o Chromebook. La guida fa un esempio, non una durata consigliata: se impostate un limite giornaliero di due ore, quelle due ore sono disponibili su ciascun dispositivo. Le impostazioni di approvazione degli acquisti di Family Link valgono solo per gli acquisti fatti con la fatturazione di Google Play.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Su PlayStation, prima dei controlli, si crea una famiglia e si aggiunge chi riceve come membro. Perché i controlli tengano, l’email va verificata e l’accesso fatto in console. Quando compra sul PlayStation Store dal suo account, il pagamento esce dal portafoglio di chi gestisce la famiglia. Di default il limite mensile di spesa è 0: se deve comprare qualcosa, quella voce si cambia prima. Nei preset Child, Early Teens e Late Teens or Older, la voce Communication and User-Generated Content è Restrict e il Monthly Spending Limit è 0. Si possono cambiare le singole voci di un preset. Con Restrict sono disattivati i messaggi di testo e la chat vocale con altri giocatori; l’invio di messaggi già scritti nel gioco resta consentito. PlayStation VR e PlayStation VR2 non sono per l’uso sotto i 12 anni. È un’avvertenza di prodotto sulla pagina Sony, non una diagnosi.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Account del bambino: In famiglia e Family Link",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Non sono intercambiabili. Un iPad si prepara con In famiglia e con Tempo di utilizzo. Family Link, scrive Google, non supervisiona iPhone e iPad. Un orologio legato a un iPhone segue i controlli di quell’iPhone, non l’app di Google.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Su Apple chi riceve ha un Apple Account suo. Chiedi di acquistare, a seconda dello Stato, del Paese o dell’area, è attivato di default e non si può disattivare se il minore ha meno di 18 anni. Con quella funzione deve chiedere l’autorizzazione per scaricare o acquistare un’app, o per un acquisto in-app, indipendentemente dalla classificazione per età dell’app.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Su Google l’account si crea, con Family Link, se il figlio è minore di 13 anni o dell’età minima richiesta nel Paese. La supervisione si può aggiungere anche a un account già esistente. Chi gestisce e chi riceve devono risultare nello stesso Paese.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "tag": "h2",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Acquisti, carte e codici regalo",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La carta di chi compra non resta nell’account che si accende il giorno dello scarto. Su Apple, Chiedi di acquistare copre il download di un’app e l’acquisto in-app. Se un bambino usa un codice di riscatto, non arriva una richiesta di approvazione: i codici nel pacco si contano prima. Se ignorate la richiesta o non l’approvate entro 24 ore, chi riceve deve inviarla di nuovo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Su Google la leva degli acquisti è la fatturazione Play, non ogni negozio aperto sul tablet. Su PlayStation il tetto mensile parte da 0 e l’addebito è sul portafoglio di chi gestisce la famiglia. Il denaro dentro il gioco è l’articolo su ",
               "version": 1
             },
             {
@@ -282,7 +373,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Fasce, senza un’età per ogni scatola",
+              "text": "Il PEGI è del gioco, non della console",
               "version": 1
             }
           ]
@@ -293,7 +384,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Sotto i 2 anni il bordo SIP è netto: nessun dispositivo. Tra i 2 e i 5 anni, meno di un’ora al giorno e con un adulto. In quella fascia un account personale con negozio e carta è fuori misura. Ha più senso un oggetto acceso dall’adulto: un gioco PEGI 3 già scelto, una videochiamata sul tablet di casa, un libro sul lettore con il negozio chiuso.",
+              "text": "Il PEGI non classifica la scatola. Classifica il gioco, con le etichette 3, 7, 12, 16 e 18. Il contenuto di un gioco con rating PEGI 3, scrive PEGI, è considerato adatto a tutte le fasce d’età.",
               "version": 1
             }
           ]
@@ -304,7 +395,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Dopo i 5 anni, meno di due ore al giorno, sempre con un adulto, niente dispositivi a tavola o prima di dormire. Una console in salotto o un tablet che resta in cucina possono entrare in un accordo. Non è il momento in cui lo schermo diventa tascabile. L’Internet non supervisionato, nella stessa pagina, si rinvia fino ai 13 anni: un browser sul tablet o sul computer è già quel tema, anche se la scatola non dice «telefono».",
+              "text": "Dalla revisione descritta sulla stessa pagina, i videogiochi con oggetti casuali a pagamento presentati a PEGI da giugno 2026 saranno PEGI 16, oppure PEGI 18 se sono social casino. Se gli acquisti di contenuti nel gioco sono disponibili solo per un periodo limitato o in quantità limitate, così da creare urgenza, il gioco è classificato PEGI 12. Se ha strumenti di controllo parentale integrati e la spesa disattivata di default, può essere un PEGI 7.",
               "version": 1
             }
           ]
@@ -315,7 +406,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Lo smartphone personale resta nell’altra guida. Un orologio o un tablet la aggirano solo se sono, di fatto, un telefono pieno: negozio, social, chat con sconosciuti, ricarica sul comodino. Se il PEGI è sopra l’età di chi scarta, la console può arrivare e il disco resta chiuso fino alla revisione. È la stessa regola di un film.",
+              "text": "Si sceglie il gioco che si accende il giorno dello scarto. Se l’etichetta è sopra l’età di chi scarta, la console può arrivare e quel titolo resta chiuso fino alla data che avete scritto sul foglio di casa. Sui preset PlayStation già citati la comunicazione parte ristretta e la spesa parte da 0, e un gioco su PS5, in quelle schede, si avvia se l’età in etichetta è uguale o inferiore a quella del bambino.",
               "version": 1
             }
           ]
@@ -327,7 +418,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Console",
+              "text": "Accordi di casa dal primo giorno",
               "version": 1
             }
           ]
@@ -338,24 +429,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Si giudica il PEGI del gioco che si accende il 25, non la marca. L’account è di chi riceve, la spesa parte da zero o da un tetto già deciso, la chat è chiusa finché non c’è una regola, la console sta in una stanza comune la prima settimana. Se la domanda diventa «gioca troppo», il criterio è l’articolo su ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/videogiochi-e-ragazzi-quando-preoccuparsi",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "videogiochi e ragazzi",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ".",
+              "text": "La pagina HealthyChildren sul Family Media Plan, aggiornata il 20 gennaio 2026, chiede di creare regole che funzionino per la famiglia e di discuterle con i ragazzi. Fra gli esempi: zone senza schermo, come la tavola, durante i compiti e prima di dormire; un solo schermo alla volta; controlli parentali su tempo, download, contatti e acquisti, anche sulle console. Il piano vale per ogni membro, compreso chi lo scrive. L’inizio della scuola, l’estate e le vacanze sono i momenti che la pagina indica per rileggerlo.",
               "version": 1
             }
           ]
@@ -366,516 +440,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Su PlayStation servono una famiglia e un account bambino, con l’email verificata e l’accesso fatto in console: altrimenti i controlli non tengono. Il limite mensile, di default, è 0, e l’addebito esce dal portafoglio di chi gestisce la famiglia. I preset pubblicati — Child, Early Teens, Late Teens or Older — partono tutti con la comunicazione ristretta e quel tetto a 0. Si possono cambiare. Con Communication and User-Generated Content su Restrict si disattivano testi e chat vocale con altri giocatori (i messaggi precompilati restano), la condivisione e la visione di contenuti degli utenti, e il collegamento di alcuni servizi esterni. Un’eccezione per un gioco si chiede: la notifica arriva a chi gestisce la famiglia, e si decide prima del pranzo. Sulla stessa pagina Sony indica che PlayStation VR e VR2 non sono per l’uso sotto i 12 anni. È un’avvertenza di prodotto, non una diagnosi.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su Nintendo spesa e filtro dello shop si impostano dall’account di chi supervisiona. Spending Restrictions disattiva acquisti e rinnovi su Switch, Switch 2 e Nintendo Store, compresi gli ordini fisici. Il filtro per età limita lo shop in base all’età del giocatore. La comunicazione aperta si mette su Restricted per tutti i software o solo per alcuni. Il tempo di gioco sta nell’app, e per usarla serve un account di un adulto, almeno 18 anni. Le restrizioni partono quando la console è online.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su Xbox il percorso è Microsoft, più sotto. Il tempo conta finché l’account resta connesso: spegnerla non chiude il conteggio.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Tablet",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un tablet non è più sicuro perché è più grande di un telefono. Può essere la videochiamata della guida AAP. Può essere un negozio, un browser e una camera. Si ricarica fuori dalla camera, come nel pezzo su ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "telefono e sonno",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ". I controlli si dichiarano, come nell’articolo sul ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "controllo genitori",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ". Il menu non si trasferisce da una marca all’altra.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su iPad servono In famiglia e un Apple Account del bambino, non condiviso. Il codice di Tempo di utilizzo si imposta dal dispositivo di un genitore, non sul suo iPad: Impostazioni, Famiglia, il suo nome, Tempo di utilizzo. Da lì si chiudono app e siti, si scelgono i contatti di Messaggi, FaceTime e Telefono, si dà un tempo a giochi e intrattenimento. Chiedi di acquistare conferma app e acquisti in-app. In alcune aree, sotto i 18 anni, è già attivo e non si disattiva. Un codice di riscatto non genera la richiesta: i codici nel pacco si contano prima. Chiedi di navigare, nella guida Apple in italiano, è attivo di default sotto i 13 anni, e «Limita i siti web per adulti» sotto i 18. L’età può cambiare con l’area. I controlli descritti per iOS 27 e iPadOS 27 richiedono i dispositivi della famiglia aggiornati; se non lo sono, resta il Tempo di utilizzo precedente. Non si aspetta l’aggiornamento per lasciare la carta aperta.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Family Link non supervisiona iPhone e iPad.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su Android, se il Paese lo prevede, Family Link chiede a chi gestisce almeno 18 anni, o l’età locale, e di vivere nello stesso Paese del figlio. Crea l’account sotto i 13 anni o sotto l’età minima locale, oppure aggiunge la supervisione a un account già esistente. Si decidono le app, il filtro su Google Play, l’ora di dormire e un limite giornaliero. Il limite è per dispositivo: la guida italiana fa l’esempio di due ore e precisa che valgono su ciascun Android o Chromebook, non come tetto unico. L’approvazione degli acquisti vale solo per la fatturazione Play. Gli account Google Workspace for Education non si gestiscono così: il tablet della scuola non è quello di casa.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su Fire i controlli che restringono navigazione, acquisti, video, fotocamera e posizione sono per un profilo adulto, da 13 anni. Sotto i 13 la guida manda a un profilo bambino. Quei controlli non tolgono i contenuti già classificati come maturi: possono restare in app, musica, libri e nel negozio. La password non è quella della schermata di blocco. Se si dimentica, Amazon indica il ripristino di fabbrica.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Smartwatch per bambini",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La guida AAP mette un orologio che comunica fra le alternative allo smartphone pieno. Non è per questo un oggetto innocuo: chiama, spesso localizza, a volte chatta, e il negozio sta sull’account a cui è legato.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "In Italia non si segue Apple Watch For Your Kids. La pagina Apple pubblicata il 14 settembre 2026 dice che quella configurazione non è disponibile in Italia, oltre che in Corea, nella Cina continentale e in altri Paesi. Dove esiste, l’orologio cellular si associa all’iPhone di un adulto e da lì si scelgono contatti, Schooltime e Chiedi di acquistare. Qui quella voce non c’è. Se l’orologio resta legato al telefono di un adulto, i controlli sono quelli di quel telefono. Se ha un’app sua, i controlli sono quelli dell’app.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Per un dispositivo che ascolta, localizza o parla, la scheda del Garante sugli smart toys è il metro, anche se la scatola dice «orologio». Si legge l’informativa. Si danno solo i dati necessari; per l’account del minore si può usare uno pseudonimo. Si spengono i sensori che non servono: l’esempio della scheda è la geolocalizzazione. Memoria, microfono, Wi-Fi e Bluetooth si concedono all’app solo se servono. Password lunga, e si spegne quando non si usa: acceso in casa può raccogliere abitudini di tutta la famiglia. Foto e video dall’app non si lasciano condividere da soli. Se passa a un cugino, si chiude l’account e si cancellano i dati. Il Garante richiama la privacy by design e by default del Regolamento UE/2016/679: dovere di chi progetta, criterio di chi sceglie.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il tetto di spesa sta sull’account collegato. Su Apple un codice regalo non passa da Chiedi di acquistare, come nell’articolo sugli acquisti.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Cuffie e auricolari",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Le cuffie cambiano quanto a lungo e quanto forte si ascolta, e isolano dalla stanza. Non sono una misura dell’udito di chi le scarta.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La decisione della Commissione 2009/490/CE, del 23 giugno 2009, fissa il requisito per le norme sui lettori musicali personali. L’articolo 3 limita l’esposizione nel tempo: a 80 dB(A), 40 ore a settimana; a 89 dB(A), 5 ore a settimana, con un passaggio lineare. Il dispositivo deve avvisare del rischio e di come evitarlo. Nel considerando 6 la Commissione riporta il parere SCENIHR del 13 ottobre 2008: il rischio di perdita uditiva permanente è legato a oltre 40 ore a settimana sopra 89 dB(A) per almeno cinque anni, e la decisione dice che quei modi d’uso erano diventati comuni, specie fra bambini e adolescenti. È un requisito di prodotto, non un esame fatto in casa e non un dato italiano del 2026.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Lo standard OMS-ITU, scheda del 18 settembre 2019, chiede al lettore due modalità di «quota di suono»: adulti, 80 dB per 40 ore a settimana; bambini, 75 dB per 40 ore a settimana. Chiede anche la riduzione automatica del volume e un controllo per i genitori protetto da password. È come lo standard dice che l’apparecchio dovrebbe funzionare, non la prova che le cuffie nel pacco lo facciano.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su iPhone, iPad e Apple Watch la notifica scatta, nell’esempio della guida, oltre 80 dB per 40 ore negli ultimi 7 giorni. Vale per i media: le telefonate non contano. Dopo, alla connessione successiva, il volume parte più basso e si può rialzare. In alcuni Paesi la notifica non si spegne. Il tetto che non si cambia da soli sta altrove: su iPhone, Impostazioni, Suoni e feedback aptico, Salute dell’udito, Riduci audio intenso; su iPad, Impostazioni, Suoni, Salute dell’udito. Per bloccare la modifica a un familiare con Tempo di utilizzo, la guida iPhone indica Impostazioni, Tempo di utilizzo, Restrizioni contenuti e privacy, Riduci audio suoni intensi, Non consentire. Si prova sul dispositivo a cui le cuffie si collegheranno. Il limite sta lì, non sulla scatola.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "E-reader",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un lettore con negozio e browser chiusi non è un tablet. Se ha app e video, valgono le regole del tablet.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su un Kindle compatibile: Home, Menu, Controlli parentali, Amazon Kids, Aggiungi profilo, PIN se richiesto, nome e data di nascita, poi i libri da includere. Il PIN blocca anche browser, negozi Kindle e Audible, cloud e Goodreads. Kindle Scribe, in quella guida, non ha i profili bambino: resta il PIN sulle stesse voci. Un Scribe «col profilo già pronto» va verificato.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il Parent Dashboard, sui dispositivi con Amazon Kids, elenca limiti di tempo, filtri di età e il blocco di negozio, acquisti in-app e navigazione. Non alza il tempo SIP: chiude ciò che non è lettura. Su Fire sotto i 13 anni si crea il profilo bambino. Da 13, Impostazioni, Profilo e controlli parentali, password diversa da quella di blocco, sapendo che i contenuti maturi già sul dispositivo restano.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il computer, se è il regalo",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Un PC «per la scuola» non ha l’account sistemato dalla scuola. Che cosa si fa da soli sta nell’articolo su ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/compiti-e-ai-senza-delegare-il-pensiero",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "compiti e AI",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ", non si improvvisa il 25.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Serve un gruppo famiglia Microsoft e l’account di chi riceve, non il vostro con la carta dentro. Il tempo di schermo si imposta su family.microsoft.com o nell’app, per Windows, Xbox e, alla voce Mobile, solo Android: giorno, orario, ore. Su Xbox il conteggio prosegue finché l’account è connesso. I filtri di app e giochi valgono su Windows e Xbox. I filtri di siti valgono nel browser supportato, oggi Edge. Con il filtro dei siti inappropriati acceso, gli altri browser sono bloccati e si possono sbloccare a mano. Di default, in quella guida, i siti per adulti sono bloccati e le ricerche Bing sono filtrate.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il tetto di spesa è il Family Safety dell’articolo sugli acquisti: credito caricato, conto che non va in rosso, approvazione sopra il limite di età o a credito finito. Sul computer condiviso ciascuno esce dal proprio account. L’account adulto lasciato aperto è il regalo vero.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Prima di incartare, per ecosistema",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Si crea l’account di chi riceve, si imposta il pagamento da adulti, si esce. Poi si prova un no: un acquisto, un sito o una chat. Se il no non arriva, il pacco aspetta.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "tag": "ul",
-          "listType": "bullet",
-          "version": 1,
-          "children": [
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Apple.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " In famiglia, account del bambino. Dal vostro dispositivo: Impostazioni, Famiglia, il suo nome, Tempo di utilizzo, codice impostato da voi. Chiedi di acquistare acceso. Codici regalo contati a parte. Cuffie: Riduci audio intenso, modifica non consentita.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Google.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Family Link, stesso Paese. Limite giornaliero per ogni dispositivo, non uno solo per tutti. Approvazione solo sulla fatturazione Play. Filtro su app e giochi. Non copre l’iPad.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "PlayStation.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Account bambino, email verificata, accesso in console. Limite mensile a 0, o a una cifra già scritta: Impostazioni, Famiglia e controlli parentali, Gestione famiglia, il bambino, Limite di spesa mensile. Comunicazione su Restrict.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Nintendo.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Account adulto che supervisiona. Spending Restrictions selezionato. Shop filtrato per età. Comunicazione su Restricted. Prova con la console online.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Microsoft.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Voi organizzatori, account di chi riceve. Tetto di spesa e tempo di schermo su family.microsoft.com. Xbox disconnessa a fine uso. Browser: filtro su Edge, e nessun altro browser lasciato aperto.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Amazon.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Kindle: profilo bambino e PIN, oppure solo PIN se è un Scribe. Fire sotto i 13: profilo bambino. Da 13: password dei controlli annotata.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Shop allineato al PEGI. Chat del primo mese chiusa, o solo contatti noti. Il controllo si dice.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Regole di casa, e come si dicono",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Come negli ",
+              "text": "Lo statement del 1° febbraio 2026 aggiunge zone senza telefono ai pasti, in camera, un’ora prima di dormire e durante i compiti, e un solo schermo alla volta. La commissione SIP raccomanda di escludere i dispositivi durante i pasti, prima di dormire e in camera. Come negli ",
               "version": 1
             },
             {
@@ -885,146 +450,31 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "accordi di schermo per ragazzi 8–14",
+                  "text": "accordi di schermo",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ", poche righe prima del pacco, lette insieme. Chi riceve dice quale gioco o quale libro vuole sulla lista. Chi compra scrive tetto e data. Il foglio si deve rileggere a gennaio senza interpretarlo.",
+              "text": ", le voci si scrivono prima del pacco e si leggono insieme. La ricarica fuori dalla camera è il pezzo su ",
               "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
+            },
+            {
+              "type": "link",
+              "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "telefono, notifiche e sonno",
+                  "version": 1
+                }
+              ]
+            },
             {
               "type": "text",
-              "text": "Si fa prima del nastro, non con la scatola aperta e i nonni in salotto. Tre frasi, se il 10 gennaio sono ancora vere: l’account è di chi riceve e la carta passa da chi compra, oppure la spesa è zero; si ricarica in cucina, e a tavola e prima di dormire resta lì; il 10 si rivede, e si apre una cosa solo se sonno e scuola reggono.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "tag": "ul",
-          "listType": "bullet",
-          "version": 1,
-          "children": [
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ricarica.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Fuori dalla camera.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Pasti e sonno.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Il regalo resta sul mobile, come sulla pagina SIP.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Tetto.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Una cifra, o zero, e chi approva. I codici contano dentro.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Lista corta.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Un gioco, o pochi libri, il primo mese.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Conseguenza.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Corta, prevista, privata.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Revisione.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Una data. Se reggono sonno, scuola e tono, si apre una cosa. Se no, si stringe.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "«Ho messo un codice perché la carta è la mia, e lo rivediamo il 10» non è un lucchetto scoperto per caso. La seconda versione rompe il foglio.",
+              "text": ". Chi riceve dice quale gioco vuole sulla lista. Chi compra scrive il tetto di spesa e la data in cui si rivede.",
               "version": 1
             }
           ]
@@ -1036,7 +486,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se il regalo arriva da nonni o parenti",
+              "text": "Orologio, tablet, lettore",
               "version": 1
             }
           ]
@@ -1047,7 +497,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se siete in tempo: «Se volete un regalo tech, scriveteci il modello. L’account lo prepariamo noi.» Evita un PEGI 18 già installato con una carta dentro.",
+              "text": "Un orologio che comunica è una delle alternative che l’AAP mette accanto a smartphone e telefoni a conchiglia, per ridurre l’accesso alle app. Non è per questo senza account. Se chiama, localizza o apre un negozio, la spesa e i contatti stanno sull’account a cui è legato. Se quell’account è un iPhone, Family Link non lo supervisiona.",
               "version": 1
             }
           ]
@@ -1058,7 +508,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se la scatola c’è già, si ringrazia e non si smonta il regalo in pubblico. «Lo apriamo domani dopo pranzo, mezz’ora, così impostiamo l’account insieme.» Il 25 si legge il PEGI e si aggiorna il foglio. Il menu si impara il giorno dopo.",
+              "text": "Un tablet non è più adatto perché è più grande di un telefono. Può essere la videochiamata di casa oppure un browser con la carta. Su iPad valgono In famiglia e Tempo di utilizzo. Su Android vale Family Link, con il limite giornaliero contato su ciascun dispositivo, come nell’esempio delle due ore.",
               "version": 1
             }
           ]
@@ -1069,7 +519,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Se qualcuno l’ha acceso col proprio account e la propria carta, quella sera non si usa. Il giorno dopo si toglie il pagamento, si esce, si crea l’account di chi riceve. I giochi sull’account sbagliato non sono un motivo per tenerlo. Se il PEGI è sopra l’età, il disco resta chiuso fino alla revisione: a chi ha regalato si dice in privato, non in platea. Se è uno smartphone, l’altra guida viene prima della SIM. Console e cuffie, se arrivano insieme, si impostano insieme: le cuffie senza tetto di volume sono metà lavoro.",
+              "text": "Un lettore con il negozio aperto è una spesa, non solo pagine. Prima del nastro si chiude la spesa sull’account di chi riceve, con la stessa regola della carta: su Apple i codici di riscatto non passano da Chiedi di acquistare; su Google l’approvazione riguarda la fatturazione Play. In queste pagine non c’è un’etichetta PEGI del lettore. Il PEGI è dei giochi. Se il regalo è un computer, vale lo stesso criterio di account e di carta: i passaggi del menu si provano sulla guida del sistema che avete in casa, prima di incartare. Le cuffie si collegano a quel dispositivo: il tetto di spesa e l’account sono quelli già impostati lì.",
               "version": 1
             }
           ]
@@ -1081,248 +531,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Errori che si vedono il 26",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "tag": "ul",
-          "listType": "bullet",
-          "version": 1,
-          "children": [
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Account vostro, carta memorizzata.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Il primo acquisto non chiede niente.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Controlli a gennaio.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " La chat è già aperta. Rifarli dopo è più difficile.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Codici regalo.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Su Apple non passano da Chiedi di acquistare. Sono euro lo stesso.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Family Link su un iPad.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Non lo supervisiona. Il menu è In famiglia.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Due ore di Google come tetto di casa.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Nell’esempio della guida sono due ore per ogni dispositivo.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Fire con i contenuti maturi ancora dentro.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " I controlli del profilo adulto non li cancellano.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Password Fire dimenticata.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Non è quella del blocco schermo. Si arriva al ripristino.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Guida Apple Watch di un altro Paese.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Al 14 settembre 2026, in Italia For Your Kids non c’è.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Cuffie senza «Non consentire».",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " La notifica avvisa, poi il volume si rialza.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Scribe col profilo bambino.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " In quella guida il profilo non c’è.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Xbox lasciato connesso.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Il tempo conta finché l’account è dentro.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Chat «tanto sono i compagni».",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Su PlayStation e Nintendo la chiusura è un’impostazione. I compagni si aggiungono se il foglio lo dice.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "PEGI sulla scatola della console.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " La scatola non è il gioco.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Checklist da stampare",
+              "text": "Se il pacco arriva già scelto",
               "version": 1
             }
           ]
@@ -1333,231 +542,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Si può stampare la pagina o copiare l’elenco.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "tag": "ul",
-          "listType": "bullet",
-          "version": 1,
-          "children": [
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Account",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " di chi riceve, email verificata se serve.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Prova del no:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " un acquisto, un sito o una chat rifiutati davvero.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Spesa",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " a zero o cifra scritta. Niente carta sull’account sbagliato. Codici contati.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "PEGI",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " del gioco allineato al filtro dello shop. Browser filtrato, se c’è.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Chat",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " chiusa o solo contatti visti. PlayStation: Restrict. Nintendo: Restricted.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Cuffie:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Riduci audio intenso, modifica bloccata.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Orologio:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " informativa letta, geolocalizzazione spenta se non serve, password, spento quando non si usa.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Lettore:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " profilo bambino o PIN. Fire sotto i 13: profilo bambino. Password annotata.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Computer:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " account separato, tempo di schermo, Edge filtrato, uscita a fine uso.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Casa:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " ricarica fuori dalla camera, tre frasi lette insieme, data sul calendario.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Smartphone:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " l’altra guida, prima della SIM.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Regalo da fuori:",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " modello chiesto prima, oppure apertura il giorno dopo. Se è già acceso, account rifatto.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Chiudere senza panico",
+              "text": "Si ringrazia, e non si accende un account adulto in salotto se i controlli non ci sono. Si può aprire il giorno dopo, insieme. Se la carta è già dentro, si toglie il pagamento e si passa all’account di chi riceve prima del primo gioco. Se il PEGI del gioco è sopra l’età di chi scarta, quel titolo resta nella scatola fino alla data scritta sul foglio. Se è uno smartphone, si legge la guida dedicata prima di inserire la SIM.",
               "version": 1
             }
           ]
@@ -1568,111 +553,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il pacco può essere una console con un PEGI visto, lo store a zero e tre righe sul frigo. Può essere un lettore col negozio chiuso, o cuffie col tetto bloccato. Non il modello «che hanno in classe», acceso con la vostra carta. Se manca il tempo, il minimo è l’account giusto e la spesa chiusa. Il nastro viene dopo. Il 10 gennaio si cambia una cosa sola: o si allenta, o si stringe.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Domande corte",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Una console è più sicura di uno smartphone?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "È un oggetto diverso, non un lasciapassare. Lo smartphone personale, per la SIP, si rinvia almeno fino ai 13 anni perché sta in tasca ed è una porta su Internet e sui social. Una console sta in una stanza, ma ha shop, chat e acquisti. Sui preset PlayStation pubblicati, anche il livello più alto parte con la comunicazione ristretta e il tetto mensile a 0. Si giudica dal PEGI del gioco che accenderete, dall’account e da quel tetto, non dalla marca della scatola.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "I controlli si attivano dopo Natale, con calma?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "No. Il giorno in cui si scarta è tardi per inventarli. Account di chi riceve, approvazione degli acquisti o tetto a zero, filtro di età e chat chiusa si provano prima del nastro. Su PlayStation il limite mensile parte da 0. Un codice regalo, su Apple, non passa da Chiedi di acquistare: va contato prima. Su Fire la password dei controlli non è quella della schermata di blocco: se si perde, la guida Amazon indica il ripristino di fabbrica.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Lo smartwatch sostituisce il primo smartphone?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Può essere l’alternativa di cui parla la guida AAP: comunicare senza il telefono pieno. Non è automaticamente più innocuo. La pagina Apple pubblicata il 14 settembre 2026 dice che Apple Watch For Your Kids non è disponibile in Italia, quindi quel percorso non si segue qui. Un orologio che chiama e localizza si tratta come un dispositivo connesso: informativa letta, geolocalizzazione spenta se non serve, password, spesa chiusa sull’account a cui è legato. L’età dello smartphone personale resta la guida dedicata.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h3",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Che cosa faccio se il regalo arriva dai nonni già scelto?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Si ringrazia, e non si accende l’account in salotto se i controlli non ci sono. Si può dire che si apre il giorno dopo, con mezz’ora insieme. Se è già configurato con un account adulto e una carta, si toglie il pagamento e si passa all’account di chi riceve prima del primo gioco. Se il PEGI è sopra l’età, il gioco resta nella scatola fino alla data di revisione. Se è uno smartphone, si legge la guida dedicata prima di inserire la SIM.",
+              "text": "Il minimo, se manca il tempo, è l’account giusto e la spesa chiusa. Il nastro viene dopo. Alla rilettura, nelle vacanze come indica la pagina del piano media, il foglio si rivede: o si allenta, o si stringe.",
               "version": 1
             }
           ]
@@ -1684,5 +565,5 @@
       "version": 1
     }
   },
-  "readingTime": 18
+  "readingTime": 10
 }
