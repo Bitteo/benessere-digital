@@ -1,118 +1,91 @@
 {
   "slug": "primo-smartphone-eta-e-regole",
   "title": "Primo smartphone: a che età e con quali regole",
-  "excerpt": "Età, prontezza e regole prima del regalo: SIP e AAP, il quadro italiano, alternative ponte, configurazione di iOS e Android, e un patto da rivedere.",
+  "excerpt": "Età, prontezza e regole prima del regalo: la SIP, l’AAP, il consenso privacy a 14 anni, modelli semplificati, iPhone, Android e un patto da rivedere.",
   "cover": "/images/covers/primo-smartphone-eta-e-regole.png",
   "coverAlt": "Illustrazione editoriale a linee: famiglia e bambino al primo smartphone insieme, libri a fianco.",
   "publishedAt": "2026-11-18T09:00:00.000+01:00",
-  "updatedAt": "2026-10-10T09:00:00.000+02:00",
-  "authorSlugs": ["matteo-foroni"],
-  "categorySlugs": ["genitori-e-scuola", "schermo-e-tempo"],
-  "readingTime": 31,
+  "updatedAt": "2026-12-18T09:00:00+01:00",
+  "authorSlugs": [
+    "matteo-foroni"
+  ],
+  "categorySlugs": [
+    "genitori-e-scuola",
+    "schermo-e-tempo"
+  ],
+  "readingTime": 16,
   "status": "published",
   "seo": {
-    "metaTitle": "Primo smartphone: età, regole e configurazione",
-    "metaDescription": "Guida pillar: SIP (non prima dei 13), prontezza AAP, consenso privacy a 14 anni, alternative, passi iOS e Android e patto prima del regalo.",
+    "metaTitle": "Primo smartphone: età, prontezza e regole",
+    "metaDescription": "Smartphone personale almeno dai 13 anni e modelli semplificati fino ai 18, secondo la SIP. L’AAP non indica un’età unica: prontezza, regole e controlli.",
     "noIndex": false
   },
   "sources": [
     {
-      "title": "SIP — Digitale e bambini: le nuove raccomandazioni",
-      "url": "https://sip.it/2026/01/27/digitale-e-bambini-le-nuove-raccomandazioni-sip/",
-      "note": "Pagina del 27 gennaio 2026. Smartphone personale non prima dei 13 anni; Internet non supervisionato prima dei 13; social il più tardi possibile; niente dispositivi a tavola e prima di dormire; tetti di tempo del 2018 confermati."
+      "title": "Bozzola e colleghi — Digital media exposure and pediatric health (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910747/",
+      "note": "Ital J Pediatr. 2026 Jan 23;52:30. DOI 10.1186/s13052-026-02198-6. Testo aperto della commissione Dipendenze digitali della Società Italiana di Pediatria. Frasi usate: «Delay introduction of personal smartphones until at least 13 years of age; use simplified models until 18.» «Avoid unsupervised Internet access before age 13; enable parental controls thereafter.» «Postpone social media access ideally until 18, but not earlier than 14 years.» «Prohibit device use during meals, before bedtime, and within bedrooms.» Gli esiti di salute della revisione non sono ripresi nell’articolo. Sono raccomandazioni della commissione, non una legge sul possesso del telefono."
     },
     {
-      "title": "SIP — Il bambino digitale",
-      "url": "https://sip.it/il-bambino-digitale/",
-      "note": "Stesse raccomandazioni e modello delle 7 P. Non usiamo le cifre sanitarie riportate in pagina."
+      "title": "Munzer, Parga-Belinkie, Milkovich e colleghi — Digital Ecosystems, Children, and Adolescents (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122503/",
+      "note": "Pediatrics. 2026 Feb 1;157(2):e2025075320. DOI 10.1542/peds.2025-075320. Policy statement dell’AAP. «Research does not point to a specific age for teen smartphone readiness, and it varies by teen.» «Considerations include: teen digital media literacy, truthfulness with caregivers, ability to navigate conflict in social situations, and practical needs.» «Various smartphones, flip phones, or watches can minimize access to apps teens may not be ready for.» «Establish phone-free zones during mealtimes, in bedrooms, an hour before bed, and during homework. Use one screen at a time, and turn off TV when not actively viewing.» «The amount of screen media time spent per child might vary based on each family, their needs, and school nights versus weekends.» «Time limits might range from <1 hour/day for toddlers and preschoolers to 1 to 2 hours/day or more of entertainment (not school-related) media for school-aged children and teens.» Titoli di sezione: «School-Aged Children (6-12 Years)» e «Teenagers (13-18 Years)». «the science in this field is primarily observational» e «associations identified in existing studies are correlational». Controlli su «time, downloads, contacts, purchases»."
     },
     {
-      "title": "AAP / HealthyChildren — Your Child’s First Phone: Are They Ready?",
+      "title": "HealthyChildren — Your Child’s First Phone: Are They Ready?",
       "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Cell-Phones-Whats-the-Right-Age-to-Start.aspx",
-      "note": "Aggiornata il 3 giugno 2026. Nessuna età unica. Domande su uso, responsabilità, altri modi di stare in contatto. Telefono come esperimento. Controlli impostati insieme."
-    },
-    {
-      "title": "AAP — Getting Your First Phone",
-      "url": "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/getting-your-first-phone/",
-      "note": "Scheda del 3 aprile 2026, rivolta ai ragazzi. Nel riassunto della ricerca non c’è un’età perfetta unica. Partire con poche funzioni e senza far coincidere telefono e social. I dati sanitari della scheda non sono ripresi nell’articolo."
-    },
-    {
-      "title": "AAP Family Media Plan",
-      "url": "https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx",
-      "note": "Strumento per il piano media di famiglia."
+      "note": "Last Updated 6/3/2026. Jenny Radesky, MD, FAAP. Il telefono è mobile e «may interrupt or push out» conversazione, compiti, sport o sonno. «everyone else has one». Alcuni adolescenti «regret getting a smartphone early» per «distractions or social drama». Domande su uso, responsabilità, litigi online, telefono in classe, regola della scuola, altri modi di stare in contatto, momento fisso. «a flip phone or watch that allows communication». Se non è pronto, «that’s OK too». Controlli impostati insieme. «Treat getting a phone like an experiment.»"
     },
     {
       "title": "HealthyChildren — How to Make a Family Media Plan",
       "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
-      "note": "Aggiornata il 20 gennaio 2026. Zone senza schermo, un solo schermo per volta, piano anche per gli adulti, revisione a inizio scuola, in estate e nelle vacanze."
-    },
-    {
-      "title": "Regolamento (UE) 2016/679, articolo 8",
-      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32016R0679",
-      "note": "Consenso dei minori per i servizi della società dell’informazione: default 16 anni, gli Stati possono scendere non sotto i 13."
+      "note": "Last Updated 1/20/2026. Zone senza schermo «such as the dinner table, during homework and before bed». «one screen at a time». Autoplay e notifiche «designed to keep kids engaged longer». Piano «for every member of your family, including yourself». Revisione «The beginning of each school year or during summer and holiday breaks» e quando il ragazzo cresce. Controlli su «time, downloads, contacts, purchases»."
     },
     {
       "title": "Normattiva — d.lgs. 196/2003, art. 2-quinquies",
       "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-06-30;196~art2quinquies",
-      "note": "Testo in vigore dal 19 settembre 2018, decreto aggiornato all’atto del 19 febbraio 2026. Consenso del minore dai quattordici anni per i servizi della società dell’informazione, quando il trattamento si basa sul consenso."
-    },
-    {
-      "title": "MIM — Nota 5274 dell’11 luglio 2024",
-      "url": "https://www.mim.gov.it/documents/20182/7975243/m_pi.AOODPIT.REGISTRO+UFFICIALE%28U%29.0005274.11-07-2024.pdf/bc4c9df9-c36f-aa79-d582-e0903ac162e3?version=1.0",
-      "note": "Primo ciclo: divieto di uso in classe del cellulare, anche didattico, con eccezioni per PEI, PDP e condizioni personali documentate. Pc e tablet restano possibili con i docenti."
-    },
-    {
-      "title": "MIM — Circolare 3392 del 16 giugno 2025 (PDF)",
-      "url": "https://www.mim.gov.it/documents/20182/0/m_pi.AOODPIT.REGISTRO+UFFICIALE%28U%29.0003392.16-06-2025+%282%29.pdf/80241c55-1b9e-1b8b-46b7-599854ceef58?version=1.0",
-      "note": "Secondo ciclo: divieto in orario scolastico, anche didattico. Eccezioni per PEI, PDP, necessità personali e indirizzi tecnologici di informatica e telecomunicazioni. Le cifre sanitarie del preambolo non sono riprese nell’articolo."
-    },
-    {
-      "title": "MIM — Disposizioni smartphone nel secondo ciclo",
-      "url": "https://www.mim.gov.it/-/disposizioni-in-merito-all-uso-degli-smartphone-nel-secondo-ciclo-di-istruzione-1",
-      "note": "Pagina del 16 giugno 2025 che presenta la circolare 3392."
+      "note": "Testo in vigore dal 19-9-2018. «il minore che ha compiuto i quattordici anni può esprimere il consenso al trattamento dei propri dati personali in relazione all’offerta diretta di servizi della società dell’informazione.» Sotto quell’età, se il trattamento si fonda sull’articolo 6, paragrafo 1, lettera a), del Regolamento, il consenso lo presta chi esercita la responsabilità genitoriale. Informazioni «comprensibile dal minore»."
     },
     {
       "title": "Apple — Tempo di utilizzo per iPhone e iPad del bambino",
       "url": "https://support.apple.com/it-it/108806",
-      "note": "Pubblicata il 25 settembre 2026. Impostazioni, Famiglia, nome, Tempo di utilizzo. Codice sul dispositivo del genitore. Chiedi di navigare sotto i 13 e «Limita i siti web per adulti» sotto i 18, età variabile per area."
+      "note": "Data di pubblicazione: 29 ottobre 2026. Controlli descritti per iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS 27. Se un dispositivo non si aggiorna, resta la versione precedente. Account proprio. «Se usi “In famiglia” […] la persona responsabile della famiglia o il genitore/tutore deve impostare il codice di “Tempo di utilizzo” sul proprio dispositivo, non sul dispositivo di tuo figlio o tua figlia.» Percorso: Impostazioni, Famiglia, nome, Tempo di utilizzo. «La funzione “Chiedi di navigare” è attiva di default per i bambini e le bambine con meno di 13 anni, mentre l’opzione “Limita i siti web per adulti” è attiva di default sotto i 18 anni.» «L’età varia in base allo stato, al Paese o all’area geografica.» «un Apple Account creato per una persona minore di 18 anni deve far parte di un gruppo di “In famiglia”», dove previsto dalla legge. In alcune aree Tempo di utilizzo, Chiedi di acquistare e le restrizioni dei contenuti per le app non si disattivano."
     },
     {
       "title": "Apple — Chiedi di acquistare",
       "url": "https://support.apple.com/it-it/105055",
-      "note": "Pubblicata il 17 settembre 2026. Percorso: Impostazioni, Famiglia, nome, App e siti web, Restrizioni. Codici di riscatto, aggiornamenti e nuovi download di acquisti già fatti non generano la richiesta."
-    },
-    {
-      "title": "Apple — Apple Watch per un familiare",
-      "url": "https://support.apple.com/en-us/109036",
-      "note": "Pubblicata il 14 settembre 2026. Apple Watch For Your Kids non è disponibile in Italia."
+      "note": "Data di pubblicazione: 30 ottobre 2026. Apple Account proprio, «non condivida un account con altre persone». «Chiedi di acquistare è attivato di default e non può essere disattivato se il minore ha meno di 18 anni.» Autorizzazione «per scaricare o acquistare un’app o effettuare un acquisto in-app, indipendentemente dalla classificazione per età dell’app.» «utilizza un codice di riscatto, non riceverai una richiesta di approvazione o rifiuto» vale anche per un nuovo download di un acquisto già fatto e per un aggiornamento. «Se ignori la richiesta o non la approvi entro 24 ore, il minore o la minore dovrà inviare nuovamente la richiesta. In iOS 16.1 o iPadOS 16.1 o versioni precedenti, le richieste rifiutate o ignorate vengono eliminate dopo 24 ore.» Il genitore va tra i contatti del minore."
     },
     {
       "title": "Google For Families — Iniziare a usare Family Link",
       "url": "https://support.google.com/families/answer/7101025?hl=it",
-      "note": "Non supervisiona iPhone e iPad. Il limite giornaliero vale per ciascun dispositivo. Genitore almeno 18 anni, o l’età locale, stesso Paese."
-    },
-    {
-      "title": "Google For Families — Approvazioni degli acquisti su Google Play",
-      "url": "https://support.google.com/families/answer/7039872?hl=it",
-      "note": "Family Link, Controlli Google Play, Richiedi approvazione per: tutti i contenuti, solo a pagamento, solo in-app, oppure mai. Vale per la fatturazione Play."
+      "note": "Account del figlio se è «minore di 13 anni o dell’età minima richiesta nel tuo paese». Genitore «almeno 18 anni (o l’età prevista nel tuo paese)», «nello stesso paese». App del genitore: «Android (6.0 e versioni successive), iPhone o iPad (iOS 16 e versioni successive)». Dispositivo supervisionato: «Android (6.0 o versioni successive), un Chromebook (ChromeOS 71 o versioni successive)» o Fitbit compatibile. «Gli iPhone, gli iPad e i computer diversi da Chromebook non possono essere supervisionati con Family Link.» «se imposti un limite giornaliero di due ore, tuo figlio avrà a disposizione due ore di tempo su ciascun dispositivo.» Blocco «dopo circa 5 minuti» e «preavviso di un minuto». Approvazioni acquisti «solo agli acquisti effettuati tramite il sistema di fatturazione di Google Play». Si può «impostare l’ora di andare a dormire»."
     }
   ],
   "faq": [
     {
-      "question": "Prima dei 13 anni non si può proprio dare uno smartphone?",
-      "answer": "La Società Italiana di Pediatria invita a rinviare lo smartphone personale almeno fino ai 13 anni e a evitare Internet non supervisionato prima di quell’età. Non è una legge sul possesso del telefono. Un tragitto lungo, due case o un’altra esigenza pratica possono giustificare prima un dispositivo ridotto — telefono base, orologio per chiamare, telefono di famiglia — con regole strette. Non è un lasciapassare al flusso dei social."
+      "question": "A che età gli do il primo smartphone?",
+      "answer": "La commissione SIP, nel paper di Bozzola e colleghi del 23 gennaio 2026, raccomanda di rinviare lo smartphone personale almeno fino ai 13 anni e di usare modelli semplificati fino ai 18. L’AAP, nello statement del 1° febbraio 2026, scrive che la ricerca non indica un’età specifica per la prontezza di un adolescente, e che varia da ragazzo a ragazzo. Non è una legge sul possesso del telefono. I quattordici anni dell’articolo 2-quinquies sono un’altra cosa: il minore che ha compiuto i quattordici anni può prestare il consenso privacy per i servizi della società dell’informazione. Lo statement precisa che la scienza è in gran parte osservazionale e che le associazioni sono correlazionali."
     },
     {
-      "question": "I controlli genitori bastano al posto di un accordo?",
-      "answer": "No. I controlli di sistema aiutano su orari, acquisti, app e una parte dei contenuti, se sono dichiarati. Non sostituiscono un accordo su sonno, pasti, camera e chat. Dai 12–13 anni si imparano in fretta i modi per aggirarli: ditelo, e usate i controlli come supporto al patto, non come sorveglianza nascosta."
+      "question": "Come capisco se è pronto, oltre all’età?",
+      "answer": "Lo statement elenca competenza sui media digitali, sincerità con gli adulti, capacità di gestire un conflitto e bisogni pratici. La guida aggiornata il 3 giugno 2026 chiede se ha pensato a come lo userebbe, oltre al confronto con gli altri; se agisce prima di pensare; se conoscete i banchi di prova, come i litigi online, il telefono durante la lezione e la regola della scuola; se esistono altri modi per stare con gli amici; se avete un momento fisso per parlarne. Se non è pronto, la pagina dice che va bene lo stesso. Se lo è, il telefono si tratta come un esperimento: più responsabilità, più autonomia e meno controlli, impostati insieme."
     },
     {
-      "question": "Cosa fare se il ragazzo rifiuta di firmare l’accordo?",
-      "answer": "Il bordo su sonno, pasti, camera e store può restare di chi ha la responsabilità genitoriale: il telefono non arriva il giorno del regalo come un diritto automatico. Il modo di applicare quel bordo si può negoziare. Un rifiuto totale è spesso un tema di relazione, non di regolamento. Senza un minimo scritto, rimandare la consegna è una scelta legittima."
+      "question": "Conviene uno smartphone semplificato o uno smartphone completo?",
+      "answer": "La commissione SIP raccomanda modelli semplificati fino ai 18 anni, dopo aver rinviato lo smartphone personale almeno fino ai 13. Lo statement AAP indica smartphone, telefoni a conchiglia o orologi per ridurre l’accesso alle app per cui non è pronto. La guida del 3 giugno 2026 propone la stessa alternativa: un telefono a conchiglia o un orologio che comunica, senza il resto. Lo smartphone completo aggiunge store e, se lo aprite, i social. Quegli accessi, nella raccomandazione SIP, andrebbero rimandati idealmente fino ai 18 anni e non prima dei 14. Un telefono che chiama non è «già lo smartphone» se non ha store e feed."
     },
     {
-      "question": "Un telefono base, un orologio o il telefono di famiglia sono già uno smartphone?",
-      "answer": "No. Servono a chiamare, a farsi trovare e, nel caso del telefono di famiglia, a scrivere dal posto comune della casa. Lo smartphone personale aggiunge tasca, store e, se lo aprite, il flusso dei social. Apple Watch For Your Kids, la configurazione senza iPhone del ragazzo, non è disponibile in Italia: un orologio di un’altra marca va letto nelle sue condizioni, perché chat e localizzazione continua non sono «solo un orologio»."
+      "question": "Quali regole servono fin dal primo giorno?",
+      "answer": "Si scrivono prima del pacco. Lo statement chiede zone senza telefono durante i pasti, in camera, un’ora prima di dormire e durante i compiti, e un solo schermo alla volta. La guida al piano media, aggiornata il 20 gennaio 2026, include gli adulti e chiede di rivedere il piano all’inizio della scuola, d’estate e nelle vacanze. Se cercate un tetto di ore, lo statement parla di meno di 1 ora al giorno per toddlers e preschoolers, fino a 1-2 ore al giorno o anche di più di intrattenimento non scolastico per bambini in età scolare e adolescenti. «Meno di 1 ora» non è, in quella frase, la soglia dei 6-12 anni: nel testo, school-aged children sono i 6-12 anni e teenagers i 13-18. Il tempo, scrive, può variare per famiglia, bisogni, sere di scuola e fine settimana."
+    },
+    {
+      "question": "I controlli parentali sostituiscono la fiducia?",
+      "answer": "No. La guida sul primo telefono chiede di impostarli insieme e di spiegare il perché. Coprono tempi, download, contatti e acquisti, se sono dichiarati. Su iPhone, se usate In famiglia, il codice di Tempo di utilizzo sta sul dispositivo del genitore. «Chiedi di navigare» è attiva di default sotto i 13 anni e «Limita i siti web per adulti» sotto i 18: Apple scrive che l’età varia per Stato, Paese o area. Se il minore ha meno di 18 anni, a seconda dell’area, Chiedi di acquistare è attivo di default e non si disattiva. Family Link non supervisiona iPhone e iPad. Il limite giornaliero di Google vale per ciascun dispositivo: nell’esempio della guida, un tetto di due ore vale su ciascun apparecchio, non è una durata consigliata qui. I controlli non sono una lettura nascosta delle chat."
+    },
+    {
+      "question": "Che cosa faccio se tutti in classe ce l’hanno già?",
+      "answer": "La guida AAP dice che è naturale volerlo perché ce l’hanno gli altri, e che alcuni adolescenti rimpiangono lo smartphone arrivato presto per distrazioni e drammi sociali. Propone un telefono a conchiglia o un orologio che comunica. La raccomandazione SIP non si sposta con la classe: smartphone personale almeno fino ai 13 anni, modelli semplificati fino ai 18, social idealmente fino ai 18 e non prima dei 14. La chat di classe non è un motivo per aprire i social lo stesso giorno. Si può dire sì a una funzione stretta e no al flusso."
     }
   ],
   "content": {
@@ -125,14 +98,8 @@
           "children": [
             {
               "type": "text",
-              "text": "«A che età gli diamo il telefono?» arriva prima dei compiti e dopo il primo «tutti ce l’hanno». Non esiste un’età magica uguale per tutte le famiglie. Esistono indicazioni di società scientifiche, un quadro italiano fatto di regole che non misurano la stessa cosa, e una domanda più utile: ",
+              "text": "«A che età gli diamo il telefono?» arriva spesso prima di un bisogno preciso, e quasi sempre dopo il primo «tutti ce l’hanno». Non c’è un compleanno che valga per ogni famiglia. Ci sono le raccomandazioni della Società Italiana di Pediatria, uno statement dell’American Academy of Pediatrics che non fissa un’età unica, e una regola italiana sul consenso privacy che non misura la stessa cosa del telefono.",
               "version": 1
-            },
-            {
-              "type": "text",
-              "text": "è pronto, e siamo pronti noi?",
-              "version": 1,
-              "format": 2
             }
           ]
         },
@@ -142,41 +109,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Questa guida è per genitori, per chi lavora a scuola e per i ragazzi che vogliono un accordo prima del regalo, non una lite il giorno dopo. Riassume che cosa dicono la ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://sip.it/2026/01/27/digitale-e-bambini-le-nuove-raccomandazioni-sip/",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Società Italiana di Pediatria",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": " e l’",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Cell-Phones-Whats-the-Right-Age-to-Start.aspx",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "American Academy of Pediatrics",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ", distingue i numeri che in casa si confondono, e mette in fila le alternative ponte, il patto, la configurazione di iPhone e Android e il modo di rivedere le regole quando la giornata cambia.",
+              "text": "Questa guida è per chi deve decidere il primo smartphone, o un dispositivo più stretto, prima del regalo. Riassume che cosa scrive la commissione Dipendenze digitali della SIP, come l’AAP descrive la prontezza, la differenza tra modello semplificato e smartphone completo, le regole del primo giorno e i controlli da dire ad alta voce. Dove uno studio registra un’associazione, resta una correlazione. Nessuna di queste pagine è una diagnosi sul singolo ragazzo.",
               "version": 1
             }
           ]
@@ -188,7 +121,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Cosa dicono SIP e AAP, senza slogan",
+              "text": "Che cosa raccomandano SIP e AAP",
               "version": 1
             }
           ]
@@ -199,174 +132,85 @@
           "children": [
             {
               "type": "text",
-              "text": "La Società Italiana di Pediatria, nelle raccomandazioni sul digitale in età evolutiva riprese il 27 gennaio 2026, invita a rinviare lo ",
+              "text": "La commissione Dipendenze digitali della Società Italiana di Pediatria, nel lavoro di Bozzola e colleghi pubblicato sull’",
               "version": 1
             },
             {
               "type": "text",
-              "text": "smartphone personale almeno fino ai 13 anni",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": ". La motivazione che la SIP scrive è prevenire conseguenze sullo sviluppo cognitivo, emotivo e relazionale: è il senso della raccomandazione, non una diagnosi sul singolo ragazzo. Nello stesso elenco chiede di evitare l’accesso a Internet ",
-              "version": 1
-            },
-            {
-              "type": "text",
-              "text": "non supervisionato",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " prima dei 13 anni, per il rischio di contenuti non adatti, e di ritardare il più possibile i social, anche quando una piattaforma li consente per legge.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Aggiunge tre abitudini che non dipendono dalla marca del telefono: niente dispositivi a tavola e prima di dormire; tempo per aria aperta, sport, lettura e gioco; supervisione, dialogo e strumenti di controllo in tutte le età, non solo nei primi mesi. Sulla stessa pagina, e nella sintesi ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://sip.it/il-bambino-digitale/",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Il bambino digitale",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ", la SIP conferma i limiti di tempo già indicati nel 2018: nessun dispositivo sotto i 2 anni, meno di un’ora al giorno tra i 2 e i 5, meno di due ore al giorno dopo i 5, sempre con un adulto. Quei tetti riguardano gli schermi in generale. Non autorizzano uno smartphone personale a sei anni «perché tanto sono meno di due ore».",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La SIP propone anche un modello educativo, le 7 P: posticipare l’accesso autonomo; proteggere dai contenuti non adatti; preservare presenza e dialogo; porre regole chiare; promuovere gioco, movimento e socialità dal vivo; prevenire i rischi di un uso eccessivo o non guidato; partecipare alla vita digitale dei figli. Non è un test da superare. È un promemoria: il rinvio senza dialogo, o il dialogo senza un bordo, non reggono da soli.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "L’American Academy of Pediatrics, nella guida HealthyChildren sul primo telefono aggiornata il 3 giugno 2026, non fissa un’età unica «sicura». Il telefono è diverso dal tablet di casa perché sta in tasca: comodino, tavola, tragitto, posti in cui gli altri schermi di solito non arrivano. Per questo può spostare conversazione, compiti, sport e sonno. La guida non dice «a quattordici anni va bene a tutti». Chiede di ragionare su questo figlio e su questi adulti.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Le domande che propone sono concrete. Il ragazzo ha pensato a come lo userebbe, oltre a «ce l’hanno tutti»? La pagina nota che qualcuno rimpiange lo smartphone arrivato presto, perché non aveva messo in conto distrazioni e drammi sociali. Quali sono i punti di forza e le fatiche di questo figlio: senso di responsabilità e freno, oppure agire prima di pensare? Vi fidate del suo giudizio quando non ci siete, proprio nel momento in cui messaggi e social rendono facile pubblicare una cosa di cui poi ci si pente? Come saprete che lo sta usando in modo responsabile: litigi online questa settimana, telefono durante la lezione, conoscenza della regola della scuola? Esistono altri modi per stare con gli amici, dal vivo e, se serve, con una videochiamata su un tablet o un gioco solo su invito? Avete un momento fisso per parlarne, pasto o macchina, oppure va inventato?",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se decidete che non è pronto, la stessa pagina dice che va bene lo stesso: la conversazione può restare aperta e si possono cercare strumenti che non sono uno smartphone pieno. Se decidete di sì, i controlli si impostano insieme e si spiegano. Il telefono si tratta come un ",
-              "version": 1
-            },
-            {
-              "type": "text",
-              "text": "esperimento",
+              "text": "Italian Journal of Pediatrics",
               "version": 1,
               "format": 2
             },
             {
               "type": "text",
-              "text": ": più responsabilità, più autonomia e meno controlli; se non regge, si stringe. Serve un ",
+              "text": " il 23 gennaio 2026, formula indicazioni per famiglie e pediatri. Il testo aperto è ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12910747/",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "piano media di famiglia",
+                  "text": "Digital media exposure and pediatric health",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ", e gli adulti sono il modello. Se a tavola scorrete voi, la regola sul cesto non sopravvive. La ",
+              "text": ". La commissione raccomanda di rinviare lo smartphone personale almeno fino ai 13 anni e di usare modelli semplificati fino ai 18. Raccomanda di evitare l’accesso a Internet non supervisionato prima dei 13 anni e di abilitare i controlli genitoriali dopo. Raccomanda di rimandare i social idealmente fino ai 18 anni, e non prima dei 14. Raccomanda di escludere i dispositivi durante i pasti, prima di dormire e in camera.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sono raccomandazioni della commissione. Non sono una legge sul possesso del telefono e non sono un giudizio sul singolo ragazzo. Il paper passa in rassegna esiti di salute descritti dalla letteratura: qui non li riprendiamo. Per il patto usiamo le indicazioni su smartphone, Internet, social e luoghi senza dispositivi.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "L’American Academy of Pediatrics, nello statement ",
               "version": 1
             },
             {
               "type": "link",
-              "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122503/",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "guida pratica al Family Media Plan",
+                  "text": "Digital Ecosystems, Children, and Adolescents",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": " chiede un piano per ogni persona, adulti compresi.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Una scheda AAP rivolta ai ragazzi, ",
+              "text": " pubblicato su ",
               "version": 1
             },
             {
-              "type": "link",
-              "url": "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/getting-your-first-phone/",
+              "type": "text",
+              "text": "Pediatrics",
               "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Getting Your First Phone",
-                  "version": 1
-                }
-              ]
+              "format": 2
             },
             {
               "type": "text",
-              "text": " (3 aprile 2026), riassume una ricerca in cui gli adolescenti intervistati concordano che non esiste un’età perfetta unica. Essere pronti, in quel riassunto, significa responsabilità in altri ambiti — scuola, incombenze di casa — e adulti pronti ad accompagnare il rapporto col telefono, non solo a consegnarlo. La stessa scheda suggerisce, quando il telefono arriva, di partire con poche funzioni (chiamate, messaggi, videochiamata, mappe, fotocamera), di non far coincidere il telefono con i social, e di prevedere orari in cui lo schermo si ferma, per esempio prima di dormire. La scheda cita anche esiti di salute: per il patto usiamo la parte sulla prontezza e sulle funzioni di partenza.",
+              "text": " il 1° febbraio 2026, scrive che la ricerca non indica un’età specifica per la prontezza allo smartphone di un adolescente, e che varia da ragazzo a ragazzo. I criteri che elenca sono la competenza sui media digitali, la sincerità con gli adulti, la capacità di gestire un conflitto nelle situazioni sociali e i bisogni pratici. Chiede di impostare e tenere d’occhio privacy, download, contenuti, acquisti e tempi. Smartphone, telefoni a conchiglia o orologi possono ridurre l’accesso alle app per cui non è pronto.",
               "version": 1
             }
           ]
@@ -377,7 +221,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Lo strumento accanto a queste pagine è il Family Media Plan. L’idea, nella guida del 20 gennaio 2026, è concreta: zone senza schermo (tavola, compiti, prima di dormire), un solo schermo acceso per volta, autoplay e notifiche spente — l’AAP segnala che sono pensati per trattenere più a lungo — contenuti scelti, privacy e pubblicità spiegate prima di una app nuova, spazio esplicito per lettura, gioco e aria aperta, controlli su tempi, download, contatti e acquisti. Il piano si rivede spesso. L’AAP indica l’inizio della scuola, l’estate e le vacanze, e comunque quando il ragazzo cresce.",
+              "text": "Lo stesso statement scrive che la scienza del campo è in gran parte osservazionale e che le associazioni trovate negli studi sono correlazionali: questo limita le conclusioni causali. Un orario di casa non dimostra un esito di salute. Si sceglie un oggetto, un bordo e un momento in cui si rivede.",
               "version": 1
             }
           ]
@@ -388,64 +232,7 @@
           "children": [
             {
               "type": "text",
-              "text": "In sintesi, per una famiglia italiana: la SIP offre un’ancora, non prima dei 13 per lo smartphone personale e per Internet non supervisionato. L’AAP ricorda che l’età anagrafica non dice se questo ragazzo, e questi adulti, sono pronti. Le due letture si completano. Tredici anni è il default sobrio. La prontezza si verifica anche dopo, non solo la sera prima del compleanno.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Tre numeri diversi, e la scuola non è il quarto",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "In Italia si mescolano cifre che non misurano la stessa cosa. Tenerle separate evita di usare la legge privacy come lasciapassare, o la raccomandazione pediatrica come se fosse un codice penale.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Tredici anni",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": ", nella pagina SIP del 27 gennaio 2026, è l’età prima della quale la società scientifica invita a non dare lo smartphone personale e a non lasciare Internet senza supervisione. Non è, da sola, il testo di una legge che multa chi regala un telefono a Natale.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Quattordici anni",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " è un’altra regola. L’",
+              "text": "Quattordici anni, in Italia, è un’altra regola. L’",
               "version": 1
             },
             {
@@ -462,164 +249,7 @@
             },
             {
               "type": "text",
-              "text": ", nel testo in vigore su Normattiva, attua l’",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32016R0679",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "articolo 8 del regolamento europeo",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ": il minore che ha compiuto quattordici anni può esprimere il consenso al trattamento dei propri dati per l’offerta diretta di servizi della società dell’informazione. Sotto i quattordici, se quel trattamento si fonda sul consenso, il consenso lo presta chi esercita la responsabilità genitoriale. Il titolare del servizio deve spiegare il trattamento con un linguaggio chiaro, anche per il minore. Il regolamento parte da 16 anni e permette agli Stati di scendere, non sotto i 13. L’Italia ha scelto 14. È una regola sul consenso privacy, quando la base è il consenso. Non è l’età SIP dello smartphone, e non è l’età scritta nelle condizioni di una singola app.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Le piattaforme indicano nei propri termini un’età minima, spesso diversa da 13 e da 14, e la cambiano. «Consentito dal servizio» non significa «consigliato dalla SIP». La SIP lo scrive in modo esplicito sui social: ritardarli il più possibile, anche se la legge o il servizio li permettono. Se un ragazzo dice «ho 14 anni, quindi posso aprire tutto», la risposta precisa è: a 14 anni, per molti servizi, può prestare da solo un consenso privacy. La raccomandazione della SIP resta di non aprire il flusso sociale solo perché la casella dell’età si è sbloccata. L’età del singolo servizio si legge nelle condizioni, il giorno in cui si apre l’account, non in questa pagina.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La scuola aggiunge un perimetro che non decide l’età del primo telefono di casa. La ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://www.mim.gov.it/documents/20182/7975243/m_pi.AOODPIT.REGISTRO+UFFICIALE%28U%29.0005274.11-07-2024.pdf/bc4c9df9-c36f-aa79-d582-e0903ac162e3?version=1.0",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "nota del Ministero dell’istruzione e del merito n. 5274 dell’11 luglio 2024",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": " dispone, per l’infanzia e il primo ciclo, il divieto di uso in classe del cellulare, anche a fini educativi e didattici, fino alla secondaria di primo grado. Restano le eccezioni scritte nella nota: Piano educativo individualizzato, Piano didattico personalizzato, condizioni personali documentate e oggettive. Pc e tablet per la didattica restano possibili sotto la guida dei docenti. Le scuole aggiornano regolamenti e patto di corresponsabilità educativa, con sanzioni disciplinari nella secondaria di primo grado. La nota chiede anche di continuare a educare a un uso equilibrato di tecnologie, cellulari e social. Il divieto in aula non chiude quel compito, e non dice a che età un figlio può avere un telefono per l’autobus.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://www.mim.gov.it/documents/20182/0/m_pi.AOODPIT.REGISTRO+UFFICIALE%28U%29.0003392.16-06-2025+%282%29.pdf/80241c55-1b9e-1b8b-46b7-599854ceef58?version=1.0",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "circolare n. 3392 del 16 giugno 2025",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": " estende il divieto agli studenti del secondo ciclo: niente cellulare durante l’attività didattica e, più in generale, in orario scolastico, anche a fini didattici, con sanzioni da scrivere nel regolamento e nel patto di corresponsabilità. Le misure organizzative spettano all’autonomia della scuola. Il telefono resta ammesso se è previsto dal PEI o dal PDP, oppure per motivate necessità personali. Resta ammesso anche quando, in base al progetto della scuola, è strettamente funzionale negli indirizzi del settore tecnologico dedicati a informatica e telecomunicazioni. Pc, tablet e lavagna non sono lo smartphone in tasca: la circolare li conferma per la didattica, secondo la programmazione dell’istituto. La ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://www.mim.gov.it/-/disposizioni-in-merito-all-uso-degli-smartphone-nel-secondo-ciclo-di-istruzione-1",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "pagina del Ministero",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": " che presenta la circolare riassume lo stesso divieto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il preambolo della circolare richiama studi su apprendimento e schermi. Per il telefono di casa usiamo la regola del dispositivo, non una cifra applicata al singolo ragazzo. La regola operativa è questa: a scuola lo smartphone, di regola, non si usa. A casa decidete se esiste un dispositivo per il tragitto. Sono due conversazioni. Il dettaglio di come un istituto può far funzionare il divieto senza trasformare il docente in doganiere sta nella guida sullo ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/smartphone-a-scuola-cosa-funziona",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "smartphone a scuola",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ".",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se educate in classe, non scegliete voi l’età del telefono di famiglia. Potete dire qual è la regola tra ingresso e uscita, e chiedere che il patto di casa la conosca. Il patto di corresponsabilità della scuola e l’accordo firmato in cucina non sono lo stesso foglio. Le chat di genitori e alunni, poi, non sono «la scuola su WhatsApp»: quello è un altro capitolo, e ha una ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/chat-di-classe-whatsapp-regole-genitori-docenti",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "guida dedicata",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ".",
+              "text": ", nel testo in vigore su Normattiva dal 19 settembre 2018, attua l’articolo 8, paragrafo 1, del Regolamento. Dice che il minore che ha compiuto i quattordici anni può esprimere il consenso al trattamento dei propri dati personali per l’offerta diretta di servizi della società dell’informazione. Per quegli stessi servizi, il trattamento del minore di età inferiore a quattordici anni, quando si fonda sull’articolo 6, paragrafo 1, lettera a), del Regolamento, è lecito se il consenso lo presta chi esercita la responsabilità genitoriale. Il titolare deve spiegare il trattamento con un linguaggio chiaro, semplice e comprensibile dal minore. È una regola sul consenso privacy. Non è l’età dello smartphone nella raccomandazione SIP e non è l’età scritta nelle condizioni di una singola app.",
               "version": 1
             }
           ]
@@ -631,7 +261,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Come decidere l’età, senza un numero solo",
+              "text": "Prontezza, non solo il compleanno",
               "version": 1
             }
           ]
@@ -642,7 +272,35 @@
           "children": [
             {
               "type": "text",
-              "text": "Il gruppo pesa. Tra gli 11 e i 14 anni la chat di classe e le uscite autonome spingono verso un dispositivo. Non ne segue che il giorno della festa si apra un flusso di video senza fine. Si distinguono tre bisogni, e solo il terzo è lo smartphone pieno.",
+              "text": "La guida HealthyChildren ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "https://www.healthychildren.org/English/family-life/Media/Pages/Cell-Phones-Whats-the-Right-Age-to-Start.aspx",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Your Child’s First Phone: Are They Ready?",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ", aggiornata il 3 giugno 2026, non dà un compleanno. Il telefono, scrive, è diverso dal tablet di casa perché è mobile: sta accanto al ragazzo, sul comodino, a tavola, in macchina, in posti dove gli altri schermi di solito non arrivano. Per questo può interrompere o mettere da parte altre attività, tra cui la conversazione dal vivo, i compiti, lo sport o il sonno. È il modo in cui la pagina descrive lo spostamento di quelle attività, non una diagnosi.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Le domande della pagina si possono portare in cucina, senza trasformarle in un voto.",
               "version": 1
             }
           ]
@@ -659,13 +317,13 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Comunicare con casa.",
+                  "text": "Come lo userebbe.",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": " Il tragitto in autobus, l’allenamento che finisce col buio, la settimana nell’altra casa. Spesso basta chiamare e ricevere un messaggio. Non serve un negozio di app.",
+                  "text": " «Ce l’hanno tutti» è un motivo naturale, scrive la pagina, non ancora un uso. Alcuni adolescenti, nota, rimpiangono lo smartphone arrivato presto: non avevano messo in conto distrazioni e drammi sociali. Chiedete che cosa farebbe il giorno dopo, oltre ad aprire quello che aprono gli altri.",
                   "version": 1
                 }
               ]
@@ -676,13 +334,13 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Stare nel gruppo.",
+                  "text": "Freno o impulso.",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": " I compagni si scrivono. Mappe e messaggi possono stare su un tablet in soggiorno, su un telefono con lo store chiuso, o sul telefono di famiglia che a casa torna in un posto visibile. Essere raggiungibili non è essere sempre in una bacheca.",
+                  "text": " Ha un senso di responsabilità, oppure agisce prima di pensare? Vi fidate del suo giudizio quando non ci siete, proprio nel momento in cui messaggi e social rendono facile pubblicare una cosa di cui poi ci si pente?",
                   "version": 1
                 }
               ]
@@ -693,13 +351,47 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Avere un flusso.",
+                  "text": "Banchi di prova.",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": " Social, messaggi diretti a sconosciuti, contenuti infiniti. È un altro contratto. Qui la SIP, e il buon senso di chi ha visto una sera sparire in un feed, dicono: più tardi.",
+                  "text": " La pagina fa questi esempi: litigi online questa settimana, telefono durante la lezione, conoscenza della regola della scuola sul cellulare. Sono osservazioni di casa e di classe, non etichette cliniche.",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "listitem",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Altri modi di stare insieme.",
+                  "version": 1,
+                  "format": 1
+                },
+                {
+                  "type": "text",
+                  "text": " Sport, circolo, videochiamata su un tablet, gioco solo su invito. Essere raggiungibili non è essere sempre in una bacheca.",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "listitem",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Un momento fisso.",
+                  "version": 1,
+                  "format": 1
+                },
+                {
+                  "type": "text",
+                  "text": " Macchina o pasto, oppure un rito da creare se non c’è. La pagina chiede agli adulti di fare da mentori: guardare insieme un’app, non solo vietarla.",
                   "version": 1
                 }
               ]
@@ -712,7 +404,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Prima di scegliere una data di compleanno, fatevi le domande della guida AAP, tradotte in scene di casa.",
+              "text": "Se decidete che non è pronto, la stessa pagina dice che va bene lo stesso. La conversazione può restare aperta e si possono cercare strumenti che non sono uno smartphone pieno. Se decidete di sì, i controlli si impostano insieme e si spiega il perché. Il telefono si tratta come un esperimento: più responsabilità, più autonomia e meno controlli. Gli adulti sono il modello. La pagina lo scrive così: se guardate il telefono alla guida o durante i pasti, è probabile che il ragazzo faccia lo stesso.",
               "version": 1
             }
           ]
@@ -723,109 +415,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Ha un motivo che non sia la classe.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " «Tutti ce l’hanno» è una pressione vera, non una bugia. Non è ancora un uso. Chiedete che cosa farebbe domani alle 16, oltre ad aprire quello che aprono gli altri. Se la risposta è solo il confronto, non è pronto per il flusso. Può essere pronto per un telefono che chiama.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Sa aspettare prima di scrivere a caldo.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Un conflitto in chat è il banco di prova che l’AAP mette sulla responsabilità: agire prima di pensare diventa un messaggio che non si ritira. Se a casa, senza telefono, le litigate si chiudono solo urlando, il dispositivo non le calmerà. Non è un voto sul carattere. È un motivo per partire con pochi contatti e un adulto vicino.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Conosce il bordo della scuola.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " La pagina AAP usa come esempio proprio questo: sa che durante la lezione il telefono non si tira fuori? In Italia, dopo le note del 2024 e del 2025, la risposta di partenza è il divieto, con le eccezioni del PEI, del PDP, delle necessità personali o, alle superiori tecniche, del progetto di indirizzo. Un telefono «per la mamma» che vibra sul banco è già un patto rotto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Accetta limiti detti ad alta voce.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Non limiti nascosti. L’AAP chiede di impostare i controlli insieme e di spiegare il perché. Un ragazzo può negoziare l’orario. Non può scoprire a marzo che da settembre qualcuno legge tutto senza averlo detto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Avete un posto per parlarne.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Se l’unico momento è il litigio serale, il piano media non nasce. Pasto, macchina, una domenica al mese: l’AAP suggerisce di creare il rito se non c’è. Vale anche per gli adulti, che nel Family Media Plan sono parte del piano, non solo i controllori.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Siete pronti voi.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " La scheda per i ragazzi lo dice dal loro lato: conta se i genitori sono disposti ad accompagnare, non solo a vietare. Accompagnare significa guardare insieme una app nuova, dire che cosa è una pubblicità, e tenere la stessa regola del cesto quando il messaggio di lavoro può aspettare. Se non avete quel tempo, un telefono pieno è prematuro anche a 14 anni. Un telefono base, no.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Se il lettore sei tu e il telefono lo stai chiedendo, la stessa scheda AAP invita a portare motivi e strategie, non solo il confronto con la classe. «Mi serve per l’autobus, accetto la ricarica in cucina, niente social per i primi mesi, ne riparliamo a giugno» è una proposta. «Tutti ce l’hanno» è un fatto sociale, non un piano. Gli adulti possono dire di no al flusso e sì a una funzione più stretta. Non è un rifiuto della tua autonomia: è il modo in cui l’autonomia si allarga senza aprire tutto lo stesso giorno.",
+              "text": "Lo statement del 1° febbraio 2026 e la guida del 3 giugno 2026 si leggono insieme. Tredici anni, nella raccomandazione SIP, è l’ancora per lo smartphone personale. La prontezza AAP si verifica anche dopo, non solo la sera prima del compleanno. Le indicazioni convivono: la commissione dice quando rinviare, l’AAP ricorda che l’età anagrafica non basta a dire se questo ragazzo, e questi adulti, sono pronti.",
               "version": 1
             }
           ]
@@ -837,7 +427,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Alternative ponte, prima dello smartphone pieno",
+              "text": "Semplificato o completo",
               "version": 1
             }
           ]
@@ -848,7 +438,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L’AAP suggerisce, quando l’età è più bassa o la prontezza è parziale, oggetti che comunicano senza l’intero negozio: un telefono a conchiglia, un orologio che permette di comunicare, la videochiamata su un tablet, un gioco solo su invito. In una casa italiana le varianti utili sono queste. Nessuna è «lo smartphone, ma lo chiamiamo diversamente» se poi ha store, feed e comodino.",
+              "text": "Lo smartphone completo è il portale: store, feed, messaggi, comodino. Il modello semplificato, nella frase della commissione SIP, è ciò che raccomanda di usare fino ai 18 anni, dopo aver rinviato lo smartphone personale almeno fino ai 13. Lo statement AAP mette nello stesso elenco smartphone, telefoni a conchiglia e orologi, come modi per ridurre l’accesso alle app per cui il ragazzo non è pronto. La guida del 3 giugno 2026 dice la stessa cosa dal lato della conversazione: un telefono a conchiglia o un orologio che permette di comunicare, senza il resto del bagaglio digitale, può essere più adatto alle età più basse.",
               "version": 1
             }
           ]
@@ -865,13 +455,13 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Telefono base.",
+                  "text": "Telefono a conchiglia.",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": " Chiamate e SMS, poca o nessuna vetrina di app. Copre il tragitto e l’allenamento. Non copre le storie. È spesso la risposta giusta quando il bisogno vero è farsi trovare, e il bisogno dichiarato è non essere l’unico senza. Si può dire in chiaro: il gruppo si recupera dal vivo e, se serve, da un dispositivo di casa. In tasca c’è il modo di chiamare.",
+                  "text": " Chiamate e messaggi, poca o nessuna vetrina di app. Copre il tragitto e l’allenamento. Non copre le storie. Si può dire in chiaro: il gruppo si recupera dal vivo e, se serve, da un dispositivo di casa. In tasca c’è il modo di chiamare.",
                   "version": 1
                 }
               ]
@@ -882,30 +472,30 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Smartwatch che chiama.",
+                  "text": "Orologio che comunica.",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": " Utile per i rientri e lo sport, a patto di leggere che cosa sa fare oltre all’ora. Chat, foto e localizzazione continua cambiano il contratto: non è più un orologio, è un telefono al polso. Un caso va detto per l’Italia. Apple documenta, in una pagina pubblicata il 14 settembre 2026, che ",
+                  "text": " Lo statement lo indica accanto al telefono a conchiglia. Chat, foto e localizzazione continua cambiano il contratto: non è più solo un modo per farsi trovare. Per tablet, orologi, console e lettori pensati come regalo c’è la guida sul ",
                   "version": 1
                 },
                 {
                   "type": "link",
-                  "url": "https://support.apple.com/en-us/109036",
+                  "url": "/articoli/primo-regalo-tech-natale",
                   "version": 1,
                   "children": [
                     {
                       "type": "text",
-                      "text": "Apple Watch For Your Kids",
+                      "text": "primo regalo tech",
                       "version": 1
                     }
                   ]
                 },
                 {
                   "type": "text",
-                  "text": " — la configurazione per chi non ha un iPhone proprio — non è disponibile in Italia. Non promettete quella procedura. Un orologio di un’altra marca si giudica dalle sue condizioni e dai suoi interruttori, non dal fatto che sta al polso.",
+                  "text": ". Lo smartphone resta questo capitolo.",
                   "version": 1
                 }
               ]
@@ -922,7 +512,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Un apparecchio che non è «suo» in tasca la notte. Esce per il tragitto o per la gita, torna in un posto concordato, lo usa chi ne ha bisogno per chiamare o per un messaggio. A casa le videochiamate ai nonni possono stare lì, in soggiorno, non a letto. È la versione domestica di ciò che l’AAP descrive quando parla di connettersi senza dare a ogni figlio un portale personale. Va detto di chi paga, di chi conosce il codice e di dove dorme il telefono. Se «di famiglia» significa che ciascuno lo porta in camera a turno, non è un ponte: è uno smartphone condiviso male.",
+                  "text": " Un apparecchio che non è «suo» la notte. Esce per il tragitto o per la gita, torna in un posto concordato, lo usa chi ne ha bisogno per chiamare o per un messaggio. Se «di famiglia» significa che ciascuno lo porta in camera a turno, non è un ponte: è uno smartphone condiviso male.",
                   "version": 1
                 }
               ]
@@ -939,24 +529,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Telefonate, mappe, eventualmente l’app che la scuola chiede davvero, account del minore e controlli dichiarati. È già uno smartphone, quindi per la SIP resta l’oggetto da rinviare come dispositivo personale almeno fino ai 13 anni, salvo l’esigenza pratica che vi ha fatto scegliere un ponte e non un rinvio totale. La differenza col telefono pieno è la lista corta e l’assenza del flusso. Si allarga solo quando l’esperimento regge: più responsabilità, meno controlli.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Tablet di casa.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Videochiamate e messaggi nel posto comune. Non sta nello zaino e non sta sul comodino. Serve quando il bisogno è vedere i nonni o un genitore nell’altra città, non quando il bisogno è scrivere ai compagni sull’autobus.",
+                  "text": " Telefonate, mappe, eventualmente l’app che serve davvero, account del minore e controlli dichiarati. È già uno smartphone. Per la commissione SIP resta l’oggetto da rinviare come dispositivo personale almeno fino ai 13 anni, e il modello da tenere semplificato fino ai 18. I social, nella stessa raccomandazione, idealmente fino ai 18 e non prima dei 14. Si allarga solo se l’esperimento regge: più responsabilità, meno controlli.",
                   "version": 1
                 }
               ]
@@ -969,35 +542,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Per console, cuffie, lettori e orologi pensati come regalo, senza rifare qui tutto il perimetro, c’è la guida sul ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/primo-regalo-tech-natale",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "primo regalo tech",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ". Lo smartphone resta questo capitolo.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Trattate il primo dispositivo come un esperimento a tempo. L’AAP non fissa una durata in mesi. Una famiglia può sceglierne una corta e scriverla: per esempio tre mesi, poi si rivede insieme. Se reggono sonno, scuola e tono in casa, si può aprire qualcosa. Se no, si stringe senza vergogna pubblica. Il ponte non è una punizione. È il modo di dare la funzione che serve e di tenere fuori, per ora, quella che non siete pronti ad accompagnare.",
+              "text": "Il ponte non è una punizione. È il modo di dare la funzione che serve — farsi trovare, scrivere a casa — e di tenere fuori, per ora, il flusso che non siete pronti ad accompagnare.",
               "version": 1
             }
           ]
@@ -1009,7 +554,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il giorno del regalo è tardi per inventare le regole",
+              "text": "Regole fin dal primo giorno",
               "version": 1
             }
           ]
@@ -1020,7 +565,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Il giorno del regalo è tardi per inventare le regole. Si scrivono prima, in poche righe, con lo stesso metodo degli ",
+              "text": "Il giorno del regalo è tardi per inventare le regole. Si scrivono prima, con lo stesso metodo degli ",
               "version": 1
             },
             {
@@ -1030,14 +575,92 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "accordi di schermo per ragazzi di 8–14 anni",
+                  "text": "accordi di schermo",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": ": co-progettare, non appendere un regolamento che mercoledì è già un’arma. Il minimo che regge è corto.",
+              "text": ": co-progettare, non appendere un foglio che poi diventa un’arma.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Lo statement del 1° febbraio 2026 chiede zone senza telefono durante i pasti, in camera, un’ora prima di dormire e durante i compiti. Un solo schermo alla volta, e la TV spenta quando non la si guarda. La guida ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "How to Make a Family Media Plan",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ", aggiornata il 20 gennaio 2026, elenca zone senza schermo come la tavola, durante i compiti e prima di dormire, la regola di un solo schermo acceso, e lo spegnimento di autoplay e notifiche: la pagina scrive che quelle funzioni sono pensate per trattenere più a lungo. Chiede un piano per ogni persona, adulti compresi, e di rivederlo all’inizio di ogni anno scolastico, d’estate e nelle vacanze, e comunque quando il ragazzo cresce.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il confine della camera è lo stesso della guida sul ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "telefono in camera",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": ". Il caricatore sta fuori dal letto. L’ora prima di dormire, nello statement, è il bordo che la famiglia scrive, non una misura clinica del sonno.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Se cercate un numero di ore di intrattenimento, lo statement non ne fissa uno per il primo telefono. Scrive che il tempo di schermo può variare per famiglia, per bisogni e tra le sere di scuola e il fine settimana. Se si vuole un limite, i tetti possono andare da meno di 1 ora al giorno per toddlers e preschoolers fino a 1-2 ore al giorno o anche di più di media di intrattenimento, non scolastici, per bambini in età scolare e adolescenti. Nel testo, «School-Aged Children (6-12 Years)» e «Teenagers (13-18 Years)» sono titoli di sezione, non la frase del tetto orario. «Meno di 1 ora» non è, in quella frase, la soglia dei 6-12 anni. La considerazione principale, scrive lo statement, è il contenuto di qualità e il posto lasciato a sonno, gioco, movimento e lettura.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Il minimo che si può scrivere, senza orari inventati, è corto.",
               "version": 1
             }
           ]
@@ -1060,24 +683,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Fuori dalla camera. È lo stesso confine del ",
-                  "version": 1
-                },
-                {
-                  "type": "link",
-                  "url": "/articoli/telefono-in-camera-notifiche-e-sonno",
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "telefono in camera e del sonno",
-                      "version": 1
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": ": il caricatore in cucina o in corridoio, non sul comodino. La luce e l’abitudine del letto si giocano lì, non in un discorso sulla modalità «non disturbare».",
+                  "text": " Fuori dalla camera. È lo stesso bordo di pasti, camera e ora prima di dormire.",
                   "version": 1
                 }
               ]
@@ -1094,24 +700,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Un cesto a tavola, telefoni degli adulti compresi, con l’eccezione di lavoro scritta. Durante i compiti una sola finestra breve, poi il telefono torna sul ripiano. Due finestre diventano la sera.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Orario di stop.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Legato alla sveglia del giorno dopo, non all’ultimo video. Su iPhone si può appoggiare agli orari di Tempo di utilizzo. Su Android, Family Link prevede limiti di tempo e, nella pagina di avvio, anche un orario per andare a dormire: i passaggi precisi stanno nelle guide, perché i menu si spostano.",
+                  "text": " Il telefono non sta sul tavolo e non sta aperto accanto al quaderno. Vale anche per gli adulti. L’eccezione di lavoro, se c’è, si dice prima: quale giorno, quale telefono, niente scorrimento nel mezzo.",
                   "version": 1
                 }
               ]
@@ -1128,24 +717,7 @@
                 },
                 {
                   "type": "text",
-                  "text": " Lista corta all’inizio. Installazioni solo insieme, o solo con approvazione, per i primi mesi. Gli acquisti dentro le app sono un capitolo a parte: una vita extra o un oggetto a pagamento dentro un gioco non è «gratis» solo perché l’app lo era. La guida sugli ",
-                  "version": 1
-                },
-                {
-                  "type": "link",
-                  "url": "/articoli/acquisti-in-app-microtransazioni-loot-box",
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "acquisti in-app",
-                      "version": 1
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": " serve quando la lista si allarga ai giochi.",
+                  "text": " Lista corta all’inizio. Installazioni e acquisti passano dall’approvazione, finché l’esperimento non dice altro. Un acquisto dentro un’app non è «gratis» solo perché l’app lo era.",
                   "version": 1
                 }
               ]
@@ -1156,30 +728,13 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Conseguenze corte.",
+                  "text": "Conseguenze.",
                   "version": 1,
                   "format": 1
                 },
                 {
                   "type": "text",
-                  "text": " Prevedibili, proporzionate, private. Non «due settimane senza telefono» gridate in corridoio. Un esempio che si può scrivere: se la ricarica non torna in cucina, il giorno dopo il telefono resta a casa dopo la scuola. Poi si torna alla regola, non si inventa una pena nuova.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Eccezioni degli adulti.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Se un genitore è reperibile, sta scritto: quale giorno, quale telefono, niente scorrimento nel cesto. L’eccezione non detta fa crollare l’accordo più di un orario sbagliato.",
+                  "text": " Prevedibili, proporzionate, private. Si torna alla regola scritta. Non si inventa una pena nuova in corridoio.",
                   "version": 1
                 }
               ]
@@ -1196,52 +751,24 @@
                 },
                 {
                   "type": "text",
-                  "text": " Che cosa è acceso, chi può approvare un’app, se la posizione è condivisa. Il perché si dice prima. La guida sul ",
-                  "version": 1
-                },
-                {
-                  "type": "link",
-                  "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
-                  "version": 1,
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "controllo genitori",
-                      "version": 1
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": " distingue il bordo tecnico dalla lettura nascosta delle chat: i controlli non sostituiscono quel discorso, lo preparano.",
+                  "text": " Che cosa è acceso, chi può approvare un’app, se la posizione è condivisa. Il perché si dice prima.",
                   "version": 1
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
+            },
             {
-              "type": "text",
-              "text": "Potete appoggiarvi al Family Media Plan: priorità di famiglia, zone senza schermo, tempi che riuscite a tenere anche voi. Un piano che gli adulti violano ogni sera non è un piano. È un manifesto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "quote",
-          "version": 1,
-          "children": [
-            {
-              "type": "paragraph",
+              "type": "listitem",
               "version": 1,
               "children": [
                 {
                   "type": "text",
-                  "text": "Esempio, non un modello da fotocopiare. Una ragazza di tredici anni, in seconda media, venti minuti di autobus. Il telefono è suo per chiamate, messaggi ai contatti approvati, mappe e una sola app della scuola. Niente social per i primi tre mesi. Si ricarica in cucina dalle 21. La camera non lo vede. A tavola sta nel cesto, anche i telefoni degli adulti, tranne la reperibilità scritta: un genitore, un turno alla settimana, niente feed. I compiti hanno dieci minuti per un messaggio, poi il telefono torna sul ripiano. Le app nuove passano dall’approvazione. Niente acquisti. Se la ricarica salta, il giorno dopo il telefono resta a casa dopo la scuola. Si rilegge la prima domenica di febbraio, di giugno e di settembre. Gli adulti non leggono le chat di nascosto. Se c’è un problema serio, si dice prima che cosa si guarda e per quanto tempo. La chat di classe dei compagni non è il gruppo dei genitori: foto di volti, voti e salute non si inoltrano.",
+                  "text": "Quando si rivede.",
+                  "version": 1,
+                  "format": 1
+                },
+                {
+                  "type": "text",
+                  "text": " All’inizio della scuola, d’estate e nelle vacanze, come indica la guida al piano media, e quando il ragazzo cresce. Si apre il foglio prima di quelle date se la giornata non assomiglia più a quello che avevate scritto.",
                   "version": 1
                 }
               ]
@@ -1254,7 +781,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Cambiate i nomi e gli orari. Non cambiate l’ordine: prima il foglio, poi il pacco. Se il ragazzo rifiuta tutto, il bordo su sonno, pasti, camera e store può restare di chi ha la responsabilità genitoriale. Il come si negozia. Senza un minimo scritto, rimandare la consegna è meglio che regalare un portale e discutere le regole a mezzanotte.",
+              "text": "Se il ragazzo rifiuta tutto, il bordo su camera, pasti e store può restare di chi ha la responsabilità genitoriale. Il come si negozia. Senza un minimo scritto, rimandare la consegna è una scelta adulta: è meglio di un portale regalato per stanchezza.",
               "version": 1
             }
           ]
@@ -1266,7 +793,7 @@
           "children": [
             {
               "type": "text",
-              "text": "iPhone: che cosa attivare prima di consegnarlo",
+              "text": "Controlli parentali e fiducia",
               "version": 1
             }
           ]
@@ -1277,7 +804,35 @@
           "children": [
             {
               "type": "text",
-              "text": "I menu cambiano. I passaggi qui sotto seguono le guide Apple in italiano citate in Fonti: ",
+              "text": "I controlli non sostituiscono l’accordo. La guida sul primo telefono chiede di impostarli insieme e di spiegare il perché. Lo statement chiede di seguire le abitudini digitali della famiglia e di impostare controlli su tempi, download, contatti e acquisti, sugli strumenti del router, dello smartphone, del tablet, delle console, degli account social e dei dispositivi di scuola. La guida sul ",
+              "version": 1
+            },
+            {
+              "type": "link",
+              "url": "/articoli/controllo-genitori-smartphone-proteggere-senza-spiare",
+              "version": 1,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "controllo genitori",
+                  "version": 1
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": " distingue il bordo tecnico dalla lettura nascosta delle chat. I controlli preparano quel discorso. Non lo chiudono.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Su iPhone, la guida Apple ",
               "version": 1
             },
             {
@@ -1294,7 +849,29 @@
             },
             {
               "type": "text",
-              "text": ", pubblicata il 25 settembre 2026, e ",
+              "text": ", con data di pubblicazione 29 ottobre 2026, descrive i controlli in iOS 27, iPadOS 27, macOS 27, watchOS 27 e visionOS 27. Se non riuscite ad aggiornare alcuni dispositivi del gruppo, Apple dice che potete continuare a usare la versione precedente di Tempo di utilizzo e dei controlli parentali. Ogni membro della famiglia ha il proprio Apple Account. Se si usa «In famiglia» per gestire l’account del minore, il codice di Tempo di utilizzo lo imposta il genitore o il tutore sul proprio dispositivo, non sul telefono del figlio. Il percorso indicato è Impostazioni, Famiglia, nome, Tempo di utilizzo.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "«Chiedi di navigare» è attiva di default per i bambini e le bambine con meno di 13 anni. «Limita i siti web per adulti» è attiva di default sotto i 18 anni. Apple scrive che l’età varia in base allo stato, al Paese o all’area geografica. Dove previsto dalla legge, un Apple Account creato per una persona minore di 18 anni deve far parte di un gruppo «In famiglia». In alcune aree, Tempo di utilizzo, Chiedi di acquistare e le restrizioni dei contenuti per le app non si possono disattivare. Apple rimanda a come quelle impostazioni variano per Stato, Paese o area: non date per scontato un interruttore visto altrove.",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "Sugli acquisti, la guida ",
               "version": 1
             },
             {
@@ -1311,7 +888,7 @@
             },
             {
               "type": "text",
-              "text": ", pubblicata il 17 settembre 2026. Se un’etichetta non c’è, vale la guida, non il ricordo di una schermata. Apple avvisa che alcune età e la possibilità di spegnere certi controlli dipendono dal Paese. In alcune aree Tempo di utilizzo, Chiedi di acquistare e le restrizioni sui contenuti delle app non si possono disattivare. Controllate la nota sui controlli in Italia collegata da quelle pagine, invece di dare per scontato un interruttore visto in un video registrato altrove.",
+              "text": ", pubblicata il 30 ottobre 2026, chiede un Apple Account proprio, non condiviso con un’altra persona della famiglia. A seconda dello stato, del Paese o dell’area, se il minore ha meno di 18 anni la funzione è attiva di default e non si disattiva. L’autorizzazione vale per scaricare o acquistare un’app e per un acquisto in-app, indipendentemente dalla classificazione per età. Se il minore scarica di nuovo un acquisto già fatto, installa un aggiornamento o usa un codice di riscatto, non arriva una richiesta. Se la richiesta si ignora o non si approva entro 24 ore, va reinviata. In iOS 16.1 o iPadOS 16.1 o versioni precedenti, le richieste rifiutate o ignorate vengono eliminate dopo 24 ore. Il genitore o il tutore va messo tra i contatti del minore, altrimenti la richiesta può non partire: è la condizione che Apple scrive prima di iniziare.",
               "version": 1
             }
           ]
@@ -1322,179 +899,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Fate questo dal dispositivo del genitore, prima del regalo, e spiegatelo insieme se il ragazzo è abbastanza grande da sentire il perché. L’AAP lo chiede in modo esplicito: i controlli si impostano con lui, non alle sue spalle.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Prima il gruppo, poi il telefono.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Configurate «In famiglia». Create un Apple Account per il minore se non ne ha uno, e non condividetelo con un fratello o con voi: Apple lo scrive come requisito. Aggiornate i dispositivi del gruppo all’ultima versione, così Tempo di utilizzo si allinea. Le funzioni descritte per iOS 27, iPadOS 27 e gli altri sistemi della stessa generazione richiedono che i dispositivi del gruppo siano aggiornati e che un genitore aggiorni i controlli parentali del gruppo. Se non potete aggiornare tutti, Apple dice che potete continuare con la versione precedente di Tempo di utilizzo, oppure modificare i controlli direttamente sul dispositivo del figlio.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Poi Tempo di utilizzo.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Aprite Impostazioni, toccate Famiglia, toccate il nome del figlio, toccate Tempo di utilizzo e seguite le istruzioni a schermo. Se gestite l’Apple Account del minore con In famiglia, il codice di Tempo di utilizzo lo imposta il genitore sul proprio dispositivo, non sul telefono del figlio. Un codice scelto dal ragazzo da solo non è il bordo che credete di avere.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Da lì, secondo la stessa guida, potete gestire le funzioni che seguono. I percorsi di tap sono solo quelli che Apple numera.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "tag": "ul",
-          "listType": "bullet",
-          "version": 1,
-          "children": [
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "App e siti.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Potete consentire o bloccare app e siti, e regolare Chiedi di acquistare e Chiedi di navigare. La pagina parla anche di «Chiedi di esplorare» per la richiesta di approvazione quando si visita un sito nuovo in Safari o in un altro browser supportato. Chiedi di navigare è attivo di default sotto i 13 anni. «Limita i siti web per adulti» è attivo di default sotto i 18. L’età, scrive Apple, varia in base al Paese.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Acquisti.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Con In famiglia, dal vostro iPhone o iPad: Impostazioni, Famiglia, nome del figlio, App e siti web, Restrizioni, Chiedi di acquistare, poi attivate «Richiedi approvazione acquisto». Il genitore va anche messo tra i contatti del minore, altrimenti la richiesta può non arrivare. Quando il figlio vuole un acquisto o un download idoneo — un’app, un acquisto dentro l’app, di nuovo un’app condivisa — arriva una notifica. Se approvate, il contenuto si scarica. Se rifiutate, no. Se la ignorate o non la approvate entro 24 ore, il minore deve inviarla di nuovo. Apple avvisa che scaricare di nuovo un acquisto già fatto, installare un aggiornamento o usare un codice di riscatto non genera la richiesta: è il comportamento descritto nella guida. A seconda del Paese, Chiedi di acquistare è già attivo e non si spegne sotto i 18 anni. Una modifica rilevante dell’app, come una funzione nuova o una classificazione per età aggiornata, può chiedere una nuova approvazione.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Contatti.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Potete scegliere con chi comunica in Messaggi, FaceTime e Telefono, e chiedere l’autorizzazione prima di un contatto nuovo. Apple descrive il caso in cui un messaggio da uno sconosciuto non è visibile finché un genitore del gruppo non lo approva. È un bordo utile all’inizio. Va detto, non scoperto.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Orari.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Con «Limiti di tempo» si mettono tetti sulle categorie, per esempio intrattenimento, giochi e social, anche con un tetto giornaliero unico da aggiustare categoria per categoria. Con «Orari di Tempo di utilizzo» si sceglie quali app sono disponibili nei momenti della giornata, prima e dopo la scuola o durante l’orario scolastico, con routine diverse per i feriali e il fine settimana. Si può anche mettere in pausa l’uso, o allentarlo per una giornata, dalle impostazioni. Allineate questi orari al foglio di casa, non il contrario: se il patto dice cucina alle 21, l’orario del telefono non può chiudersi a mezzanotte.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Restrizioni e sicurezza delle comunicazioni.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Potete impostare classifiche di età per Musica, TV, Libri e altro, e decidere se il figlio può cambiare impostazioni come la posizione o il Bluetooth. La sicurezza delle comunicazioni aiuta a intervenire se foto e video sembrano contenere nudità, violenza o scene cruente, anche nelle chiamate FaceTime in diretta, con indicazioni sul dispositivo adatte all’età. Apple scrive di non avere accesso a quelle foto e a quei video. Attivatela sapendo che cosa fa, e ditelo. Non è una lettura delle chat.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Consegnate il telefono solo quando account, codice e lista corta sono a posto. Il giorno del regalo si mostra il bordo. Non si scopre lo store aperto «per stavolta».",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Android: Family Link prima del primo accesso al Play Store",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Su Android lo strumento documentato da Google è ",
+              "text": "Su Android lo strumento è ",
               "version": 1
             },
             {
@@ -1511,7 +916,7 @@
             },
             {
               "type": "text",
-              "text": ". La guida «Iniziare a usare Family Link» è la fonte dei passaggi qui sotto. Anche qui i menu si spostano: se l’etichetta non coincide, seguite la guida, non questo paragrafo a memoria.",
+              "text": ". Non supervisiona iPhone e iPad, né i computer che non siano Chromebook. Un fratello con l’iPhone e uno con Android non stanno sotto lo stesso pannello. Il genitore ha un Account Google, almeno 18 anni o l’età prevista nel Paese, e risiede nello stesso Paese del figlio. L’app del genitore sta su un Android 6.0 e versioni successive, oppure su iPhone o iPad con iOS 16 e versioni successive. L’account del figlio si può creare con Family Link se è minore di 13 anni o dell’età minima richiesta nel Paese, oppure si aggiunge la supervisione a un account che ha già. Non sostituitela con i quattordici anni del Codice privacy: sono regole diverse. Il dispositivo supervisionato è un Android 6.0 o versioni successive, un Chromebook con ChromeOS 71 o versioni successive, o un Fitbit compatibile.",
               "version": 1
             }
           ]
@@ -1522,125 +927,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Family Link non supervisiona iPhone e iPad, né i computer che non siano Chromebook. Un fratello con l’iPhone e uno con Android non stanno sotto lo stesso pannello. Gli account Google Workspace for Education non si gestiscono con Family Link. Le approvazioni di acquisto valgono per il sistema di fatturazione di Google Play, non per ogni pagamento nato fuori da Play.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il genitore ha un Account Google, almeno 18 anni o l’età prevista nel Paese, e risiede nello stesso Paese del figlio. L’app Family Link sta su un Android dalla versione 6, su un iPhone o iPad con iOS 16 o successivi, o su un Chromebook che supporta le app Android. Alcune impostazioni si gestiscono anche da familylink.google.com. Il figlio ha un proprio Account Google. Con Family Link potete crearglielo se è sotto i 13 anni o sotto l’età minima richiesta nel Paese, oppure aggiungere la supervisione a un account che ha già. Google parla di 13 anni o dell’età minima locale: non sostituitela con i 14 del Codice privacy. Sono regole diverse. Non consegnate un telefono già entrato nell’account di un adulto.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Limite di tempo",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": ", dal dispositivo del genitore. Aprite Family Link, in alto a sinistra selezionate il figlio, in basso a sinistra toccate Tempo di utilizzo e poi Limiti di tempo, attivate Limite giornaliero, toccate Programmazione settimanale, scegliete il giorno, inserite il massimo e, se volete lo stesso tetto tutta la settimana, toccate Applica a tutti i giorni della settimana e poi Fine. Il punto che va scritto nel patto: il limite giornaliero vale per ciascun dispositivo. Due ore sul telefono e due ore sul tablet supervisionato sono quattro, non due. Google lo dice in una nota della stessa guida. Un tetto «di due ore» detto a voce, senza questa frase, è già equivoco.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "App.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Dalla stessa zona — Tempo di utilizzo, Limiti di tempo, Limiti per le app — vedete quali sono consentite e quali bloccate. Il blocco arriva su tutti i dispositivi Android e i Chromebook del figlio dopo circa cinque minuti, o quando torna la rete. Se l’app è aperta, il figlio ha un minuto di preavviso. Alcune app di sistema non si bloccano, perché servono al dispositivo o alla supervisione. Per gli scaricamenti nuovi, le approvazioni Play sono l’altro interruttore.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Acquisti e download su Play.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " In Family Link selezionate il figlio, toccate Controlli Google Play, nella sezione Approvazioni di acquisti e download toccate Richiedi approvazione per, e all’inizio scegliete Tutti i contenuti. Le alternative documentate nella ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "https://support.google.com/families/answer/7039872?hl=it",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "guida alle approvazioni",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": " sono solo i contenuti a pagamento, solo gli acquisti in-app, o mai. «Mai», il giorno del primo telefono, è un negozio aperto. «Tutti i contenuti» include anche ciò che non costa soldi alla cassa e costa attenzione lo stesso. L’approvazione arriva come notifica, oppure si inserisce la password del genitore sul dispositivo del figlio, a seconda della strada che compare nella schermata. Guardate la richiesta prima di dire sì: il nome dell’app, non solo la voglia di chiudere la notifica.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Posizione.",
-              "version": 1,
-              "format": 1
-            },
-            {
-              "type": "text",
-              "text": " Family Link può mostrare la posizione del dispositivo Android. Il percorso indicato nella guida è Posizione, Configura la localizzazione, scelta del figlio, Avanti, Attiva. Non è un passo obbligatorio. È una decisione del patto. Se la accendete, ditelo. Se vi serve sapere sempre dov’è per stare tranquilli, la tranquillità non arriva dal pallino sulla mappa: il discorso è quello del controllo genitori, proteggere senza spiare.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "L’ora di andare a dormire è tra le funzioni che la pagina di avvio elenca, senza un percorso numerato. Cercatela in Tempo di utilizzo sulla guida aggiornata, e fatela coincidere con la ricarica fuori dalla camera. Un limite diurno senza un orario serale lascia la notte al flusso.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Come su iPhone, la configurazione precede la consegna. Il primo accesso al Play Store avviene quando l’approvazione è già «tutti i contenuti», non dopo la prima raffica di icone.",
+              "text": "Il limite giornaliero, scrive Google, vale per ciascun dispositivo. L’esempio della guida non è una durata consigliata da questa pagina: «se imposti un limite giornaliero di due ore, tuo figlio avrà a disposizione due ore di tempo su ciascun dispositivo». Ogni apparecchio ha il proprio tetto. Un’app bloccata o sbloccata lo diventa dopo circa 5 minuti, o appena il dispositivo torna in rete. Se il figlio la sta usando, ha un preavviso di un minuto. Alcune app non si possono bloccare, perché servono alla supervisione o al dispositivo. Le approvazioni degli acquisti di Family Link valgono solo per la fatturazione di Google Play. La guida elenca anche il controllo della posizione del dispositivo Android o Fitbit: se lo attivate, ditelo. La stessa pagina elenca, tra le funzioni, l’ora di andare a dormire sui dispositivi supervisionati: fatela coincidere con la ricarica fuori dalla camera.",
               "version": 1
             }
           ]
@@ -1652,7 +939,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Chat di classe e social: due contratti diversi",
+              "text": "Se in classe ce l’hanno già tutti",
               "version": 1
             }
           ]
@@ -1663,7 +950,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La chat di classe è il motivo più frequente per cui un telefono «serve subito». Non è un motivo per aprire i social. Sono due porte.",
+              "text": "«Tutti ce l’hanno» è una pressione vera. La guida AAP sul primo telefono la tratta così: è naturale volere il telefono perché ce l’hanno gli altri, e alcuni adolescenti poi rimpiangono quello arrivato presto per le distrazioni e i drammi sociali. La pagina propone di parlarne e di valutare un telefono a conchiglia o un orologio che comunica, senza il resto. Non è un rifiuto del gruppo. È la distinzione tra farsi trovare e aprire un flusso.",
               "version": 1
             }
           ]
@@ -1674,7 +961,18 @@
           "children": [
             {
               "type": "text",
-              "text": "Sulla chat, la ",
+              "text": "La raccomandazione SIP non si sposta con la classe. Lo smartphone personale si rinvia almeno fino ai 13 anni, i modelli semplificati restano il riferimento fino ai 18, Internet non supervisionato si evita prima dei 13, i social si rimandano idealmente fino ai 18 e non prima dei 14, anche quando un servizio li consente prima. «Consentito dall’app» non è «indicato dalla commissione».",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "version": 1,
+          "children": [
+            {
+              "type": "text",
+              "text": "La chat di classe non è un motivo per aprire i social lo stesso giorno. La ",
               "version": 1
             },
             {
@@ -1684,31 +982,14 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "guida per genitori e docenti",
+                  "text": "guida sulle chat di classe",
                   "version": 1
                 }
               ]
             },
             {
               "type": "text",
-              "text": " raccoglie il quadro del Garante, della legge sul cyberbullismo e delle condizioni di WhatsApp. Qui basta il comportamento, e il rinvio a quella pagina per le regole fini. Un gruppo di alunni o di genitori non è il registro elettronico. Foto di volti, voti, salute e screenshot di compagni non si inoltrano «tanto è la classe». Il patto di casa può dire quali gruppi esistono, in che orario si legge, e che di notte il telefono non è in camera a inseguire l’ultimo messaggio. Se qualcuno diventa un bersaglio, non si apre un secondo processo dentro la chat. Si esce dal gruppo come arena e si usa la strada della scuola, descritta nella guida sul ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/cyberbullismo-a-scuola-oltre-la-denuncia",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "cyberbullismo",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ".",
+              "text": " raccoglie, per genitori e docenti, che cosa quel gruppo non è e che cosa non si invia. Il patto di casa può dire quali gruppi esistono e che di notte il telefono non è in camera a inseguire l’ultimo messaggio.",
               "version": 1
             }
           ]
@@ -1719,52 +1000,7 @@
           "children": [
             {
               "type": "text",
-              "text": "I social sono l’altro contratto, quello del flusso e dei contenuti infiniti. La SIP chiede di ritardarli il più possibile anche se il servizio li consente. La scheda AAP per i ragazzi lo dice in una riga utile: avere il telefono non significa avere i social; si può partire dai messaggi e, se i social arrivano, chiedersi insieme se scrivere è divertente oppure stressante, confuso, pieno di drammi. Quando deciderete di aprirli, fatelo con un account del minore, non con l’età falsificata; profilo il più chiuso possibile; lista di contatti corta; niente messaggi diretti a sconosciuti; un patto su che cosa si pubblica del corpo, della casa e della scuola. Le età scritte nei termini del servizio si verificano lì, il giorno in cui aprite l’account, perché cambiano.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Il resto del mestiere — che cosa fa un feed all’attenzione, come uscire da un loop senza sparire — sta nelle guide sull’",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/limpatto-dei-social-media-sul-benessere-e-come-gestirlo-in-modo-consapevole",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "impatto dei social",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": " e su ",
-              "version": 1
-            },
-            {
-              "type": "link",
-              "url": "/articoli/fomo-jomo-social-senza-sparire",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "FOMO e JOMO",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "text",
-              "text": ". Non serve rifarlo qui. Serve non regalare quel feed lo stesso pomeriggio del primo telefono.",
+              "text": "Se il lettore sei tu e il telefono lo stai chiedendo, porta un uso, non solo il confronto. «Mi serve per il tragitto, accetto la ricarica fuori dalla camera, niente social in questo primo periodo, ne riparliamo quando rivediamo il piano» è una proposta. «Tutti ce l’hanno» è un fatto sociale, non un piano. Gli adulti possono dire di no al flusso e sì a una funzione più stretta.",
               "version": 1
             }
           ]
@@ -1776,162 +1012,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Quando qualcosa non torna, e come si rivede il patto",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Non è una lista di sintomi e non è una diagnosi. Sono segnali che il patto, così com’è, non descrive più la giornata. Si guardano in casa, senza etichette cliniche.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "tag": "ul",
-          "listType": "bullet",
-          "version": 1,
-          "children": [
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Il sonno si sposta.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " La sveglia resta quella, il telefono no: si ricarica in camera, «tanto è in modalità notte», e la mattina è più corta. Il confine da riprendere è quello del telefono in camera, non una lezione sul cervello.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "I compiti perdono la finestra.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " La sola pausa da dieci minuti diventa il compito fatto in mezzo ai messaggi. Si stringe la finestra o si sposta il telefono in un’altra stanza durante lo studio. Non si aggiungono tre regole nuove la stessa sera.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Compaiono soldi che non avevate approvato.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Un gioco, un abbonamento, un codice regalo. Su Apple un codice di riscatto non passa da Chiedi di acquistare: è un motivo per dirlo nel patto, non per accusare il software di aver fallito. Si torna alla guida sugli acquisti in-app e si chiude la strada, insieme.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "La chat di classe occupa la cena, oppure qualcuno è preso di mira.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Si rilegge la guida sulla chat e, se c’è un bersaglio, quella sul cyberbullismo. Il patto può aggiungere un orario in cui il gruppo non si legge.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Scoprite la giornata solo prendendo il telefono.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " È il segnale che i controlli sono diventati sorveglianza, o che il dialogo non ha un posto. La guida sul controllo genitori parte da lì: che cosa si può sapere senza leggere di nascosto.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Togliere il telefono a cena è ogni sera una crisi.",
-                  "version": 1,
-                  "format": 1
-                },
-                {
-                  "type": "text",
-                  "text": " Non interpretatela da divano come un verdetto. Vuol dire che la regola è troppo brusca, arrivata troppo tardi, o troppo sola. Si rivede il bordo. Non si alza la voce per confermarlo.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "La revisione ha date, e ha eccezioni. L’AAP invita a riprendere il piano media all’inizio della scuola, in estate e nelle vacanze, e quando il ragazzo cresce. Aggiungete la data che avete scritto nell’esperimento, per esempio tre mesi dopo la consegna. Non aspettate la data se un segnale qui sopra è già settimanale: si apre il foglio prima.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "In revisione si cambia una cosa. Si allarga se i banchi di prova dell’AAP reggono: pochi litigi a caldo, telefono fuori dalla lezione, orari tenuti, voi compresi. Si stringe se non reggono, senza annuncio al gruppo dei genitori. Allargare può voler dire un’app in più o un orario più lungo nel fine settimana. Stringere può voler dire tornare al telefono base per un periodo. Entrambe sono esiti dell’esperimento, non sentenze sul ragazzo. Il metodo per riscrivere le righe senza trasformarle in un processo sta negli accordi di schermo: si co-progetta il come, si tiene il bordo che non è negoziabile.",
-              "version": 1
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Checklist prima di incartare",
+              "text": "Prima di incartare",
               "version": 1
             }
           ]
@@ -1959,7 +1040,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Il bisogno è scritto: tragitto, sport, due case, oppure solo il confronto con la classe. Se è solo il confronto, valutate un ponte.",
+                  "text": "Il bisogno è detto: tragitto, sport, l’altra casa, oppure solo il confronto con la classe. Se è solo il confronto, valutate un modello semplificato.",
                   "version": 1
                 }
               ]
@@ -1970,7 +1051,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Avete distinto comunicare, stare nel gruppo e avere un flusso. Il flusso non entra nel primo pacco.",
+                  "text": "Avete distinto chiamare, stare in contatto e avere un flusso. Il flusso non entra nel primo pacco.",
                   "version": 1
                 }
               ]
@@ -1981,7 +1062,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Il ragazzo sa dire come lo userebbe domani, non solo chi altro ce l’ha.",
+                  "text": "Il ragazzo sa dire come lo userebbe, non solo chi altro ce l’ha.",
                   "version": 1
                 }
               ]
@@ -1992,7 +1073,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Sapete che cosa farebbe in un litigio scritto a caldo, e partite con pochi contatti se la risposta è «risponderei subito».",
+                  "text": "Conosce la regola del telefono nella sua scuola. La guida AAP usa proprio questo come banco di prova, insieme ai litigi online.",
                   "version": 1
                 }
               ]
@@ -2003,7 +1084,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Conosce la regola della sua scuola. Le eccezioni entrano nel patto solo se lo riguardano.",
+                  "text": "C’è un momento fisso per parlarne, e gli adulti sono nel piano, pasti compresi.",
                   "version": 1
                 }
               ]
@@ -2014,29 +1095,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "C’è un momento fisso per parlarne, e gli adulti sono nel piano, cesto compreso.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "L’alternativa ponte è stata scartata con un motivo, non dimenticata.",
-                  "version": 1
-                }
-              ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Il patto è scritto prima del pacco: ricarica, pasti, compiti, stop serale, lista delle app, conseguenze corte, eccezioni degli adulti, data di revisione.",
+                  "text": "Il patto è scritto prima del pacco: ricarica fuori camera, pasti, compiti, un’ora prima di dormire, lista delle app, conseguenze, data di revisione.",
                   "version": 1
                 }
               ]
@@ -2058,7 +1117,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Su iPhone: In famiglia, Tempo di utilizzo col codice sul dispositivo del genitore, Chiedi di acquistare, orari allineati al patto, sicurezza delle comunicazioni spiegata.",
+                  "text": "Su iPhone: «In famiglia», codice di Tempo di utilizzo sul dispositivo del genitore, Chiedi di acquistare. L’età dei default, scrive Apple, varia per Stato, Paese o area.",
                   "version": 1
                 }
               ]
@@ -2069,7 +1128,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Su Android: Family Link, limite giornaliero sapendo che vale per ogni dispositivo, approvazione su tutti i contenuti di Play. La posizione, se c’è, è detta.",
+                  "text": "Su Android: Family Link, sapendo che il limite giornaliero vale per ciascun dispositivo. La posizione, se c’è, è detta. Family Link non supervisiona un iPhone.",
                   "version": 1
                 }
               ]
@@ -2080,7 +1139,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Niente social nel primo periodo, salvo una decisione scritta che prende sul serio il «più tardi» della SIP e spiega perché si fa un’eccezione.",
+                  "text": "I social non entrano nel primo periodo, salvo una decisione scritta che prende sul serio il «non prima dei 14» e l’«idealmente fino ai 18» della commissione SIP.",
                   "version": 1
                 }
               ]
@@ -2091,33 +1150,10 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "La chat di classe ha un orario e un divieto su foto, voti e salute.",
+                  "text": "Se rifiuta di firmare, si negozia il come. Non si apre lo store per stanchezza.",
                   "version": 1
                 }
               ]
-            },
-            {
-              "type": "listitem",
-              "version": 1,
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Sapete che cosa fare se rifiuta di firmare: negoziare il come, non regalare lo store per stanchezza.",
-                  "version": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "tag": "h2",
-          "version": 1,
-          "children": [
-            {
-              "type": "text",
-              "text": "Chiudere senza panico",
-              "version": 1
             }
           ]
         },
@@ -2127,7 +1163,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Non dovete vincere il confronto con la classe di seconda media. Vi serve una regola che mercoledì prossimo è ancora vera: ricarica fuori camera, pasti senza telefono, store chiuso all’inizio, data di revisione. Se oggi l’unico passo è scrivere tre righe e scegliere un telefono base invece dello smartphone pieno, è già una scelta adulta. Il compleanno può aspettare. Il patto, no.",
+              "text": "Non dovete vincere il confronto con la classe. Vi serve una regola che la settimana dopo è ancora vera: ricarica fuori camera, pasti senza telefono, store con approvazione, data in cui si rivede. Se oggi l’unico passo è scegliere un modello semplificato invece dello smartphone completo, è già la scelta che la commissione SIP descrive fino ai 18 anni. Il compleanno può aspettare. Il patto, no.",
               "version": 1
             }
           ]
