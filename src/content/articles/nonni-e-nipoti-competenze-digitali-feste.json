@@ -4,10 +4,11 @@
   "excerpt": "Un pomeriggio tra nonni e nipoti non è un corso. Che cosa misurano OCSE e ISS sul divario, perché la spiegazione frettolosa si inceppa, e tre compiti concreti: videochiamata, SMS truffa, filtro.",
   "cover": "/images/covers/nonni-e-nipoti-competenze-digitali-feste.png",
   "coverAlt": "Illustrazione a linee: un nonno e una nipote seduti al tavolo, un telefono tra loro e un foglio con tre passi; accenti corallo, linee color carbone su fondo chiaro.",
-  "publishedAt": "2026-12-18T09:00:00.000+01:00",
+  "publishedAt": "2026-12-23T09:00:00+01:00",
+  "updatedAt": "2026-12-21T09:00:00+01:00",
   "authorSlugs": ["matteo-foroni"],
   "categorySlugs": ["genitori-e-scuola", "benessere-digitale"],
-  "status": "draft",
+  "status": "published",
   "seo": {
     "metaTitle": "Nonni e nipoti: un pomeriggio di competenze digitali",
     "metaDescription": "Un pomeriggio delle feste tra nonni e nipoti: dati OCSE e PASSI d’Argento, uno studio sul supporto dei nipoti, e tre compiti da Polizia postale, AGCOM e AAP.",
