@@ -34,6 +34,7 @@ function loadArticle(slug: string) {
   ) as {
     status: 'draft' | 'published'
     publishedAt?: string
+    updatedAt?: string
     cover?: string
     seo?: { noIndex?: boolean }
   }
@@ -172,12 +173,34 @@ test('approved november and december articles stay hidden until their publishedA
   }
 })
 
+test('christmas articles with covers are published on the realigned dates', () => {
+  const updatedAt = '2026-12-21T09:00:00+01:00'
+  const publishedAtBySlug = {
+    'telefono-a-tavola-feste-phubbing': '2026-12-21T09:00:00+01:00',
+    'film-e-serie-in-famiglia-vacanze-eta-profili-autoplay': '2026-12-22T09:00:00+01:00',
+    'nonni-e-nipoti-competenze-digitali-feste': '2026-12-23T09:00:00+01:00',
+  } as const
+
+  for (const [slug, expectedPublishedAt] of Object.entries(publishedAtBySlug)) {
+    const article = loadArticle(slug)
+    assert.equal(article.status, 'published')
+    assert.equal(article.publishedAt, expectedPublishedAt)
+    assert.equal(article.updatedAt, updatedAt)
+    assert.equal(article.cover, `/images/covers/${slug}.png`)
+    assert.equal(
+      existsSync(new URL(`../../public/images/covers/${slug}.png`, import.meta.url)),
+      true,
+    )
+    const publishedAt = new Date(article.publishedAt ?? '')
+    assert.equal(Number.isNaN(publishedAt.getTime()), false)
+    assert.equal(isPubliclyAvailable(article, new Date(publishedAt.getTime() - 1)), false)
+    assert.equal(isPubliclyAvailable(article, publishedAt), true)
+  }
+})
+
 test('december hidden drafts stay off the site even after their date', () => {
   const after = new Date('2026-12-22T08:00:00.000Z')
   const publishedAtBySlug = {
-    'telefono-a-tavola-feste-phubbing': '2026-12-14T09:00:00.000+01:00',
-    'film-e-serie-in-famiglia-vacanze-eta-profili-autoplay': '2026-12-16T09:00:00.000+01:00',
-    'nonni-e-nipoti-competenze-digitali-feste': '2026-12-18T09:00:00.000+01:00',
     'smartwatch-gps-bambini-privacy-e-alternative': '2026-12-04T09:00:00.000+01:00',
     'eta-minima-social-australia-under-16': '2026-12-07T09:00:00.000+01:00',
     'sfide-virali-parlarne-senza-amplificarle': '2026-12-09T09:00:00.000+01:00',
