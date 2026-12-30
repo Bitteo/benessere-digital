@@ -1,5 +1,6 @@
 import { ArticleCard } from '@/components/ui/ArticleCard'
 import { getArticles, getCategories } from '@/lib/content'
+import { websiteOpenGraph } from '@/lib/seo/site'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   description:
     'Sfoglia tutti gli articoli su gestione dello schermo, salute mentale digitale, social media e sicurezza online.',
   alternates: { canonical: '/articoli' },
+  openGraph: websiteOpenGraph('/articoli'),
 }
 
 type Props = {

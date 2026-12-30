@@ -56,6 +56,27 @@ export function absoluteUrl(path: string): string {
   return `${CANONICAL_ORIGIN}${pathname}`
 }
 
+export const DEFAULT_OG_IMAGE_PATH = '/images/og-image.png'
+
+/**
+ * Full Open Graph block for a public page. Page-level `openGraph` replaces the
+ * layout object in Next.js, so url-only overrides would drop the default image.
+ */
+export function websiteOpenGraph(path: string) {
+  return {
+    type: 'website' as const,
+    locale: 'it_IT',
+    siteName: SITE_NAME,
+    url: absoluteUrl(path),
+    images: [
+      {
+        url: absoluteUrl(DEFAULT_OG_IMAGE_PATH),
+        alt: SITE_NAME,
+      },
+    ],
+  }
+}
+
 export function staticPathPriority(path: string): number {
   if (path === '/') return 1
   if (HUB_PATHS.has(path)) return 0.8
