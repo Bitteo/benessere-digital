@@ -48,7 +48,7 @@ export const authors: AuthorSource[] = [
     name: 'Matteo Foroni',
     slug: 'matteo-foroni',
     bio: 'Fondatore di benessere.digital. Esperto di benessere digitale e strategie per un uso consapevole della tecnologia.',
-    socialLinks: [{ platform: 'website', url: 'https://benessere.digital' }],
+    socialLinks: [{ platform: 'website', url: 'https://www.benessere.digital' }],
   },
 ]
 

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Analytics } from '@/components/analytics/Analytics'
 import { JsonLd } from '@/components/article/JsonLd'
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '@/lib/seo/jsonld'
-import { CANONICAL_ORIGIN } from '@/lib/seo/site'
+import { absoluteUrl, CANONICAL_ORIGIN } from '@/lib/seo/site'
 import './globals.css'
 
 export const viewport: Viewport = {
@@ -19,8 +19,9 @@ export const metadata: Metadata = {
   },
   description:
     'La principale piattaforma italiana sul benessere digitale: gestione dello schermo, salute mentale digitale, sicurezza online per giovani, genitori ed educatori.',
-  // Preview/local: honor NEXT_PUBLIC_SERVER_URL. Production fallback: canonical www host.
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SERVER_URL || CANONICAL_ORIGIN),
+  // Always the canonical www origin. Do not read NEXT_PUBLIC_SERVER_URL: on Vercel
+  // that value is the apex host, which 301s to www and must not drive metadata.
+  metadataBase: new URL(CANONICAL_ORIGIN),
   icons: {
     icon: '/images/benessere.digital-favicon.png',
     apple: '/images/benessere.digital-webclip.png',
@@ -31,14 +32,14 @@ export const metadata: Metadata = {
     siteName: 'benessere.digital',
     images: [
       {
-        url: '/images/og-image.png',
+        url: absoluteUrl('/images/og-image.png'),
         alt: 'benessere.digital',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['/images/og-image.png'],
+    images: [absoluteUrl('/images/og-image.png')],
   },
   robots: {
     index: true,
