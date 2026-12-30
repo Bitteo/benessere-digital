@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Analytics } from '@/components/analytics/Analytics'
 import { JsonLd } from '@/components/article/JsonLd'
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from '@/lib/seo/jsonld'
-import { absoluteUrl, CANONICAL_ORIGIN } from '@/lib/seo/site'
+import { CANONICAL_ORIGIN, DEFAULT_OG_IMAGE_PATH, absoluteUrl } from '@/lib/seo/site'
 import './globals.css'
 
 export const viewport: Viewport = {
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
     siteName: 'benessere.digital',
     images: [
       {
-        url: absoluteUrl('/images/og-image.png'),
+        url: absoluteUrl(DEFAULT_OG_IMAGE_PATH),
         alt: 'benessere.digital',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    images: [absoluteUrl('/images/og-image.png')],
+    images: [absoluteUrl(DEFAULT_OG_IMAGE_PATH)],
   },
   robots: {
     index: true,

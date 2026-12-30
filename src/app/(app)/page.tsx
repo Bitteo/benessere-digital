@@ -15,6 +15,7 @@ import { FaqSection } from '@/components/sections/FaqSection'
 import { ContactSection } from '@/components/sections/ContactSection'
 import { ArticleCard } from '@/components/ui/ArticleCard'
 import { getArticles, getApps, getBooks, getCreators } from '@/lib/content'
+import { websiteOpenGraph } from '@/lib/seo/site'
 import type { Metadata } from 'next'
 
 // Literal: Next segment config cannot import this. Re-checks publishedAt after deploy.
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
+  openGraph: websiteOpenGraph('/'),
 }
 
 export default async function HomePage() {

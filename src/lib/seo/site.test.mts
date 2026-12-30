@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { authors } from '../../content/catalog.ts'
-import { CANONICAL_ORIGIN, absoluteUrl } from './site.ts'
+import { CANONICAL_ORIGIN, absoluteUrl, websiteOpenGraph } from './site.ts'
 
 const WWW = 'https://www.benessere.digital'
 
@@ -24,5 +24,11 @@ test('root layout pins metadataBase to CANONICAL_ORIGIN, not the apex env host',
   const layout = readFileSync(new URL('../../app/layout.tsx', import.meta.url), 'utf8')
   assert.match(layout, /metadataBase:\s*new URL\(CANONICAL_ORIGIN\)/)
   assert.doesNotMatch(layout, /process\.env\.NEXT_PUBLIC_SERVER_URL/)
-  assert.match(layout, /absoluteUrl\('\/images\/og-image\.png'\)/)
+  assert.match(layout, /absoluteUrl\(DEFAULT_OG_IMAGE_PATH\)/)
+})
+
+test('website Open Graph keeps www url and default image together', () => {
+  const og = websiteOpenGraph('/articoli')
+  assert.equal(og.url, `${WWW}/articoli`)
+  assert.equal(og.images[0]?.url, `${WWW}/images/og-image.png`)
 })

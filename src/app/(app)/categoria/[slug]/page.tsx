@@ -4,6 +4,7 @@ import { getCategoryBySlug, getArticles } from '@/lib/content'
 import { fallbackCategory, KNOWN_CATEGORIES } from '@/lib/categories'
 import { ArticleCard } from '@/components/ui/ArticleCard'
 import { NewsletterBanner } from '@/components/sections/NewsletterBanner'
+import { websiteOpenGraph } from '@/lib/seo/site'
 import type { Metadata } from 'next'
 
 type Props = {
@@ -24,6 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${category.name} — Articoli sul Benessere Digitale`,
     description: category.description ?? `Tutti gli articoli nella categoria ${category.name}.`,
     alternates: { canonical: `/categoria/${slug}` },
+    openGraph: websiteOpenGraph(`/categoria/${slug}`),
   }
 }
 
